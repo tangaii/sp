@@ -1,0 +1,172 @@
+{
+  "experiment": "Experiment 83.9",
+  "status": "PASS",
+  "author_format": "result_Tadpole.txt exact epoch fields with /450 and four decimals",
+  "records": [
+    {
+      "group": "G1",
+      "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/logs/G1_result_Tadpole.txt",
+      "sha256": "1baa10537a4840aa357f412bbc5435c3934846ab4b7d646af3b11b47eb4505cd",
+      "line_count": 3521,
+      "folds": [
+        {
+          "fold": 1,
+          "epoch_lines": 263,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 2,
+          "epoch_lines": 233,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 3,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 4,
+          "epoch_lines": 383,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 5,
+          "epoch_lines": 397,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 6,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 7,
+          "epoch_lines": 405,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 8,
+          "epoch_lines": 279,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 9,
+          "epoch_lines": 330,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 10,
+          "epoch_lines": 256,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        }
+      ],
+      "all_epoch_lines_match": true
+    },
+    {
+      "group": "G2",
+      "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/logs/G2_result_Tadpole.txt",
+      "sha256": "ae8637d3c30dd510711b0bf6ba2856976c19056d79c92335aeda1071918604c7",
+      "line_count": 3416,
+      "folds": [
+        {
+          "fold": 1,
+          "epoch_lines": 263,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 2,
+          "epoch_lines": 233,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 3,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 4,
+          "epoch_lines": 383,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 5,
+          "epoch_lines": 397,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 6,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 7,
+          "epoch_lines": 260,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 8,
+          "epoch_lines": 279,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 9,
+          "epoch_lines": 330,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 10,
+          "epoch_lines": 296,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        }
+      ],
+      "all_epoch_lines_match": true
+    },
+    {
+      "group": "R0",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/logs/S02_result_Tadpole.txt",
+      "sha256": "1446ed5ca4a91e6330c22c1a38f2b824ca35f7108cc33cde0a19f8766751f1b4",
+      "byte_identity_to_s02": true,
+      "line_count": 3708
+    }
+  ]
+}

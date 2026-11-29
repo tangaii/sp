@@ -1,0 +1,15 @@
+{
+  "experiment": "Experiment 83.9",
+  "base_reference": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial",
+  "required_sources": [
+    "code/run_e8385.py",
+    "code/common/fidelity_model.py",
+    "code/common/scmr_runtime.py",
+    "code/common/scmr_optimization.py",
+    "code/common/run_e833.py",
+    "code/sources/history_darg",
+    "code/sources/E82_4_6_G2_SCMR_DA_SRPE"
+  ],
+  "historical_checkpoint_source": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02",
+  "checkpoint_policy": "real historical files only"
+}

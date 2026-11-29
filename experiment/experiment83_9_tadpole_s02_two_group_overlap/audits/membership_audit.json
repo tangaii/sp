@@ -1,0 +1,85 @@
+{
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "folds": {
+    "10": {
+      "added_0based": [
+        309,
+        365,
+        558,
+        573
+      ],
+      "added_1based": [
+        310,
+        366,
+        559,
+        574
+      ],
+      "dpsl_extended_sha256": "d83434055d6c584fb4dddaa1f3e64789cc8e27d41f7098bb6352ccec8f1f3d12",
+      "dpsl_original_sha256": "18b55cb9d8177d4ab0b4e00dad06226ef519ec3e2a9828cedddb2236fb7c4066",
+      "extended_train_count": 543,
+      "extended_train_sha256": "d83434055d6c584fb4dddaa1f3e64789cc8e27d41f7098bb6352ccec8f1f3d12",
+      "labels_model": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "original_test_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "original_train_count": 539,
+      "original_train_sha256": "18b55cb9d8177d4ab0b4e00dad06226ef519ec3e2a9828cedddb2236fb7c4066",
+      "overlap_count": 4,
+      "rids": [
+        4251,
+        4556,
+        4959,
+        5054
+      ],
+      "test_count": 59
+    },
+    "7": {
+      "added_0based": [
+        254,
+        341,
+        444,
+        448,
+        541,
+        542
+      ],
+      "added_1based": [
+        255,
+        342,
+        445,
+        449,
+        542,
+        543
+      ],
+      "dpsl_extended_sha256": "7b105f5bfe86162202be006c891f404146a617a3ac75f775fb0b5a0cf22c248e",
+      "dpsl_original_sha256": "627d7228653effc710d3bcb7f34b8d31af1546692f15a287330327376277d435",
+      "extended_train_count": 544,
+      "extended_train_sha256": "7b105f5bfe86162202be006c891f404146a617a3ac75f775fb0b5a0cf22c248e",
+      "labels_model": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "original_test_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "original_train_count": 538,
+      "original_train_sha256": "627d7228653effc710d3bcb7f34b8d31af1546692f15a287330327376277d435",
+      "overlap_count": 6,
+      "rids": [
+        2225,
+        4431,
+        4976,
+        4281,
+        4676,
+        4686
+      ],
+      "test_count": 60
+    }
+  },
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "status": "PASS"
+}

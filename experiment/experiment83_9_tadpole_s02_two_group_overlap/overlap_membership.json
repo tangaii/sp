@@ -1,0 +1,26 @@
+{
+  "row_numbering": "CSV data rows, one-based, header excluded",
+  "folds": {
+    "7": {
+      "added_0based": [254, 341, 444, 448, 541, 542],
+      "added_1based": [255, 342, 445, 449, 542, 543],
+      "rid": [2225, 4431, 4976, 4281, 4676, 4686],
+      "labels_model": [1, 1, 1, 1, 2, 2],
+      "original_train_count": 538,
+      "extended_train_count": 544,
+      "test_count": 60
+    },
+    "10": {
+      "added_0based": [309, 365, 558, 573],
+      "added_1based": [310, 366, 559, 574],
+      "rid": [4251, 4556, 4959, 5054],
+      "labels_model": [1, 1, 2, 2],
+      "original_train_count": 539,
+      "extended_train_count": 543,
+      "test_count": 59
+    }
+  },
+  "total_added": 10,
+  "full_metric_label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+  "non_overlap_metric_label": "NON_OVERLAP_SUBSET_DESCRIPTIVE"
+}

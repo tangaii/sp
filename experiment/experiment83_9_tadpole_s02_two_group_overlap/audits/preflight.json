@@ -1,0 +1,43 @@
+{
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "dpsl_scope_audit_sha256": "64e4d9127db11e8eba872beb18453e1096b4f60bf0b82ea1f7aa9b651b5bf968",
+  "experiment": "Experiment 83.9",
+  "formal_training_allowed": true,
+  "groups": {
+    "G1": {
+      "formal_training_allowed": true,
+      "new_folds": [
+        7,
+        10
+      ],
+      "status": "PASS"
+    },
+    "G2": {
+      "formal_training_allowed": true,
+      "new_folds": [
+        7,
+        10
+      ],
+      "status": "PASS"
+    }
+  },
+  "historical_b0_best_sha256": {
+    "10": "2e7edc8f565460064da0fd9657a9a846cd9a376d6103a77eee9661a050f34841",
+    "7": "cb6289cfb831c6c7e3d27047b879a55f475ca6a310a159d79a624ea547fb21a5"
+  },
+  "historical_b0_latest_sha256": {
+    "10": "7be29b42c7857e17c2cdc51b2545d4d7205edc8e641a1b3a18888468691ace9b",
+    "7": "e89a87f1edc17891cf281f5312fcb3e24dd841a042259913dfc6e57c09a67003"
+  },
+  "membership_audit_sha256": "81d9d45789595f1c7f9d0ab753055c93944baf746f7c542d7646677df91fa1cb",
+  "method_fidelity_sha256": "afb58525cda4567961e0d93a4547d32e6b238e4c78270d12e8931182f86dbb1b",
+  "overlap_metric_labels": {
+    "full_598": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+    "non_overlap_588": "NON_OVERLAP_SUBSET_DESCRIPTIVE"
+  },
+  "parity_sha256": "a6bab72fb76bf88ac1c7248a57ed38058fa4ab67dd37d018c0da9488caa33443",
+  "resource_probe_sha256": "590e0d1467918d00f33db31a577491efae1b70fe07e3b8fbcd2abac918ba37f8",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "status": "PASS",
+  "warmup_pairing_sha256": "679a9fc7d3bcd2e954512d25faabe58f5a3dc59f86ba89667fa938b06a8117f9"
+}

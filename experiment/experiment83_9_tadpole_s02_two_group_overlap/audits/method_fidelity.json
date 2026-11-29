@@ -1,0 +1,41 @@
+{
+  "base": "E83.8.5.2-S02",
+  "experiment": "Experiment 83.9",
+  "groups": {
+    "G1": {
+      "darg_members": "extended",
+      "dpsl_legal": "original",
+      "residual_mask": "added_rows"
+    },
+    "G2": {
+      "darg_members": "extended",
+      "dpsl_legal": "extended",
+      "residual_mask": "none"
+    }
+  },
+  "loss_coefficients_locked": {
+    "conditional_adversarial": 0.01,
+    "dpsl_residual_cap": 0.08,
+    "dpsl_shared_cap": 0.001,
+    "paper_aloss": 0.01,
+    "preservation": 0.01,
+    "relation_bce": 0.05
+  },
+  "model_modules_locked": [
+    "six_modality_input",
+    "GFR",
+    "CAM",
+    "RES",
+    "DARG_positive_DCR",
+    "cognitive_test_anchor",
+    "DARG_double_gate",
+    "original_edge_support",
+    "relation_BCE",
+    "conditional_adversarial_GRL",
+    "preservation",
+    "Paper_ALoss",
+    "DPSL_SCMR_DA_SRPE",
+    "MMGPL12_frozen_RN50_prompt"
+  ],
+  "status": "PASS"
+}

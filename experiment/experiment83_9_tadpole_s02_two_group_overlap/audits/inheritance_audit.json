@@ -1,0 +1,310 @@
+{
+  "experiment": "Experiment 83.9",
+  "status": "PASS",
+  "historical_root": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial",
+  "historical_group": "S02",
+  "records": [
+    {
+      "group": "R0",
+      "fold": 1,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold01.csv",
+      "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+      "row_count": 60,
+      "test_indices_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64"
+    },
+    {
+      "group": "R0",
+      "fold": 2,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold02.csv",
+      "sha256": "df619dcb45f373fa0e347408e2ccca3ef856262732e24efcb0faee2db260fe5e",
+      "row_count": 60,
+      "test_indices_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d"
+    },
+    {
+      "group": "R0",
+      "fold": 3,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold03.csv",
+      "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+      "row_count": 60,
+      "test_indices_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76"
+    },
+    {
+      "group": "R0",
+      "fold": 4,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold04.csv",
+      "sha256": "013fb4173364f15ef32a4e7c91932ab77b2ad43e159c258a4d9000e5deb18d87",
+      "row_count": 60,
+      "test_indices_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554"
+    },
+    {
+      "group": "R0",
+      "fold": 5,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold05.csv",
+      "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+      "row_count": 60,
+      "test_indices_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657"
+    },
+    {
+      "group": "R0",
+      "fold": 6,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold06.csv",
+      "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+      "row_count": 60,
+      "test_indices_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e"
+    },
+    {
+      "group": "R0",
+      "fold": 7,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold07.csv",
+      "sha256": "ab0060f2aee3903911e07796be16507da5a1b6b3db05cc29ee83b9439b16c053",
+      "row_count": 60,
+      "test_indices_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b"
+    },
+    {
+      "group": "R0",
+      "fold": 8,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold08.csv",
+      "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+      "row_count": 60,
+      "test_indices_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1"
+    },
+    {
+      "group": "R0",
+      "fold": 9,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold09.csv",
+      "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+      "row_count": 59,
+      "test_indices_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b"
+    },
+    {
+      "group": "R0",
+      "fold": 10,
+      "status": "REFERENCE_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold10.csv",
+      "sha256": "0b285974f37e28282388e99d2bd2921099ea9efc162971458322b2b4aa672683",
+      "row_count": 59,
+      "test_indices_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9"
+    },
+    {
+      "group": "G1",
+      "fold": 1,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold01.csv",
+      "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+      "row_count": 60,
+      "test_indices_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64"
+    },
+    {
+      "group": "G1",
+      "fold": 2,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold02.csv",
+      "sha256": "df619dcb45f373fa0e347408e2ccca3ef856262732e24efcb0faee2db260fe5e",
+      "row_count": 60,
+      "test_indices_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d"
+    },
+    {
+      "group": "G1",
+      "fold": 3,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold03.csv",
+      "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+      "row_count": 60,
+      "test_indices_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76"
+    },
+    {
+      "group": "G1",
+      "fold": 4,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold04.csv",
+      "sha256": "013fb4173364f15ef32a4e7c91932ab77b2ad43e159c258a4d9000e5deb18d87",
+      "row_count": 60,
+      "test_indices_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554"
+    },
+    {
+      "group": "G1",
+      "fold": 5,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold05.csv",
+      "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+      "row_count": 60,
+      "test_indices_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657"
+    },
+    {
+      "group": "G1",
+      "fold": 6,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold06.csv",
+      "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+      "row_count": 60,
+      "test_indices_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e"
+    },
+    {
+      "group": "G1",
+      "fold": 7,
+      "status": "NEW_FORMAL",
+      "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/groups/G1/predictions/fold07.csv",
+      "sha256": "caa0e4d426455513e724f67f667cf120f403b3217f4ef259186b2b39d84f3570",
+      "row_count": 60,
+      "test_indices_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b"
+    },
+    {
+      "group": "G1",
+      "fold": 8,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold08.csv",
+      "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+      "row_count": 60,
+      "test_indices_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1"
+    },
+    {
+      "group": "G1",
+      "fold": 9,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold09.csv",
+      "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+      "row_count": 59,
+      "test_indices_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b"
+    },
+    {
+      "group": "G1",
+      "fold": 10,
+      "status": "NEW_FORMAL",
+      "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/groups/G1/predictions/fold10.csv",
+      "sha256": "eac23e8f72c842a5191aa0339d19c3ff41799e2a4ad61f092049a413841bb3b2",
+      "row_count": 59,
+      "test_indices_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9"
+    },
+    {
+      "group": "G2",
+      "fold": 1,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold01.csv",
+      "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+      "row_count": 60,
+      "test_indices_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64"
+    },
+    {
+      "group": "G2",
+      "fold": 2,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold02.csv",
+      "sha256": "df619dcb45f373fa0e347408e2ccca3ef856262732e24efcb0faee2db260fe5e",
+      "row_count": 60,
+      "test_indices_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d"
+    },
+    {
+      "group": "G2",
+      "fold": 3,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold03.csv",
+      "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+      "row_count": 60,
+      "test_indices_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76"
+    },
+    {
+      "group": "G2",
+      "fold": 4,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold04.csv",
+      "sha256": "013fb4173364f15ef32a4e7c91932ab77b2ad43e159c258a4d9000e5deb18d87",
+      "row_count": 60,
+      "test_indices_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554"
+    },
+    {
+      "group": "G2",
+      "fold": 5,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold05.csv",
+      "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+      "row_count": 60,
+      "test_indices_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657"
+    },
+    {
+      "group": "G2",
+      "fold": 6,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold06.csv",
+      "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+      "row_count": 60,
+      "test_indices_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e"
+    },
+    {
+      "group": "G2",
+      "fold": 7,
+      "status": "NEW_FORMAL",
+      "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/groups/G2/predictions/fold07.csv",
+      "sha256": "d550ca877c1df96fc948f1ec49324e249fc9b8f5eaaa782fce52b3d2e6997a49",
+      "row_count": 60,
+      "test_indices_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b"
+    },
+    {
+      "group": "G2",
+      "fold": 8,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold08.csv",
+      "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+      "row_count": 60,
+      "test_indices_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1"
+    },
+    {
+      "group": "G2",
+      "fold": 9,
+      "status": "INHERITED_S02",
+      "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02/predictions/fold09.csv",
+      "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+      "row_count": 59,
+      "test_indices_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b"
+    },
+    {
+      "group": "G2",
+      "fold": 10,
+      "status": "NEW_FORMAL",
+      "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/groups/G2/predictions/fold10.csv",
+      "sha256": "5aaa80952b147c423fae070f44e461d0c6f01a31e24b29b5edf903e33301e359",
+      "row_count": 59,
+      "test_indices_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9"
+    }
+  ],
+  "formal_new_folds": {
+    "G1": [
+      7,
+      10
+    ],
+    "G2": [
+      7,
+      10
+    ]
+  },
+  "inherited_folds": {
+    "G1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "G2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ]
+  }
+}
