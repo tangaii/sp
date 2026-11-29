@@ -1,0 +1,1108 @@
+{
+  "status": "PASS",
+  "groups": {
+    "A2": {
+      "native_to_full_corrected": 0,
+      "native_to_full_harmed": 0,
+      "residual_off_exact_native_all_folds": true,
+      "spectral_only_correct": 564,
+      "complement_only_correct": 564,
+      "max_cam_residual_ratio": 0.07997635006904602,
+      "mean_cam_residual_ratio": 0.04524087244644761,
+      "shared_gradient_fraction_max": 0.001,
+      "jsl_gradient_norm_mean": 0.058388042356818916,
+      "top_two_pair_counts": {
+        "0-1": 1816,
+        "0-2": 135,
+        "1-0": 1774,
+        "1-2": 940,
+        "2-0": 40,
+        "2-1": 677
+      },
+      "added_subset": [
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 3,
+          "native_correct": 3,
+          "full_correct": 3,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0,
+          "residual_exact_zero": true
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 4,
+          "native_correct": 4,
+          "full_correct": 4,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0,
+          "residual_exact_zero": true
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 6,
+          "native_correct": 6,
+          "full_correct": 6,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0,
+          "residual_exact_zero": true
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 4,
+          "native_correct": 4,
+          "full_correct": 4,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0,
+          "residual_exact_zero": true
+        }
+      ],
+      "intervention_effects": {
+        "native_to_full_corrected": 0,
+        "native_to_full_harmed": 0,
+        "spectral_only_corrected": 0,
+        "spectral_only_harmed": 0,
+        "complement_only_corrected": 0,
+        "complement_only_harmed": 0,
+        "full_changed_count": 0,
+        "spectral_only_changed_count": 0,
+        "complement_only_changed_count": 0,
+        "folds": 10
+      },
+      "margin_native_mean_test_mean": 2.3960190304176154,
+      "margin_full_mean_test_mean": 2.664836573624078,
+      "margin_delta_mean_test_mean": 0.2688175432064629,
+      "margin_full_minus_native_max_abs": 0.5665285065770149,
+      "jsl_loss_trajectory": {
+        "finite": true,
+        "epoch11_mean": 0.7407080113887787,
+        "terminal_mean": 0.35070284008979796,
+        "minimum_mean": 0.054426633194088934,
+        "trajectory_mean": 0.33941344757376046
+      },
+      "margin_delta_mean_test_min": 0.050690382340196835,
+      "margin_delta_mean_test_max": 0.4656042713051041
+    },
+    "A3": {
+      "native_to_full_corrected": 0,
+      "native_to_full_harmed": 0,
+      "residual_off_exact_native_all_folds": true,
+      "spectral_only_correct": 564,
+      "complement_only_correct": 564,
+      "max_cam_residual_ratio": 0.07997666299343109,
+      "mean_cam_residual_ratio": 0.04683650294318795,
+      "shared_gradient_fraction_max": 0.001,
+      "jsl_gradient_norm_mean": 0.0573244531173259,
+      "top_two_pair_counts": {
+        "0-1": 1943,
+        "0-2": 12,
+        "1-0": 1787,
+        "1-2": 936,
+        "2-0": 60,
+        "2-1": 661
+      },
+      "added_subset": [
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 3,
+          "native_correct": 3,
+          "full_correct": 3,
+          "residual_ratio_max": 0.011694462038576603,
+          "residual_ratio_mean": 0.011442459188401699,
+          "residual_cap_pass": true
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 4,
+          "native_correct": 4,
+          "full_correct": 4,
+          "residual_ratio_max": 0.053311221301555634,
+          "residual_ratio_mean": 0.04617062956094742,
+          "residual_cap_pass": true
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 6,
+          "native_correct": 6,
+          "full_correct": 6,
+          "residual_ratio_max": 0.06305503100156784,
+          "residual_ratio_mean": 0.05439022555947304,
+          "residual_cap_pass": true
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 0,
+          "native_correct": 0,
+          "full_correct": 0,
+          "residual_ratio_max": 0.0,
+          "residual_ratio_mean": 0.0
+        },
+        {
+          "registered_count": 4,
+          "native_correct": 4,
+          "full_correct": 4,
+          "residual_ratio_max": 0.07912082970142365,
+          "residual_ratio_mean": 0.0692133978009224,
+          "residual_cap_pass": true
+        }
+      ],
+      "intervention_effects": {
+        "native_to_full_corrected": 0,
+        "native_to_full_harmed": 0,
+        "spectral_only_corrected": 0,
+        "spectral_only_harmed": 0,
+        "complement_only_corrected": 0,
+        "complement_only_harmed": 0,
+        "full_changed_count": 0,
+        "spectral_only_changed_count": 0,
+        "complement_only_changed_count": 0,
+        "folds": 10
+      },
+      "margin_native_mean_test_mean": 2.4226592755344787,
+      "margin_full_mean_test_mean": 2.7053118672001166,
+      "margin_delta_mean_test_mean": 0.2826525916656385,
+      "margin_full_minus_native_max_abs": 0.5722640007734299,
+      "jsl_loss_trajectory": {
+        "finite": true,
+        "epoch11_mean": 0.7418622374534607,
+        "terminal_mean": 0.42793174609541895,
+        "minimum_mean": 0.058915617689490316,
+        "trajectory_mean": 0.3487664538665486
+      },
+      "margin_delta_mean_test_min": 0.050690382340196835,
+      "margin_delta_mean_test_max": 0.4656042713051041
+    }
+  },
+  "darg_mechanism": {
+    "A1": {
+      "status": "PASS",
+      "anchor_modality": "COGNITIVE_TEST",
+      "anchor_index": 4,
+      "controls": {
+        "full": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 559,
+          "relation_edge_count_mean_by_modality": [
+            454.9,
+            1814.4,
+            2880.5,
+            2363.0,
+            13846.8,
+            2518.3
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.20867940187454223,
+            0.5192758321762085,
+            0.4941025197505951,
+            0.5391665816307067,
+            0.5856858670711518,
+            0.5505796015262604
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.01036436166614294,
+            0.015991815951565513,
+            0.00210758277826244,
+            0.010028216562932356,
+            0.4668665505945683,
+            0.0076089805093943145
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.007464998215436935,
+            0.011635608988581226,
+            0.0012275171131477692,
+            0.008343137562042103,
+            0.4030764829367399,
+            0.007133375643752516
+          ],
+          "message_norm_mean_by_modality": [
+            6.171691679954529,
+            3.767897131294012,
+            1.0605819379910826,
+            1.121300198647441,
+            0.9180465349985752,
+            1.3059916313737632
+          ],
+          "direct_message_norm_mean_by_modality": [
+            4.904769411950838e-07,
+            4.7311407733729995e-07,
+            3.89408115475387e-10,
+            1.2178263513185074e-07,
+            2.7188376498088475e-05,
+            9.79746795359837e-09
+          ],
+          "logit_delta_norm_mean": 0.0,
+          "logit_delta_norm_max": 0.0,
+          "logit_delta_max_abs_mean": 0.0
+        },
+        "direct_off": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 559,
+          "relation_edge_count_mean_by_modality": [
+            454.9,
+            1814.4,
+            2880.5,
+            2363.0,
+            13846.8,
+            2518.3
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.20867940187454223,
+            0.5192758321762085,
+            0.4941025197505951,
+            0.5391665816307067,
+            0.5856858670711518,
+            0.5505796015262604
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.01036436166614294,
+            0.015991815951565513,
+            0.00210758277826244,
+            0.010028216562932356,
+            0.4668665505945683,
+            0.0076089805093943145
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.007464998215436935,
+            0.011635608988581226,
+            0.0012275171131477692,
+            0.008343137562042103,
+            0.4030764829367399,
+            0.007133375643752516
+          ],
+          "message_norm_mean_by_modality": [
+            6.171691679954529,
+            3.767897131294012,
+            1.0605819379910826,
+            1.121300198647441,
+            0.9180465349985752,
+            1.3059916313737632
+          ],
+          "direct_message_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logit_delta_norm_mean": 3.5953016549683526e-06,
+          "logit_delta_norm_max": 8.949607945396565e-06,
+          "logit_delta_max_abs_mean": 1.315772533416748e-06
+        },
+        "disease_neutral": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 559,
+          "relation_edge_count_mean_by_modality": [
+            454.9,
+            1814.4,
+            2880.5,
+            2363.0,
+            13846.8,
+            2518.3
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.20867940187454223,
+            0.5192758321762085,
+            0.4941025197505951,
+            0.5391665816307067,
+            0.5856858670711518,
+            0.5505796015262604
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "message_norm_mean_by_modality": [
+            6.171691060066223,
+            3.7678968660533427,
+            1.0605819469317794,
+            1.1213000919206935,
+            0.918047892319737,
+            1.3059897638857365
+          ],
+          "direct_message_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logit_delta_norm_mean": 6.113975546213623e-05,
+          "logit_delta_norm_max": 0.00021041098807472736,
+          "logit_delta_max_abs_mean": 2.9815733432769777e-05
+        },
+        "cognitive_graph_off": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 559,
+          "relation_edge_count_mean_by_modality": [
+            454.9,
+            1814.4,
+            2880.5,
+            2363.0,
+            13846.8,
+            2518.3
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.20867940187454223,
+            0.5192758321762085,
+            0.4941025197505951,
+            0.5391665816307067,
+            0.5856858670711518,
+            0.5505796015262604
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.01036436166614294,
+            0.015991815951565513,
+            0.00210758277826244,
+            0.010028216562932356,
+            0.0,
+            0.0076089805093943145
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.007464998215436935,
+            0.011635608988581226,
+            0.0012275171131477692,
+            0.008343137562042103,
+            0.0,
+            0.007133375643752516
+          ],
+          "message_norm_mean_by_modality": [
+            6.171691679954529,
+            3.767897131294012,
+            1.0605819379910826,
+            1.121300198647441,
+            0.918047892319737,
+            1.3059916313737632
+          ],
+          "direct_message_norm_mean_by_modality": [
+            4.904769411950838e-07,
+            4.7311407733729995e-07,
+            3.89408115475387e-10,
+            1.2178263513185074e-07,
+            0.0,
+            9.79746795359837e-09
+          ],
+          "logit_delta_norm_mean": 1.9377271974008182e-05,
+          "logit_delta_norm_max": 3.668216595542617e-05,
+          "logit_delta_max_abs_mean": 1.0664761066436768e-05
+        },
+        "score_permuted": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 559,
+          "relation_edge_count_mean_by_modality": [
+            454.9,
+            1814.4,
+            2880.5,
+            2363.0,
+            13846.8,
+            2518.3
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.20867940187454223,
+            0.5192758321762085,
+            0.4941025197505951,
+            0.5391665816307067,
+            0.5856858670711518,
+            0.5505796015262604
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.010366522893309593,
+            0.01599244532699231,
+            0.0021087016240926458,
+            0.010064435785170644,
+            0.46621012277901175,
+            0.0076153946371050555
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.0074671882204711435,
+            0.01164249898865819,
+            0.0012284609867492691,
+            0.008364018832799048,
+            0.40208720080554483,
+            0.007132527534849942
+          ],
+          "message_norm_mean_by_modality": [
+            6.171691763401031,
+            3.767902696877718,
+            1.0605819408781827,
+            1.1212999844245133,
+            0.91803612614749,
+            1.3059917222708464
+          ],
+          "direct_message_norm_mean_by_modality": [
+            5.066658047780947e-07,
+            4.6650212581766937e-07,
+            1.1938834741783906e-10,
+            1.058950718280105e-07,
+            2.6716178444985418e-05,
+            8.701578080305693e-09
+          ],
+          "logit_delta_norm_mean": 8.090311339401524e-05,
+          "logit_delta_norm_max": 0.0002841160458046943,
+          "logit_delta_max_abs_mean": 3.248751163482666e-05
+        }
+      }
+    },
+    "A2": {
+      "status": "PASS",
+      "anchor_modality": "COGNITIVE_TEST",
+      "anchor_index": 4,
+      "controls": {
+        "full": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            407.9,
+            1769.4,
+            2843.8,
+            2383.1,
+            15592.4,
+            2527.5
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2071462392807007,
+            0.5266792356967926,
+            0.4994096696376801,
+            0.5534255653619766,
+            0.6011387288570404,
+            0.5512857973575592
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.009936654381453991,
+            0.017892051744274794,
+            0.0020536620184429923,
+            0.012263040780089796,
+            0.5365395408123732,
+            0.008767353152506985
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.007149029150605201,
+            0.013242687517777085,
+            0.0013010014095925725,
+            0.010499175934819504,
+            0.46888135485351085,
+            0.008022061325027608
+          ],
+          "message_norm_mean_by_modality": [
+            5.570090982317924,
+            4.309456039965153,
+            2.0634904787526467,
+            0.8035383723776931,
+            0.9225450001395075,
+            1.204952236090321
+          ],
+          "direct_message_norm_mean_by_modality": [
+            4.482327312871348e-07,
+            5.472839713860367e-07,
+            2.44787679969799e-10,
+            1.4720272640822428e-07,
+            3.136578325211303e-05,
+            1.3793461751260283e-08
+          ],
+          "logit_delta_norm_mean": 0.0,
+          "logit_delta_norm_max": 0.0,
+          "logit_delta_max_abs_mean": 0.0
+        },
+        "direct_off": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            407.9,
+            1769.4,
+            2843.8,
+            2383.1,
+            15592.4,
+            2527.5
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2071462392807007,
+            0.5266792356967926,
+            0.4994096696376801,
+            0.5534255653619766,
+            0.6011387288570404,
+            0.5512857973575592
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.009936654381453991,
+            0.017892051744274794,
+            0.0020536620184429923,
+            0.012263040780089796,
+            0.5365395408123732,
+            0.008767353152506985
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.007149029150605201,
+            0.013242687517777085,
+            0.0013010014095925725,
+            0.010499175934819504,
+            0.46888135485351085,
+            0.008022061325027608
+          ],
+          "message_norm_mean_by_modality": [
+            5.570090982317924,
+            4.309456039965153,
+            2.0634904787526467,
+            0.8035383723776931,
+            0.9225450001395075,
+            1.204952236090321
+          ],
+          "direct_message_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logit_delta_norm_mean": 3.818504455921356e-06,
+          "logit_delta_norm_max": 8.041537512326613e-06,
+          "logit_delta_max_abs_mean": 1.5377998352050782e-06
+        },
+        "disease_neutral": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            407.9,
+            1769.4,
+            2843.8,
+            2383.1,
+            15592.4,
+            2527.5
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2071462392807007,
+            0.5266792356967926,
+            0.4994096696376801,
+            0.5534255653619766,
+            0.6011387288570404,
+            0.5512857973575592
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "message_norm_mean_by_modality": [
+            5.570093918591738,
+            4.3094613865017894,
+            2.0634905690792946,
+            0.8035383830953379,
+            0.9225357999297558,
+            1.2049514988670125
+          ],
+          "direct_message_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logit_delta_norm_mean": 5.0621386435523164e-05,
+          "logit_delta_norm_max": 0.0002178671129513532,
+          "logit_delta_max_abs_mean": 2.3738294839859008e-05
+        },
+        "cognitive_graph_off": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            407.9,
+            1769.4,
+            2843.8,
+            2383.1,
+            15592.4,
+            2527.5
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2071462392807007,
+            0.5266792356967926,
+            0.4994096696376801,
+            0.5534255653619766,
+            0.6011387288570404,
+            0.5512857973575592
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.009936654381453991,
+            0.017892051744274794,
+            0.0020536620184429923,
+            0.012263040780089796,
+            0.0,
+            0.008767353152506985
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.007149029150605201,
+            0.013242687517777085,
+            0.0013010014095925725,
+            0.010499175934819504,
+            0.0,
+            0.008022061325027608
+          ],
+          "message_norm_mean_by_modality": [
+            5.570090982317924,
+            4.309456039965153,
+            2.0634904787526467,
+            0.8035383723776931,
+            0.9225357999297558,
+            1.204952236090321
+          ],
+          "direct_message_norm_mean_by_modality": [
+            4.482327312871348e-07,
+            5.472839713860367e-07,
+            2.44787679969799e-10,
+            1.4720272640822428e-07,
+            0.0,
+            1.3793461751260283e-08
+          ],
+          "logit_delta_norm_mean": 3.0154916748870166e-05,
+          "logit_delta_norm_max": 0.0001974155893549323,
+          "logit_delta_max_abs_mean": 1.6707181930541993e-05
+        },
+        "score_permuted": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            407.9,
+            1769.4,
+            2843.8,
+            2383.1,
+            15592.4,
+            2527.5
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2071462392807007,
+            0.5266792356967926,
+            0.4994096696376801,
+            0.5534255653619766,
+            0.6011387288570404,
+            0.5512857973575592
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.009936337918043136,
+            0.017901405668817462,
+            0.0020550786415697076,
+            0.012291556457057595,
+            0.5356135442852974,
+            0.008773654760443606
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.007148363254964351,
+            0.01325476444326341,
+            0.0013022377839661202,
+            0.010509580821963026,
+            0.46753385849297047,
+            0.008021042961627246
+          ],
+          "message_norm_mean_by_modality": [
+            5.570093633234501,
+            4.309455044567585,
+            2.0634918116324115,
+            0.803538322844247,
+            0.9225175219937227,
+            1.204951811360661
+          ],
+          "direct_message_norm_mean_by_modality": [
+            4.2991935345071397e-07,
+            5.420084999485653e-07,
+            3.050775420915947e-10,
+            1.4065213305158863e-07,
+            3.0509525049637887e-05,
+            1.2672114900469378e-08
+          ],
+          "logit_delta_norm_mean": 7.527594536895776e-05,
+          "logit_delta_norm_max": 0.0003318466478958726,
+          "logit_delta_max_abs_mean": 4.169568419456482e-05
+        }
+      }
+    },
+    "A3": {
+      "status": "PASS",
+      "anchor_modality": "COGNITIVE_TEST",
+      "anchor_index": 4,
+      "controls": {
+        "full": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            308.2,
+            1832.2,
+            2835.3,
+            2389.9,
+            13046.1,
+            2518.6
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2068754553794861,
+            0.5261006891727448,
+            0.4996456176042557,
+            0.5546671211719513,
+            0.5972228825092316,
+            0.555041766166687
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.00947972685098648,
+            0.019407271943055093,
+            0.0022506723427795803,
+            0.013369923527352511,
+            0.5258237887173891,
+            0.009736552849062718
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.006825349479913712,
+            0.014341658353805542,
+            0.0015218878412269986,
+            0.011466429621214047,
+            0.45147961713373663,
+            0.008879719124524853
+          ],
+          "message_norm_mean_by_modality": [
+            5.840812182426452,
+            4.36428225338459,
+            2.060626489832066,
+            0.794881763189187,
+            0.9300498761120253,
+            1.249058610573411
+          ],
+          "direct_message_norm_mean_by_modality": [
+            5.936856723565143e-07,
+            5.529424633721192e-07,
+            9.49833074258971e-10,
+            1.601325708922019e-07,
+            3.2323023515346e-05,
+            1.2955015221693955e-08
+          ],
+          "logit_delta_norm_mean": 0.0,
+          "logit_delta_norm_max": 0.0,
+          "logit_delta_max_abs_mean": 0.0
+        },
+        "direct_off": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            308.2,
+            1832.2,
+            2835.3,
+            2389.9,
+            13046.1,
+            2518.6
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2068754553794861,
+            0.5261006891727448,
+            0.4996456176042557,
+            0.5546671211719513,
+            0.5972228825092316,
+            0.555041766166687
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.00947972685098648,
+            0.019407271943055093,
+            0.0022506723427795803,
+            0.013369923527352511,
+            0.5258237887173891,
+            0.009736552849062718
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.006825349479913712,
+            0.014341658353805542,
+            0.0015218878412269986,
+            0.011466429621214047,
+            0.45147961713373663,
+            0.008879719124524853
+          ],
+          "message_norm_mean_by_modality": [
+            5.840812182426452,
+            4.36428225338459,
+            2.060626489832066,
+            0.794881763189187,
+            0.9300498761120253,
+            1.249058610573411
+          ],
+          "direct_message_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logit_delta_norm_mean": 3.6866365235255217e-06,
+          "logit_delta_norm_max": 6.895616024849005e-06,
+          "logit_delta_max_abs_mean": 1.519918441772461e-06
+        },
+        "disease_neutral": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            308.2,
+            1832.2,
+            2835.3,
+            2389.9,
+            13046.1,
+            2518.6
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2068754553794861,
+            0.5261006891727448,
+            0.4996456176042557,
+            0.5546671211719513,
+            0.5972228825092316,
+            0.555041766166687
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "message_norm_mean_by_modality": [
+            5.8408145070075985,
+            4.364287483692169,
+            2.060626581404358,
+            0.7948818156294237,
+            0.9300401399377733,
+            1.2490577956661582
+          ],
+          "direct_message_norm_mean_by_modality": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logit_delta_norm_mean": 5.667029158757941e-05,
+          "logit_delta_norm_max": 0.0002178671129513532,
+          "logit_delta_max_abs_mean": 2.7081370353698732e-05
+        },
+        "cognitive_graph_off": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            308.2,
+            1832.2,
+            2835.3,
+            2389.9,
+            13046.1,
+            2518.6
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2068754553794861,
+            0.5261006891727448,
+            0.4996456176042557,
+            0.5546671211719513,
+            0.5972228825092316,
+            0.555041766166687
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.00947972685098648,
+            0.019407271943055093,
+            0.0022506723427795803,
+            0.013369923527352511,
+            0.0,
+            0.009736552849062718
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.006825349479913712,
+            0.014341658353805542,
+            0.0015218878412269986,
+            0.011466429621214047,
+            0.0,
+            0.008879719124524853
+          ],
+          "message_norm_mean_by_modality": [
+            5.840812182426452,
+            4.36428225338459,
+            2.060626489832066,
+            0.794881763189187,
+            0.9300401399377733,
+            1.249058610573411
+          ],
+          "direct_message_norm_mean_by_modality": [
+            5.936856723565143e-07,
+            5.529424633721192e-07,
+            9.49833074258971e-10,
+            1.601325708922019e-07,
+            0.0,
+            1.2955015221693955e-08
+          ],
+          "logit_delta_norm_mean": 3.1050342659000305e-05,
+          "logit_delta_norm_max": 0.0001974155893549323,
+          "logit_delta_max_abs_mean": 1.7097592353820802e-05
+        },
+        "score_permuted": {
+          "changed_from_full_total": 0,
+          "argmax_flip_total": 0,
+          "correct_total": 564,
+          "relation_edge_count_mean_by_modality": [
+            308.2,
+            1832.2,
+            2835.3,
+            2389.9,
+            13046.1,
+            2518.6
+          ],
+          "signed_relation_mean_mean_by_modality": [
+            0.2068754553794861,
+            0.5261006891727448,
+            0.4996456176042557,
+            0.5546671211719513,
+            0.5972228825092316,
+            0.555041766166687
+          ],
+          "disease_delta_norm_mean_by_modality": [
+            0.009480005502700806,
+            0.019410460931248964,
+            0.0022534609233844094,
+            0.013402456068433821,
+            0.5251650288701057,
+            0.009747414491721429
+          ],
+          "direct_delta_norm_mean_by_modality": [
+            0.006826530210673809,
+            0.014353342214599251,
+            0.0015249810632667505,
+            0.011484093789476901,
+            0.4504112582653761,
+            0.008882350730709731
+          ],
+          "message_norm_mean_by_modality": [
+            5.840814244747162,
+            4.364281404018402,
+            2.0606278234161435,
+            0.7948817598479309,
+            0.9300213637878187,
+            1.2490582894533873
+          ],
+          "direct_message_norm_mean_by_modality": [
+            5.66262087886571e-07,
+            5.588059096339748e-07,
+            3.3002134189503985e-10,
+            1.4438877369293834e-07,
+            3.19467008466745e-05,
+            1.1865616451889326e-08
+          ],
+          "logit_delta_norm_mean": 7.928601298772265e-05,
+          "logit_delta_norm_max": 0.0003318466478958726,
+          "logit_delta_max_abs_mean": 4.132688045501709e-05
+        }
+      }
+    }
+  }
+}

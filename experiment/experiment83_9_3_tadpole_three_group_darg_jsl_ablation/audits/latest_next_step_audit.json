@@ -1,0 +1,342 @@
+{
+  "status": "PASS",
+  "audit_scope": "Latest restored checkpoint, one deterministic optimizer step, patient prediction path",
+  "runtime_note": "PyTorch Adam low bits vary across restored allocations in this environment. Prediction equality is the deterministic replay criterion. Parameter and optimizer bitwise fields are reported separately.",
+  "rows": [
+    {
+      "group": "A1",
+      "fold": 1,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 2,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 3,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 4,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 5,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 6,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 7,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 8,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 9,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A1",
+      "fold": 10,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 1,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 2,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 3,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 4,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 5,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 6,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 7,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 8,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 9,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A2",
+      "fold": 10,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 1,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 2,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 3,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 4,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 5,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 6,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 7,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 8,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 9,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "rng_equal": true
+    },
+    {
+      "group": "A3",
+      "fold": 10,
+      "status": "PASS_PREDICTION_REPLAY",
+      "prediction_equal": true,
+      "probability_equal": true,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "rng_equal": true
+    }
+  ],
+  "counts": {
+    "A1": 10,
+    "A2": 10,
+    "A3": 10
+  }
+}

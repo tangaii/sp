@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "formal_training_folds": 30,
+  "groups": {
+    "A1": {
+      "best": 10,
+      "latest": 10
+    },
+    "A2": {
+      "best": 10,
+      "latest": 10
+    },
+    "A3": {
+      "best": 10,
+      "latest": 10
+    }
+  },
+  "historical_h0": {
+    "best_replayed": 10,
+    "retrained": false
+  },
+  "formal_training_status": "COMPLETE",
+  "pre_training_group_seals": {
+    "A1": "SEALED_BEFORE_TRAINING",
+    "A2": "SEALED_BEFORE_TRAINING",
+    "A3": "SEALED_BEFORE_TRAINING"
+  },
+  "post_training_audit_only_changes": [
+    "replay_e8393.py audit path",
+    "log formatting helper and reconstructed author-format logs",
+    "resume guard and selected-fold checkpoint recovery path"
+  ],
+  "log_reconstruction_status": "PASS_FROM_LOCKED_WARMUP_AND_LATEST_HISTORIES",
+  "latest_next_step_audit": "audits/latest_next_step_audit.json",
+  "current_recovery_source_sha256": "b01dd2fddbc5659bed54c34144eb46ab22a6cbd30f8f1b2f42e72935f1f85dd1"
+}

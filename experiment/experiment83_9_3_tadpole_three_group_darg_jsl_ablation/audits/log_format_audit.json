@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "format": "result_Tadpole.txt",
+  "max_epoch_display": "/450",
+  "fields": [
+    "epoch/max_epoch",
+    "trn-loss-MF",
+    "trn-loss-MF",
+    "trn-loss-MF",
+    "trn-auc",
+    "acc",
+    "val-auc",
+    "acc"
+  ],
+  "groups": {
+    "A1": {
+      "path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/logs/A1_result_Tadpole.txt",
+      "folds": 10,
+      "counter_lines": 10,
+      "epoch_lines": 3152,
+      "bad_lines": 0,
+      "fold_boundaries_have_epoch_zero": true,
+      "status": "PASS"
+    },
+    "A2": {
+      "path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/logs/A2_result_Tadpole.txt",
+      "folds": 10,
+      "counter_lines": 10,
+      "epoch_lines": 3246,
+      "bad_lines": 0,
+      "fold_boundaries_have_epoch_zero": true,
+      "status": "PASS"
+    },
+    "A3": {
+      "path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/logs/A3_result_Tadpole.txt",
+      "folds": 10,
+      "counter_lines": 10,
+      "epoch_lines": 3316,
+      "bad_lines": 0,
+      "fold_boundaries_have_epoch_zero": true,
+      "status": "PASS"
+    }
+  }
+}

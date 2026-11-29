@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "required_components": {
+    "GFR": "code/common/fidelity_model.py",
+    "GraphLearn": "code/common/fidelity_model.py",
+    "GCN": "code/common/fidelity_model.py",
+    "CAM": "code/common/fidelity_model.py",
+    "RES": "code/common/fidelity_model.py",
+    "DARG_runtime": "code/common/scmr_runtime.py",
+    "Positive_DCR": "code/common/scmr_runtime.py",
+    "Paper_ALoss": "code/historical_runner.py",
+    "JSL_adaptation": "code/jsl_tadpole.py"
+  },
+  "sha256": {
+    "GFR": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "GraphLearn": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "GCN": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "CAM": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "RES": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "DARG_runtime": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+    "Positive_DCR": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+    "Paper_ALoss": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+    "JSL_adaptation": "5d07d27fb1961ed38c83e6fc5571b0fc9505601752e6561afd95a4df52f56fa5"
+  },
+  "darg_locks": {
+    "relation_bce": 0.05,
+    "conditional_adversarial": 0.01,
+    "preservation": 0.01,
+    "paper_aloss": 0.01
+  },
+  "cognitive_anchor_index": 4,
+  "dpsl_enabled": false,
+  "jsl_only_new_module": true
+}

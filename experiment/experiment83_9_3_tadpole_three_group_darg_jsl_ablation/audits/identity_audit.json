@@ -1,0 +1,220 @@
+{
+  "experiment": "Experiment 83.9.3",
+  "status": "PASS",
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "overlap_total": 17,
+  "rows": [
+    {
+      "fold": 1,
+      "original_train_sha": "a6c4e5ffaeaca36357dc8a5a1ef1b3311af8ca3b09ebe291a99a91d946079efd",
+      "extended_train_sha": "a6c4e5ffaeaca36357dc8a5a1ef1b3311af8ca3b09ebe291a99a91d946079efd",
+      "test_sha": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "relation_pair_sha": "7d3084529cff8dc3034ab6a6425168427df47bb4105c07edb1683c365482880a",
+      "relation_target_sha": "0b3088cb6512daa0c9c9dcc26a12c3d0724ef37dadfa97a2947eeb10bb87181f",
+      "overlap_identity_sha": "f4af99991bffd0819142a93ff3be197faddc62ed3547f4c3fbfe8cc4816a4268",
+      "original_train_count": 538,
+      "extended_train_count": 538,
+      "test_count": 60,
+      "added_count": 0,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 2,
+      "original_train_sha": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+      "extended_train_sha": "6d7a2f28f1fd64d134c13a84d9a1c486ee645403c00a09c133b0da40235c43c5",
+      "test_sha": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "relation_pair_sha": "a3930197f47d634ffff6fd1c40d454709bb48dca948b8ac30f582ee86763c315",
+      "relation_target_sha": "70e2a1cc7aa844001477f695d428ac9662299dd0d0eb66dc1b012862de04db37",
+      "overlap_identity_sha": "11976a77790d62dbb09a7e5772fbc1e3cd5611f6702450b8d1450c7d69a7f5b3",
+      "original_train_count": 538,
+      "extended_train_count": 541,
+      "test_count": 60,
+      "added_count": 3,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 3,
+      "original_train_sha": "8eb95693f30d10cb382a2413f96600c18c588f7d84e8c13670a3c22489668d2d",
+      "extended_train_sha": "8eb95693f30d10cb382a2413f96600c18c588f7d84e8c13670a3c22489668d2d",
+      "test_sha": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "relation_pair_sha": "e9ffc68fdcc513cf1f529d848ff98fac05ae340f3ea9278931228c7f7e3b674d",
+      "relation_target_sha": "8e633318c64d4ca36c2511cdac4a5a9e98e2e2c7929543d83324b9f02e62b932",
+      "overlap_identity_sha": "f4af99991bffd0819142a93ff3be197faddc62ed3547f4c3fbfe8cc4816a4268",
+      "original_train_count": 538,
+      "extended_train_count": 538,
+      "test_count": 60,
+      "added_count": 0,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 4,
+      "original_train_sha": "3df000d0220c65474b8c4af50775a55f1166b76a7b02a20cbe2cd9043735932a",
+      "extended_train_sha": "1cb424857e515950861bd2f555239ab82e388a3b85f0be73e7aaedb0d658eab0",
+      "test_sha": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "relation_pair_sha": "b6b850ca55219e38590c5bc146797fadb4fafe96db766f2daf855b3d6f1a2cfa",
+      "relation_target_sha": "062a2e97bbeecc0e1f1910f15c2398317126f90d059c14a0ab9e6e5e8ab21f52",
+      "overlap_identity_sha": "0d1171a2992a5989a2f93e9df97962fb9937924d8b0916909f04b7c70cf4e433",
+      "original_train_count": 538,
+      "extended_train_count": 542,
+      "test_count": 60,
+      "added_count": 4,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 5,
+      "original_train_sha": "4f50f5ea38a27bbf0bbdfd41b7ca8a94b2bf39ad1a4d6b4a0e6cbc5b88b211dd",
+      "extended_train_sha": "4f50f5ea38a27bbf0bbdfd41b7ca8a94b2bf39ad1a4d6b4a0e6cbc5b88b211dd",
+      "test_sha": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "relation_pair_sha": "5072f6253867abb5099c9dce878cc6ce7314c30b2169a3ea514dcc69e6ea992c",
+      "relation_target_sha": "45f10b7fb90810704773393893979b576d68d8334e197e900de999fa024d2552",
+      "overlap_identity_sha": "f4af99991bffd0819142a93ff3be197faddc62ed3547f4c3fbfe8cc4816a4268",
+      "original_train_count": 538,
+      "extended_train_count": 538,
+      "test_count": 60,
+      "added_count": 0,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 6,
+      "original_train_sha": "7c7da835ea609e4d311a721a6d08f08d81ee7c54137ca609239f1db61f61afc6",
+      "extended_train_sha": "7c7da835ea609e4d311a721a6d08f08d81ee7c54137ca609239f1db61f61afc6",
+      "test_sha": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "relation_pair_sha": "96c98d857fc078b357eadc98fd8c1acfd766900b868b376d2a35cf08e85c2260",
+      "relation_target_sha": "2e65b7c0e4dfe4ff8aeebe26c2951d05beb641c64ce2a1ad0b9fba8ca0257e58",
+      "overlap_identity_sha": "f4af99991bffd0819142a93ff3be197faddc62ed3547f4c3fbfe8cc4816a4268",
+      "original_train_count": 538,
+      "extended_train_count": 538,
+      "test_count": 60,
+      "added_count": 0,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 7,
+      "original_train_sha": "627d7228653effc710d3bcb7f34b8d31af1546692f15a287330327376277d435",
+      "extended_train_sha": "7b105f5bfe86162202be006c891f404146a617a3ac75f775fb0b5a0cf22c248e",
+      "test_sha": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "relation_pair_sha": "dbddf1e63b25ff30db8626d01d31d74a17952dd35a550f603e2dea3224505747",
+      "relation_target_sha": "bb580624a39f58fa528d91916fc4375fd1835b5f4250847bde4028459c09a486",
+      "overlap_identity_sha": "57a6d4ee0519229382ae0748a64403c2eb9bc7dae1a3a705bc18ee27b50d5a8e",
+      "original_train_count": 538,
+      "extended_train_count": 544,
+      "test_count": 60,
+      "added_count": 6,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 8,
+      "original_train_sha": "db5127419615bc285da7a0a7249c0e8fc4cdfb23e4434a0e670f3a24980aea8b",
+      "extended_train_sha": "db5127419615bc285da7a0a7249c0e8fc4cdfb23e4434a0e670f3a24980aea8b",
+      "test_sha": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "relation_pair_sha": "d1f2ef5f9c1392f3888ba5d9f816c30503a3f219b29d2155c74ec77c2f09ab33",
+      "relation_target_sha": "e974659b51591a3c7d35495b977fc131116978424777089e232d9338460a8466",
+      "overlap_identity_sha": "f4af99991bffd0819142a93ff3be197faddc62ed3547f4c3fbfe8cc4816a4268",
+      "original_train_count": 538,
+      "extended_train_count": 538,
+      "test_count": 60,
+      "added_count": 0,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 9,
+      "original_train_sha": "f6ad1a32f2b66a876a407e256ece110088fbdd625aee773d539b13fcbb772ed9",
+      "extended_train_sha": "f6ad1a32f2b66a876a407e256ece110088fbdd625aee773d539b13fcbb772ed9",
+      "test_sha": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "relation_pair_sha": "9982d2203256b540cdc9bf442e0e6ba1c3b492ae446765e2d9792fefae97c64f",
+      "relation_target_sha": "c68c3d52469cb4d258d48e1fe0104f7c8c01c77ef8fdcbe740baa2f8d8f815a4",
+      "overlap_identity_sha": "f4af99991bffd0819142a93ff3be197faddc62ed3547f4c3fbfe8cc4816a4268",
+      "original_train_count": 539,
+      "extended_train_count": 539,
+      "test_count": 59,
+      "added_count": 0,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    },
+    {
+      "fold": 10,
+      "original_train_sha": "18b55cb9d8177d4ab0b4e00dad06226ef519ec3e2a9828cedddb2236fb7c4066",
+      "extended_train_sha": "d83434055d6c584fb4dddaa1f3e64789cc8e27d41f7098bb6352ccec8f1f3d12",
+      "test_sha": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "relation_pair_sha": "b054f9be9f3ca9dea7641b6ae60584874d27d8671feb07fd1d84783abfe9ce59",
+      "relation_target_sha": "5b3c395016bdeb2cd9bf6f67d0f60d6d5a5f71d6f58c39969a6c25dc503c5648",
+      "overlap_identity_sha": "830ef3fd1b1bfa259d867b9c305eb064ae0ae3faf413bdd9b594ab4aa582258b",
+      "original_train_count": 539,
+      "extended_train_count": 543,
+      "test_count": 59,
+      "added_count": 4,
+      "group_equality": {
+        "A1": true,
+        "A2": true,
+        "A3": true
+      }
+    }
+  ],
+  "cross_group_membership_and_relation_identity": true,
+  "all_oof_index_coverage": {
+    "A1": {
+      "rows": 598,
+      "unique_indices": 598,
+      "duplicates": 0,
+      "missing": 0,
+      "probability_rows_sum_to_one": true
+    },
+    "A2": {
+      "rows": 598,
+      "unique_indices": 598,
+      "duplicates": 0,
+      "missing": 0,
+      "probability_rows_sum_to_one": true
+    },
+    "A3": {
+      "rows": 598,
+      "unique_indices": 598,
+      "duplicates": 0,
+      "missing": 0,
+      "probability_rows_sum_to_one": true
+    },
+    "H0": {
+      "rows": 598,
+      "unique_indices": 598,
+      "duplicates": 0,
+      "missing": 0,
+      "probability_rows_sum_to_one": true
+    }
+  }
+}

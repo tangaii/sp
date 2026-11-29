@@ -1,0 +1,1062 @@
+{
+  "status": "PASS",
+  "overlap": {
+    "status": "PASS",
+    "count": 17,
+    "class_counts": {
+      "0": 0,
+      "1": 12,
+      "2": 5
+    },
+    "rows": [
+      {
+        "fold": 2,
+        "csv_row_1based": 340,
+        "index_0based": 339,
+        "rid": "4419.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 2,
+        "csv_row_1based": 457,
+        "index_0based": 456,
+        "rid": "4197.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 2,
+        "csv_row_1based": 510,
+        "index_0based": 509,
+        "rid": "4417.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 270,
+        "index_0based": 269,
+        "rid": "2373.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 324,
+        "index_0based": 323,
+        "rid": "4356.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 357,
+        "index_0based": 356,
+        "rid": "4515.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 558,
+        "index_0based": 557,
+        "rid": "4949.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 4
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 255,
+        "index_0based": 254,
+        "rid": "2225.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 342,
+        "index_0based": 341,
+        "rid": "4431.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 445,
+        "index_0based": 444,
+        "rid": "4976.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 449,
+        "index_0based": 448,
+        "rid": "4281.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 4
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 542,
+        "index_0based": 541,
+        "rid": "4676.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 5
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 543,
+        "index_0based": 542,
+        "rid": "4686.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 6
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 310,
+        "index_0based": 309,
+        "rid": "4251.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 366,
+        "index_0based": 365,
+        "rid": "4556.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 559,
+        "index_0based": 558,
+        "rid": "4959.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 574,
+        "index_0based": 573,
+        "rid": "5054.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 4
+      }
+    ],
+    "identity_sha256": "8401891dfe88453e929ddad8d83ac2b008f0a937caa84c0cfe055a38c4f094f5"
+  },
+  "prepared": {
+    "status": "PASS",
+    "folds": {
+      "1": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "2": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 541,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "3": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "4": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 542,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "5": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "6": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "7": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 544,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "8": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "9": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 539,
+        "a3_legal_count": 539,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "10": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 539,
+        "a3_legal_count": 543,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      }
+    }
+  },
+  "label_permutation_audit": {
+    "status": "PASS",
+    "rows": [
+      {
+        "group": "A2",
+        "fold": 1,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 2,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 3,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 3,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 4,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 4,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 5,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 6,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 7,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 6,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 8,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 9,
+        "unregistered_test_count": 59,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A2",
+        "fold": 10,
+        "unregistered_test_count": 59,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 4,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": null,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 1,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": 0.0,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 2,
+        "unregistered_test_count": 57,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 3,
+        "registered_addition_label_permutation_loss_changed": true,
+        "a3_jsl_gradient_norm": 0.060133881866931915,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 3,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": 0.0,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 4,
+        "unregistered_test_count": 56,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 4,
+        "registered_addition_label_permutation_loss_changed": true,
+        "a3_jsl_gradient_norm": 0.06289573013782501,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 5,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": 0.0,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 6,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": 0.0,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 7,
+        "unregistered_test_count": 54,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 6,
+        "registered_addition_label_permutation_loss_changed": true,
+        "a3_jsl_gradient_norm": 0.047438278794288635,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 8,
+        "unregistered_test_count": 60,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": 0.0,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 9,
+        "unregistered_test_count": 59,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 0,
+        "registered_addition_label_permutation_loss_changed": null,
+        "a3_jsl_gradient_norm": 0.0,
+        "status": "PASS"
+      },
+      {
+        "group": "A3",
+        "fold": 10,
+        "unregistered_test_count": 55,
+        "unregistered_label_permutation_loss_unchanged": true,
+        "top2_route_label_invariant": true,
+        "registered_addition_count": 4,
+        "registered_addition_label_permutation_loss_changed": true,
+        "a3_jsl_gradient_norm": 0.06767572462558746,
+        "status": "PASS"
+      }
+    ],
+    "rule": "Unregistered test labels do not enter JSL loss. Registered additions are legal in A3. Top-2 routing is detached from labels."
+  },
+  "a3_gradient_residual_audit": {
+    "status": "PASS",
+    "gradient_nonzero_on_registered_folds": true,
+    "residual_cap_verified_in_best_replay": true,
+    "residual_cap": 0.08
+  }
+}

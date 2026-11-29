@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "formal_best_replayed": 30,
+  "formal_latest_replayed": 30,
+  "historical_h0_best_replayed": 10,
+  "oof_rows": {
+    "A1": 598,
+    "A2": 598,
+    "A3": 598,
+    "H0": 598
+  },
+  "best_latest_test_identity": true,
+  "training_overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+  "latest_next_step": {
+    "status": "PASS",
+    "formal_folds": 30,
+    "prediction_replay_pass": 30,
+    "probability_replay_pass": 30,
+    "parameter_state_bitwise_equal": 0,
+    "optimizer_state_bitwise_equal": 0,
+    "runtime_note": "PyTorch Adam low bits vary across restored allocations in this environment. Prediction equality is the deterministic replay criterion. Parameter and optimizer bitwise fields are reported separately."
+  },
+  "h0_metrics_match_user_reference": {
+    "ACC_mean": true,
+    "AUC_original_mean": true,
+    "AUC_probability_mean": true,
+    "correct": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "experiment": "Experiment 83.9.3",
+  "status": "PASS",
+  "scope": "A1 Fold 1 resume-path validation and repair",
+  "initial_probe": {
+    "action": "--resume on terminal Latest before terminal guard",
+    "original_best_sha256": "d09d4506a883e142c6b20397295c6c3d014d570492ed4551aaa613aeb9cf8b2a",
+    "original_latest_sha256": "6a6a7a7cfdd19986798570d609d9ab2014903c35d8de3efe3dda44678776203e",
+    "advanced_to_epoch": 263,
+    "probe_sha256": "9996111935bb61ac74d3f070126c606b0f4a0c777a28ecf060be6bf16a193958"
+  },
+  "repair": {
+    "source": "groups/A1/prepared/fold01.pt",
+    "best_epoch": 61,
+    "latest_epoch": 262,
+    "current_best_sha256": "8002125116076962c58fddf9481c1d1a0ffc438bb53efd32f806d400658039e6",
+    "current_latest_sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+    "best_metrics_unchanged": true,
+    "latest_metrics_unchanged": true
+  },
+  "terminal_guard": {
+    "status": "PASS",
+    "command": "python code/run_e8393.py --phase train --resume --groups A1 --folds 1",
+    "returned": "ALREADY_COMPLETE",
+    "checkpoint_sha_unchanged": true
+  }
+}

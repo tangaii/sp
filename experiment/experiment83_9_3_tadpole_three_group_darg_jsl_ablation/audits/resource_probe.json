@@ -1,0 +1,71 @@
+{
+  "experiment": "Experiment 83.9.3",
+  "status": "PASS",
+  "workers_tested": [
+    1,
+    2,
+    4,
+    8,
+    10
+  ],
+  "measurements": [
+    {
+      "workers": 1,
+      "batches": 24,
+      "seconds": 1.0296354070305824,
+      "batches_per_second": 23.30922172656709,
+      "memory": {
+        "allocated_bytes": 47104,
+        "reserved_bytes": 2097152,
+        "peak_allocated_bytes": 47104
+      }
+    },
+    {
+      "workers": 2,
+      "batches": 24,
+      "seconds": 0.05646470561623573,
+      "batches_per_second": 425.04427744858543,
+      "memory": {
+        "allocated_bytes": 47104,
+        "reserved_bytes": 2097152,
+        "peak_allocated_bytes": 47104
+      }
+    },
+    {
+      "workers": 4,
+      "batches": 24,
+      "seconds": 0.09540162235498428,
+      "batches_per_second": 251.56804892371008,
+      "memory": {
+        "allocated_bytes": 47104,
+        "reserved_bytes": 2097152,
+        "peak_allocated_bytes": 47104
+      }
+    },
+    {
+      "workers": 8,
+      "batches": 24,
+      "seconds": 0.12654852867126465,
+      "batches_per_second": 189.65056529692924,
+      "memory": {
+        "allocated_bytes": 47104,
+        "reserved_bytes": 2097152,
+        "peak_allocated_bytes": 47104
+      }
+    },
+    {
+      "workers": 10,
+      "batches": 24,
+      "seconds": 0.13070664182305336,
+      "batches_per_second": 183.61729492285835,
+      "memory": {
+        "allocated_bytes": 47104,
+        "reserved_bytes": 2097152,
+        "peak_allocated_bytes": 47104
+      }
+    }
+  ],
+  "worker_count": 2,
+  "gpu": "PPU-ZW810E",
+  "formal_training_processes": 1
+}

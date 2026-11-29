@@ -1,0 +1,1184 @@
+{
+  "experiment": "Experiment 83.9.3",
+  "status": "PASS",
+  "formal_training_allowed": true,
+  "data": {
+    "status": "PASS",
+    "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+    "shape": [
+      598,
+      365
+    ],
+    "class_counts": [
+      209,
+      315,
+      74
+    ],
+    "folds": {
+      "1": {
+        "original_train_sha": "a6c4e5ffaeaca36357dc8a5a1ef1b3311af8ca3b09ebe291a99a91d946079efd",
+        "extended_train_sha": "a6c4e5ffaeaca36357dc8a5a1ef1b3311af8ca3b09ebe291a99a91d946079efd",
+        "test_sha": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+        "original_train_count": 538,
+        "extended_train_count": 538,
+        "test_count": 60,
+        "added_idx": []
+      },
+      "2": {
+        "original_train_sha": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+        "extended_train_sha": "6d7a2f28f1fd64d134c13a84d9a1c486ee645403c00a09c133b0da40235c43c5",
+        "test_sha": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+        "original_train_count": 538,
+        "extended_train_count": 541,
+        "test_count": 60,
+        "added_idx": [
+          339,
+          456,
+          509
+        ]
+      },
+      "3": {
+        "original_train_sha": "8eb95693f30d10cb382a2413f96600c18c588f7d84e8c13670a3c22489668d2d",
+        "extended_train_sha": "8eb95693f30d10cb382a2413f96600c18c588f7d84e8c13670a3c22489668d2d",
+        "test_sha": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+        "original_train_count": 538,
+        "extended_train_count": 538,
+        "test_count": 60,
+        "added_idx": []
+      },
+      "4": {
+        "original_train_sha": "3df000d0220c65474b8c4af50775a55f1166b76a7b02a20cbe2cd9043735932a",
+        "extended_train_sha": "1cb424857e515950861bd2f555239ab82e388a3b85f0be73e7aaedb0d658eab0",
+        "test_sha": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+        "original_train_count": 538,
+        "extended_train_count": 542,
+        "test_count": 60,
+        "added_idx": [
+          269,
+          323,
+          356,
+          557
+        ]
+      },
+      "5": {
+        "original_train_sha": "4f50f5ea38a27bbf0bbdfd41b7ca8a94b2bf39ad1a4d6b4a0e6cbc5b88b211dd",
+        "extended_train_sha": "4f50f5ea38a27bbf0bbdfd41b7ca8a94b2bf39ad1a4d6b4a0e6cbc5b88b211dd",
+        "test_sha": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+        "original_train_count": 538,
+        "extended_train_count": 538,
+        "test_count": 60,
+        "added_idx": []
+      },
+      "6": {
+        "original_train_sha": "7c7da835ea609e4d311a721a6d08f08d81ee7c54137ca609239f1db61f61afc6",
+        "extended_train_sha": "7c7da835ea609e4d311a721a6d08f08d81ee7c54137ca609239f1db61f61afc6",
+        "test_sha": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+        "original_train_count": 538,
+        "extended_train_count": 538,
+        "test_count": 60,
+        "added_idx": []
+      },
+      "7": {
+        "original_train_sha": "627d7228653effc710d3bcb7f34b8d31af1546692f15a287330327376277d435",
+        "extended_train_sha": "7b105f5bfe86162202be006c891f404146a617a3ac75f775fb0b5a0cf22c248e",
+        "test_sha": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+        "original_train_count": 538,
+        "extended_train_count": 544,
+        "test_count": 60,
+        "added_idx": [
+          254,
+          341,
+          444,
+          448,
+          541,
+          542
+        ]
+      },
+      "8": {
+        "original_train_sha": "db5127419615bc285da7a0a7249c0e8fc4cdfb23e4434a0e670f3a24980aea8b",
+        "extended_train_sha": "db5127419615bc285da7a0a7249c0e8fc4cdfb23e4434a0e670f3a24980aea8b",
+        "test_sha": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+        "original_train_count": 538,
+        "extended_train_count": 538,
+        "test_count": 60,
+        "added_idx": []
+      },
+      "9": {
+        "original_train_sha": "f6ad1a32f2b66a876a407e256ece110088fbdd625aee773d539b13fcbb772ed9",
+        "extended_train_sha": "f6ad1a32f2b66a876a407e256ece110088fbdd625aee773d539b13fcbb772ed9",
+        "test_sha": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+        "original_train_count": 539,
+        "extended_train_count": 539,
+        "test_count": 59,
+        "added_idx": []
+      },
+      "10": {
+        "original_train_sha": "18b55cb9d8177d4ab0b4e00dad06226ef519ec3e2a9828cedddb2236fb7c4066",
+        "extended_train_sha": "d83434055d6c584fb4dddaa1f3e64789cc8e27d41f7098bb6352ccec8f1f3d12",
+        "test_sha": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+        "original_train_count": 539,
+        "extended_train_count": 543,
+        "test_count": 59,
+        "added_idx": [
+          309,
+          365,
+          558,
+          573
+        ]
+      }
+    },
+    "test_coverage": 598
+  },
+  "overlap": {
+    "status": "PASS",
+    "count": 17,
+    "class_counts": {
+      "0": 0,
+      "1": 12,
+      "2": 5
+    },
+    "rows": [
+      {
+        "fold": 2,
+        "csv_row_1based": 340,
+        "index_0based": 339,
+        "rid": "4419.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 2,
+        "csv_row_1based": 457,
+        "index_0based": 456,
+        "rid": "4197.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 2,
+        "csv_row_1based": 510,
+        "index_0based": 509,
+        "rid": "4417.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 270,
+        "index_0based": 269,
+        "rid": "2373.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 324,
+        "index_0based": 323,
+        "rid": "4356.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 357,
+        "index_0based": 356,
+        "rid": "4515.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 4,
+        "csv_row_1based": 558,
+        "index_0based": 557,
+        "rid": "4949.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 4
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 255,
+        "index_0based": 254,
+        "rid": "2225.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 342,
+        "index_0based": 341,
+        "rid": "4431.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 445,
+        "index_0based": 444,
+        "rid": "4976.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 449,
+        "index_0based": 448,
+        "rid": "4281.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 4
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 542,
+        "index_0based": 541,
+        "rid": "4676.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 5
+      },
+      {
+        "fold": 7,
+        "csv_row_1based": 543,
+        "index_0based": 542,
+        "rid": "4686.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 6
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 310,
+        "index_0based": 309,
+        "rid": "4251.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 1
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 366,
+        "index_0based": 365,
+        "rid": "4556.0",
+        "label": 1,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 2
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 559,
+        "index_0based": 558,
+        "rid": "4959.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 3
+      },
+      {
+        "fold": 10,
+        "csv_row_1based": 574,
+        "index_0based": 573,
+        "rid": "5054.0",
+        "label": 2,
+        "in_original_train": false,
+        "in_original_test": true,
+        "append_order": 4
+      }
+    ],
+    "identity_sha256": "8401891dfe88453e929ddad8d83ac2b008f0a937caa84c0cfe055a38c4f094f5"
+  },
+  "prepared_identity": {
+    "status": "PASS",
+    "folds": {
+      "1": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "2": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 541,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "3": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "4": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 542,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "5": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "6": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "7": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 544,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "8": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 538,
+        "a3_legal_count": 538,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "9": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 539,
+        "a3_legal_count": 539,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      },
+      "10": {
+        "train_members_equal": true,
+        "relation_pairs_equal": true,
+        "a1_physical_dpsl_jsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": false,
+          "jsl_parameter_names": [],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a3_physical_dpsl_removal": {
+          "model_parameter_names": 157,
+          "model_state_names": 163,
+          "forbidden_dpsl_or_jsl_names": [],
+          "dpsl_optimizer_present": false,
+          "jsl_attached_separately": true,
+          "jsl_parameter_names": [
+            "token_encoder.0.weight",
+            "token_encoder.0.bias",
+            "token_encoder.2.weight",
+            "token_encoder.2.bias",
+            "token_score.0.weight",
+            "token_score.0.bias",
+            "token_score.2.weight",
+            "token_score.2.bias",
+            "controller.0.weight",
+            "controller.0.bias",
+            "controller.2.weight",
+            "controller.2.bias"
+          ],
+          "optimizer_parameter_count": 157,
+          "status": "PASS"
+        },
+        "a2_legal_count": 539,
+        "a3_legal_count": 543,
+        "a2_added_residual_zero": true,
+        "a3_added_residual_allowed": true
+      }
+    }
+  },
+  "math": {
+    "status": "PASS",
+    "abide_fixed_tensor_regression": true,
+    "abide_binary_jacobian_regression": true,
+    "tadpole_top2_route": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "tadpole_class_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "labels_not_used_for_route": true
+  },
+  "spectrum": {
+    "status": "PASS",
+    "folds": {
+      "1": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "27c34de1dfd03a8a16e359a66928376deade87f076945bfa0a8aca299909cd40",
+        "center_sha256": "8a61cbc4404d9cb056d2551fcbeb87d788ca59a4fe46056c59f97336b5c4dc65",
+        "variance_sha256": "ee03afb0824df5353e903df6f04fb1829ed5300548aa775c9a85ce36714f7c75",
+        "orthogonality_max_error": 1.5543122344752192e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "2": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "9d4397ff865188f3668b11542a8072fa23b419d28fe81f485e676398cabe261f",
+        "center_sha256": "90abf3c0563a0c02e5c284569500e9d69f59d96b1b2ed5f682479d4b0ec23fba",
+        "variance_sha256": "dd45720c8233f0ddad7e9c389c331ef7957ac977c94168a7a9300fd9d91df13e",
+        "orthogonality_max_error": 1.5543122344752192e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "3": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "0181eb3a759eaa3e6c70b0414e5172b245f7332248a0dba4ad8dd22ba25a0a46",
+        "center_sha256": "10bdfa5f7523c1f1324af75697f54c9f7ae52128cc8be9513db651dbdf1f42c0",
+        "variance_sha256": "4e7f8bf87313cda087634c27076cc63c4f5ef6cb11a24e39199fb63909a97cd3",
+        "orthogonality_max_error": 1.6653345369377348e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "4": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "6ff355ea206b3ed3d860d356e7183436d9764642fd4de743abe1755870d77ae5",
+        "center_sha256": "eb572db8dd809c9758df05d884f5498a73fb407da759a8b66418290a3d9a8881",
+        "variance_sha256": "2ff5e2084891c07022f5f95e71c531f55d597697ebeb69e914abe7b14a95ab03",
+        "orthogonality_max_error": 1.9984014443252818e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "5": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "9a1fb558d8d101c75e779aba83c50888f6ef062defca508811a034acf308616a",
+        "center_sha256": "fe8ecd6c702a6b23da7121d2a728c4c0aa891948f844099a0dda44f248552ba7",
+        "variance_sha256": "5794ee34cb6852014c4a62ec06f1dfb21adf39030d047c7945a8babd56be65af",
+        "orthogonality_max_error": 1.9984014443252818e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "6": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "8091f3df38541f36604a4283eeb9963aefba54dd7d4133ffbd4b3e3ba83c4660",
+        "center_sha256": "9c41980e94537a7e9c572ce0cdaa0715108c6df651c4b8f4a8f65705b828f410",
+        "variance_sha256": "c5a45efef41fdc34a235ca3eaa6cd16b435cb712f9a2c0d8a3fa2dd7f605013b",
+        "orthogonality_max_error": 1.6653345369377348e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "7": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "1fb6e3f3b283daa62c9e4d940c45c9fcd6b9b91fa03fa51cfae6e624f3c31b8c",
+        "center_sha256": "7f340864e8d1a091154b93b26666f5916eda45660d94874dce50e2390c5e503f",
+        "variance_sha256": "4e2a9cbfed15cc00065fde20e6c7a979639267647d4c51d6b9fee26fa5a2a54e",
+        "orthogonality_max_error": 1.5543122344752192e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "8": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "7ada0df24c4ad130fff04a56ea05f1acb56e2812edca9c67ab4c9b27896b89ab",
+        "center_sha256": "8aba566fb8c8945c2bd70da5a139ca65ccc8d156b9867b6922f04f903b9494d5",
+        "variance_sha256": "926f384e2c0b6980f6b6b203f766cc68449d45bfd83a955897244339c9d8726d",
+        "orthogonality_max_error": 1.9984014443252818e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "9": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "7f1e73fe7bb2221b144eed823f4ace1384496cce8786e7e1b3ecca3d49e6f00b",
+        "center_sha256": "6622c18a14d44b510595181485a115c6632311914c0f674a4c9895408dc4361f",
+        "variance_sha256": "1596026dc6ae23d44a767dd88b9448ad300e104682a33390ea83cdc30aeec26e",
+        "orthogonality_max_error": 1.7763568394002505e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      },
+      "10": {
+        "basis_shape": [
+          240,
+          16
+        ],
+        "basis_sha256": "52e097bfb38e00260510b736ccd68a4ad4217f1cdb134ddd135228e2bae802c8",
+        "center_sha256": "e15f5bb4836afb83bfb1cad0300d4f5d76a719a04b5782f7e4c8c38c6d0533d8",
+        "variance_sha256": "255b1236222a4a221606ae832a8a86c9de4f3cf12b5bd25fe0e16397a6fdd92f",
+        "orthogonality_max_error": 2.4424906541753444e-15,
+        "a2_a3_equal": true,
+        "fit_membership": "original_train_idx"
+      }
+    }
+  },
+  "method_fidelity": {
+    "status": "PASS",
+    "required_components": {
+      "GFR": "code/common/fidelity_model.py",
+      "GraphLearn": "code/common/fidelity_model.py",
+      "GCN": "code/common/fidelity_model.py",
+      "CAM": "code/common/fidelity_model.py",
+      "RES": "code/common/fidelity_model.py",
+      "DARG_runtime": "code/common/scmr_runtime.py",
+      "Positive_DCR": "code/common/scmr_runtime.py",
+      "Paper_ALoss": "code/historical_runner.py",
+      "JSL_adaptation": "code/jsl_tadpole.py"
+    },
+    "sha256": {
+      "GFR": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+      "GraphLearn": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+      "GCN": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+      "CAM": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+      "RES": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+      "DARG_runtime": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+      "Positive_DCR": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+      "Paper_ALoss": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+      "JSL_adaptation": "5d07d27fb1961ed38c83e6fc5571b0fc9505601752e6561afd95a4df52f56fa5"
+    },
+    "darg_locks": {
+      "relation_bce": 0.05,
+      "conditional_adversarial": 0.01,
+      "preservation": 0.01,
+      "paper_aloss": 0.01
+    },
+    "cognitive_anchor_index": 4,
+    "dpsl_enabled": false,
+    "jsl_only_new_module": true
+  },
+  "source": {
+    "status": "PASS",
+    "public_paper_url": "https://papers.miccai.org/miccai-2025/paper/5129_paper.pdf",
+    "public_paper_request": "timeout during local verification, archived executable source used",
+    "author_repo": "https://github.com/wanxixi11/SPromptGL",
+    "tadpole_history_repo": "https://github.com/tangaii/sp@61116684",
+    "abide_repo": "https://github.com/tangaii/SPromptGL",
+    "historical_e8392_directory": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap",
+    "abide_archive": "sources/abide_jsl",
+    "local_git_commit": "c7e2edbb8c56bdfc416b708da0ec6d743b0ed7d4",
+    "historical_e8391_source_commit": "fdf09ac",
+    "method_fidelity": "DARG G4/E82.4.6.10-G1 source closure plus archived ABIDE JSL function audit"
+  },
+  "warmup_pairing_sha256": "cc1c0fb873e5cc924fa2be9581b74a0957351b48bb66183738fc930f7843db17",
+  "groups": {
+    "A1": {
+      "status": "PASS",
+      "formal_training_allowed": true,
+      "prepared_folds": 10
+    },
+    "A2": {
+      "status": "PASS",
+      "formal_training_allowed": true,
+      "prepared_folds": 10
+    },
+    "A3": {
+      "status": "PASS",
+      "formal_training_allowed": true,
+      "prepared_folds": 10
+    }
+  }
+}

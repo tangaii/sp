@@ -1,0 +1,7 @@
+# Experiment 83.9.3 source review
+
+The executable DARG path is the copied E83.9.2 G4 fidelity model and SCMR runtime. The ABIDE JSL archive was read function by function from `sources/abide_jsl`. The TADPOLE adaptation keeps the Original O frozen basis contract, Jacobian split, controller widths, caps, optimizer, and loss weights. It changes only the required three-class Top-2 route, CAM240 spectrum shape, and legal row mask.
+
+Local repository commit: `c7e2edbb8c56bdfc416b708da0ec6d743b0ed7d4`. Historical E83.9.1 source commit: `fdf09ac`. Data SHA: `0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc`. Split SHA: `7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5`. The initial public paper request timed out locally, so the archived executable source and local result_Tadpole.txt were used for the byte-level checks. A subsequent hosted read confirmed that the MICCAI paper and author repository URLs are accessible. Hosted access still did not expose the requested deep historical GitHub pages for `tangaii/sp@61116684` and `experiment/experiment_darg_jsl`, so executable identity remains anchored to the local historical archive and server-side source closure.
+
+After the 30 formal folds, the training entry gained a terminal Latest guard and selected-fold resume path. This post-training recovery-only change has SHA-256 `b01dd2fddbc5659bed54c34144eb46ab22a6cbd30f8f1b2f42e72935f1f85dd1` and was verified to return `ALREADY_COMPLETE` without mutating a terminal checkpoint.
