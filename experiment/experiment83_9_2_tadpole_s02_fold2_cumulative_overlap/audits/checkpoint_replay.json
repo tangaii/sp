@@ -1,0 +1,1704 @@
+{
+  "experiment": "Experiment 83.9.2",
+  "status": "PASS",
+  "new_folds": [
+    {
+      "group": "G1",
+      "fold": 2,
+      "status": "PASS",
+      "best_sha256": "d2d4ef392179135f4838bf504c00c86ca9b246f0c2f9fb0578b87d053abb2c89",
+      "latest_sha256": "dde2a7cce169b96e4d810cdbdb99e53dfa41ec55a2846f0c3a4fe24a5814202f",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.978820801136095e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": true,
+      "added_native_full_equal": true,
+      "added_allowed": false,
+      "residual_finite": true,
+      "residual_ratio_max": 0.03436000645160675,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "G1",
+          "fold": 2,
+          "sample_index": 339,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.3801630735397339,
+          "native_prob_MCI": 0.5750101804733276,
+          "native_prob_AD": 0.04482673853635788,
+          "full_prob_NC": 0.3801630735397339,
+          "full_prob_MCI": 0.5750101804733276,
+          "full_prob_AD": 0.04482673853635788,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "G1",
+          "fold": 2,
+          "sample_index": 456,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.37453553080558777,
+          "native_prob_MCI": 0.5876556634902954,
+          "native_prob_AD": 0.037808869034051895,
+          "full_prob_NC": 0.37453553080558777,
+          "full_prob_MCI": 0.5876556634902954,
+          "full_prob_AD": 0.037808869034051895,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "G1",
+          "fold": 2,
+          "sample_index": 509,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.07043982297182083,
+          "native_prob_MCI": 0.9037624001502991,
+          "native_prob_AD": 0.025797804817557335,
+          "full_prob_NC": 0.07043982297182083,
+          "full_prob_MCI": 0.9037624001502991,
+          "full_prob_AD": 0.025797804817557335,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 323,
+        "rng_sha256": "1f3dbd7ba771931aad5594566815e087b67be9ba628d721cb33bddc79cc4c7c5"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "0e5212b474911f6f8697dd055fb99179044203a384213349df0f542cd43c66ee",
+        "state_hash_2": "0e5212b474911f6f8697dd055fb99179044203a384213349df0f542cd43c66ee",
+        "optimizer_hash_1": "bf76b5cf2616b7bf29bc80d360ee75fd8bfffad090ce03be99a2574bcf1d3e56",
+        "optimizer_hash_2": "bf76b5cf2616b7bf29bc80d360ee75fd8bfffad090ce03be99a2574bcf1d3e56",
+        "rng_hash_1": "458749ea846e2d9acacece411cc3dc99e521ec401545767cceac6062dca14334",
+        "rng_hash_2": "458749ea846e2d9acacece411cc3dc99e521ec401545767cceac6062dca14334",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "registered_seal_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "matches_registered_seal": true
+      }
+    },
+    {
+      "group": "G2",
+      "fold": 2,
+      "status": "PASS",
+      "best_sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+      "latest_sha256": "8be894e646e4d20cb79f484c5d3144146053eed3c114cccd0a1d05fb83691fe4",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.757186889912333e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": false,
+      "added_native_full_equal": false,
+      "added_allowed": true,
+      "residual_finite": true,
+      "residual_ratio_max": 0.011155746877193451,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "G2",
+          "fold": 2,
+          "sample_index": 339,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.06481855362653732,
+          "native_prob_MCI": 0.9116626381874084,
+          "native_prob_AD": 0.02351880632340908,
+          "full_prob_NC": 0.06401334702968597,
+          "full_prob_MCI": 0.9126138687133789,
+          "full_prob_AD": 0.023372763767838478,
+          "residual_ratio": 0.0034665241837501526,
+          "residual_l2": 0.013843612745404243,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "G2",
+          "fold": 2,
+          "sample_index": 456,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.03157985210418701,
+          "native_prob_MCI": 0.9470757842063904,
+          "native_prob_AD": 0.021344400942325592,
+          "full_prob_NC": 0.0314452089369297,
+          "full_prob_MCI": 0.9473005533218384,
+          "full_prob_AD": 0.021254178136587143,
+          "residual_ratio": 0.002579228486865759,
+          "residual_l2": 0.009721554815769196,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "G2",
+          "fold": 2,
+          "sample_index": 509,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.07110471278429031,
+          "native_prob_MCI": 0.9036279916763306,
+          "native_prob_AD": 0.025267314165830612,
+          "full_prob_NC": 0.07027234882116318,
+          "full_prob_MCI": 0.9046260118484497,
+          "full_prob_AD": 0.025101587176322937,
+          "residual_ratio": 0.0033492990769445896,
+          "residual_l2": 0.012804416939616203,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 297,
+        "rng_sha256": "6757bf5843b743e847081a9833a6d10f4cdf915078a475edc590b860fcf1cf7a"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "397f95ed85761179fa50342953bf136e4d02f5b2d61bddd964a0a1ea76486abe",
+        "state_hash_2": "397f95ed85761179fa50342953bf136e4d02f5b2d61bddd964a0a1ea76486abe",
+        "optimizer_hash_1": "0cb3f3f71f35f4b870134b0db2434aea0d62883ecff9f8f51209277ba9e8c977",
+        "optimizer_hash_2": "0cb3f3f71f35f4b870134b0db2434aea0d62883ecff9f8f51209277ba9e8c977",
+        "rng_hash_1": "d7a0f24465d4860ac4d9644c508e0b39cbe81d50ea8adc9c30d5d2c72c8a090d",
+        "rng_hash_2": "d7a0f24465d4860ac4d9644c508e0b39cbe81d50ea8adc9c30d5d2c72c8a090d",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "registered_seal_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "matches_registered_seal": true
+      }
+    },
+    {
+      "group": "G3",
+      "fold": 2,
+      "status": "PASS",
+      "best_sha256": "62fa09fab2efd09f7dae1762a79bc50e1a96c8c0cd43b1b1f7b1286333202ec3",
+      "latest_sha256": "45359d5d2050a61162afdbcc70800aacfb5ec63fcdc4099e5d9cd5d9bbccb09c",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.9162597670051582e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": true,
+      "added_native_full_equal": true,
+      "added_allowed": false,
+      "residual_finite": true,
+      "residual_ratio_max": 0.022365830838680267,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "G3",
+          "fold": 2,
+          "sample_index": 339,
+          "is_added": false,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.3642389178276062,
+          "native_prob_MCI": 0.6079308390617371,
+          "native_prob_AD": 0.02783026546239853,
+          "full_prob_NC": 0.35743004083633423,
+          "full_prob_MCI": 0.6150610446929932,
+          "full_prob_AD": 0.02750888653099537,
+          "residual_ratio": 0.013363601639866829,
+          "residual_l2": 0.03716256469488144,
+          "dpsl_legal": false,
+          "residual_allowed": true
+        },
+        {
+          "group": "G3",
+          "fold": 2,
+          "sample_index": 456,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.024445336312055588,
+          "native_prob_MCI": 0.9624807834625244,
+          "native_prob_AD": 0.013073914684355259,
+          "full_prob_NC": 0.024445336312055588,
+          "full_prob_MCI": 0.9624807834625244,
+          "full_prob_AD": 0.013073914684355259,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "G3",
+          "fold": 2,
+          "sample_index": 509,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.05470995977520943,
+          "native_prob_MCI": 0.930002748966217,
+          "native_prob_AD": 0.015287346206605434,
+          "full_prob_NC": 0.05470995977520943,
+          "full_prob_MCI": 0.930002748966217,
+          "full_prob_AD": 0.015287346206605434,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 338,
+        "rng_sha256": "f391574aecf3d00da1377d88c198d65b96e24d955a0a89c9b58b5407d0fceb7b"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "19dbcd18168ab25c44029e58caed1c43d264536daad765395349ea2bac278a95",
+        "state_hash_2": "19dbcd18168ab25c44029e58caed1c43d264536daad765395349ea2bac278a95",
+        "optimizer_hash_1": "fc57e2792bd14c8dca0c1f52d097346e07d25074dfa091ba7c7243b249f302f3",
+        "optimizer_hash_2": "fc57e2792bd14c8dca0c1f52d097346e07d25074dfa091ba7c7243b249f302f3",
+        "rng_hash_1": "817c7a54797c34c5a47356505341674211e972cc4ea0a38bf24694d759698a6d",
+        "rng_hash_2": "817c7a54797c34c5a47356505341674211e972cc4ea0a38bf24694d759698a6d",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "registered_seal_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "matches_registered_seal": true
+      }
+    },
+    {
+      "group": "G4",
+      "fold": 2,
+      "status": "PASS",
+      "best_sha256": "d106875e36f89ff3b3b3b4d735b0909867674b2005f617ca83cd9b80caca4a17",
+      "latest_sha256": "031ff6deb19e219f4bc5f8263276ed5c2178df118f8010827d37a421d0f8e5aa",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.7960967985407592e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": false,
+      "added_native_full_equal": false,
+      "added_allowed": true,
+      "residual_finite": true,
+      "residual_ratio_max": 0.024059036746621132,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "G4",
+          "fold": 2,
+          "sample_index": 339,
+          "is_added": false,
+          "native_pred": 0,
+          "full_pred": 0,
+          "residual_off_pred": 0,
+          "native_prob_NC": 0.883725643157959,
+          "native_prob_MCI": 0.08910857886075974,
+          "native_prob_AD": 0.02716583013534546,
+          "full_prob_NC": 0.8929564952850342,
+          "full_prob_MCI": 0.08108431845903397,
+          "full_prob_AD": 0.025959257036447525,
+          "residual_ratio": 0.01481639500707388,
+          "residual_l2": 0.0348922424018383,
+          "dpsl_legal": false,
+          "residual_allowed": true
+        },
+        {
+          "group": "G4",
+          "fold": 2,
+          "sample_index": 456,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.034501608461141586,
+          "native_prob_MCI": 0.9463321566581726,
+          "native_prob_AD": 0.019166249781847,
+          "full_prob_NC": 0.03321967273950577,
+          "full_prob_MCI": 0.9480553269386292,
+          "full_prob_AD": 0.018724974244832993,
+          "residual_ratio": 0.007317999377846718,
+          "residual_l2": 0.01464951690286398,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "G4",
+          "fold": 2,
+          "sample_index": 509,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.4200131893157959,
+          "native_prob_MCI": 0.5360565185546875,
+          "native_prob_AD": 0.04393031448125839,
+          "full_prob_NC": 0.38912302255630493,
+          "full_prob_MCI": 0.568429172039032,
+          "full_prob_AD": 0.042447805404663086,
+          "residual_ratio": 0.020397743210196495,
+          "residual_l2": 0.045071400701999664,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 402,
+        "rng_sha256": "228d88262f1a0375de872776039e20027731c2bedd2798fee518ac7baffcfc1e"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "ac59e0ee1b42d1f2ab1b974fa12d174d98c139888eecdfc378beb679bb1343b2",
+        "state_hash_2": "ac59e0ee1b42d1f2ab1b974fa12d174d98c139888eecdfc378beb679bb1343b2",
+        "optimizer_hash_1": "f4f899dbd02f16f46a0124fcff52ae917034c9fb302f96b85f9d227af7fa79c2",
+        "optimizer_hash_2": "f4f899dbd02f16f46a0124fcff52ae917034c9fb302f96b85f9d227af7fa79c2",
+        "rng_hash_1": "030c11a5540b8452515dcf8c8f8c142c2b6597ddaf374277f2dcdf180bfd6eb9",
+        "rng_hash_2": "030c11a5540b8452515dcf8c8f8c142c2b6597ddaf374277f2dcdf180bfd6eb9",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "registered_seal_sha256": "a2cfe2afdeeea8fcddad9a672505cc75fb220e6e4d44cdc5f8f03ac191b7b756",
+        "matches_registered_seal": true
+      }
+    }
+  ],
+  "inherited": {
+    "status": "PASS",
+    "record_count": 144,
+    "records": [
+      {
+        "group": "G1",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold01.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold01.json"
+      },
+      {
+        "group": "G1",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold03.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold03.json"
+      },
+      {
+        "group": "G1",
+        "fold": 4,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "8cd7c95934d9143a66d8fb396a7162a159433bfb1b9bb513cddea9ac94302dec",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 4,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "2141b4abc332cc2ead8327b846f0a9ce81c03a8de266fbbcbb52dad4af2a5d76",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 4,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "4a91eec1e372657c16b13ec5bfe71066551266ebf9fe4635c72ab49edea27dba",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold04.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 4,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "be446f840e05fd0d704df2e07b5341813ec11f1fb4037192058f0e8e9912ebf2",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold04.json"
+      },
+      {
+        "group": "G1",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold05.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold05.json"
+      },
+      {
+        "group": "G1",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold06.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold06.json"
+      },
+      {
+        "group": "G1",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "712c661dd06586dea6cbbcbb3432fa4d17ae6b1d3204f23ef134351538e866f5",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "e854e5ece7d13c2fc39c213d973bfded5e64d73e6a8600445dc7c1dbec4ff946",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "caa0e4d426455513e724f67f667cf120f403b3217f4ef259186b2b39d84f3570",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold07.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "d7cead161cb8ffe57cbcf044490db169926e8ae984fc2dedc45e94b3422f97ba",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold07.json"
+      },
+      {
+        "group": "G1",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold08.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold08.json"
+      },
+      {
+        "group": "G1",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold09.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold09.json"
+      },
+      {
+        "group": "G1",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "70dc6f9fcfc1f733af27a3be6b2f9a6b96a65022168d7a8313b04f8cec547a4f",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "6080a1a890cbf6c7d15b920c469b99fdc1f35bd6e98965fe2d20cf2ed0cf4dec",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G1",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "eac23e8f72c842a5191aa0339d19c3ff41799e2a4ad61f092049a413841bb3b2",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/predictions/fold10.csv"
+      },
+      {
+        "group": "G1",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A1",
+        "sha256": "c60e1a8092a78873b5fc49136193e3ace3d892b96a3f18137c5eb8f905013e8b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G1/audits/fold10.json"
+      },
+      {
+        "group": "G2",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold01.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold01.json"
+      },
+      {
+        "group": "G2",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold03.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold03.json"
+      },
+      {
+        "group": "G2",
+        "fold": 4,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 4,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "1cf530cb11499bef0d8dd297f11722cfc516b6fd04459e3399b1e7e60e7fbfe4",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 4,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "2f3577cbf184d50945fa7ce222cad0400d5392519ec5ad481df7f44a9ffb8534",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold04.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 4,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "23f1758b17f513444a3318e396eb4b54c3e6ddf3f67993708e88d77bbd2a20fe",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold04.json"
+      },
+      {
+        "group": "G2",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold05.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold05.json"
+      },
+      {
+        "group": "G2",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold06.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold06.json"
+      },
+      {
+        "group": "G2",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "9a938658b310508630c14b99754562112c834656acb3d620ad9e6578d8953e64",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "d550ca877c1df96fc948f1ec49324e249fc9b8f5eaaa782fce52b3d2e6997a49",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold07.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "fa36e74c85b0c999aabb9d1279f932590798cb52166dc25c7004e2fe3b6901f3",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold07.json"
+      },
+      {
+        "group": "G2",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold08.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold08.json"
+      },
+      {
+        "group": "G2",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold09.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold09.json"
+      },
+      {
+        "group": "G2",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "d0bb60a73fb00f460d2117faa0e8dbff09f3abc42bd96fefdfb69062c86041a3",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G2",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "5aaa80952b147c423fae070f44e461d0c6f01a31e24b29b5edf903e33301e359",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/predictions/fold10.csv"
+      },
+      {
+        "group": "G2",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "A2",
+        "sha256": "e734e8722f034a3b10b83d8cff4627c395051dfdbdf19dbc7e431e08e342d1ef",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/audits/fold10.json"
+      },
+      {
+        "group": "G3",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold01.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold01.json"
+      },
+      {
+        "group": "G3",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold03.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold03.json"
+      },
+      {
+        "group": "G3",
+        "fold": 4,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "deadfb0d17c04f0d898072b3a724df063666874b48adc8b6a094b770dae4d64d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 4,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "ff7879d68a37065140611ce0c411b536e59efefc9d1fe628f6da97dee3c6d35f",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 4,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "e303f95322330ff30ceae78e8795d7f360c32e084cf9853da53e7d060862e867",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold04.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 4,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "12d0f5e6c13bbb124651bcf16f509d5aa21d48328bfa4f5b75dcffd563087299",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold04.json"
+      },
+      {
+        "group": "G3",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold05.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold05.json"
+      },
+      {
+        "group": "G3",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold06.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold06.json"
+      },
+      {
+        "group": "G3",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "712c661dd06586dea6cbbcbb3432fa4d17ae6b1d3204f23ef134351538e866f5",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "e854e5ece7d13c2fc39c213d973bfded5e64d73e6a8600445dc7c1dbec4ff946",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "caa0e4d426455513e724f67f667cf120f403b3217f4ef259186b2b39d84f3570",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold07.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "d7cead161cb8ffe57cbcf044490db169926e8ae984fc2dedc45e94b3422f97ba",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold07.json"
+      },
+      {
+        "group": "G3",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold08.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold08.json"
+      },
+      {
+        "group": "G3",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold09.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold09.json"
+      },
+      {
+        "group": "G3",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "70dc6f9fcfc1f733af27a3be6b2f9a6b96a65022168d7a8313b04f8cec547a4f",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "6080a1a890cbf6c7d15b920c469b99fdc1f35bd6e98965fe2d20cf2ed0cf4dec",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G3",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "eac23e8f72c842a5191aa0339d19c3ff41799e2a4ad61f092049a413841bb3b2",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/predictions/fold10.csv"
+      },
+      {
+        "group": "G3",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B1",
+        "sha256": "c60e1a8092a78873b5fc49136193e3ace3d892b96a3f18137c5eb8f905013e8b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G3/audits/fold10.json"
+      },
+      {
+        "group": "G4",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold01.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold01.json"
+      },
+      {
+        "group": "G4",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold03.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold03.json"
+      },
+      {
+        "group": "G4",
+        "fold": 4,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "45e4a91cacebd2f62b4e0ce724e5f4e6030fd859e247eef5084a1d0a225466ac",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 4,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "14ef7d2cfa23a92eacd904461f6c17d58be7f56edbda8c6e458e405f9955bdf7",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold04.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 4,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "e9f05a59de0dd1a28cac364d4b0d424bd65306ec471bc6296b211cd29c7e7ff1",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold04.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 4,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "825a8344a6e4c60d06aa118dbcaba7c8fa49ea974095b3c07a57542b68390ccc",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold04.json"
+      },
+      {
+        "group": "G4",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold05.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold05.json"
+      },
+      {
+        "group": "G4",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold06.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold06.json"
+      },
+      {
+        "group": "G4",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "9a938658b310508630c14b99754562112c834656acb3d620ad9e6578d8953e64",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "d550ca877c1df96fc948f1ec49324e249fc9b8f5eaaa782fce52b3d2e6997a49",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold07.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "fa36e74c85b0c999aabb9d1279f932590798cb52166dc25c7004e2fe3b6901f3",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold07.json"
+      },
+      {
+        "group": "G4",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold08.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold08.json"
+      },
+      {
+        "group": "G4",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold09.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold09.json"
+      },
+      {
+        "group": "G4",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "d0bb60a73fb00f460d2117faa0e8dbff09f3abc42bd96fefdfb69062c86041a3",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "G4",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "5aaa80952b147c423fae070f44e461d0c6f01a31e24b29b5edf903e33301e359",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/predictions/fold10.csv"
+      },
+      {
+        "group": "G4",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "B2",
+        "sha256": "e734e8722f034a3b10b83d8cff4627c395051dfdbdf19dbc7e431e08e342d1ef",
+        "target_path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G4/audits/fold10.json"
+      }
+    ]
+  }
+}

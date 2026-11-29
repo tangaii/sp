@@ -1,0 +1,23 @@
+{
+  "experiment": "Experiment 83.9.2",
+  "title": "TADPOLE S02 - Fold 2 Cumulative Overlap and DPSL Scope Comparison",
+  "base": "E83.8.5.2-S02",
+  "source_experiment": "E83.9.1",
+  "source_commit_requested": {"E83.9": "14e9e17", "E83.9.1": "fdf09ac"},
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "seed": 0,
+  "cv": "StratifiedKFold(n_splits=10, shuffle=True, random_state=10)",
+  "val_idx_equals_test_idx": true,
+  "max_epochs": 450,
+  "early_stop_wait_gt": 200,
+  "formal_folds": [2],
+  "inherited_folds": [1,3,4,5,6,7,8,9,10],
+  "groups": {
+    "G1": {"source_group_e8391": "A1", "added_0based": [339,456,509], "darg_train_count": 541, "dpsl_legal_count": 538, "residual_added": "zero"},
+    "G2": {"source_group_e8391": "A2", "added_0based": [339,456,509], "darg_train_count": 541, "dpsl_legal_count": 541, "residual_added": "allowed"},
+    "G3": {"source_group_e8391": "B1", "added_0based": [456,509], "darg_train_count": 540, "dpsl_legal_count": 538, "residual_added": "zero"},
+    "G4": {"source_group_e8391": "B2", "added_0based": [456,509], "darg_train_count": 540, "dpsl_legal_count": 540, "residual_added": "allowed"}
+  },
+  "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+}

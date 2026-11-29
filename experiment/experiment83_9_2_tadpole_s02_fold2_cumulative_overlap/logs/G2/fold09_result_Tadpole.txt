@@ -1,0 +1,337 @@
+Counter({1: 284, 0: 188, 2: 67})
+  0/450 trn-loss-MF: 1.3682  trn-loss-MF: 1.3682 trn-loss-MF: 16.7350 trn-auc: 0.6490  acc: 0.3692 val-auc: 0.6617  acc: 0.3898
+  1/450 trn-loss-MF: 1.7693  trn-loss-MF: 1.7693 trn-loss-MF: 16.7585 trn-auc: 0.5031  acc: 0.5306 val-auc: 0.5000  acc: 0.5254
+  2/450 trn-loss-MF: 1.7342  trn-loss-MF: 1.7342 trn-loss-MF: 16.7850 trn-auc: 0.6694  acc: 0.4082 val-auc: 0.6893  acc: 0.4407
+  3/450 trn-loss-MF: 1.4876  trn-loss-MF: 1.4876 trn-loss-MF: 16.8622 trn-auc: 0.7400  acc: 0.5529 val-auc: 0.7008  acc: 0.5085
+  4/450 trn-loss-MF: 0.7302  trn-loss-MF: 0.7302 trn-loss-MF: 16.8747 trn-auc: 0.6719  acc: 0.5955 val-auc: 0.6260  acc: 0.5593
+  5/450 trn-loss-MF: 0.7538  trn-loss-MF: 0.7538 trn-loss-MF: 16.8331 trn-auc: 0.6814  acc: 0.5325 val-auc: 0.6660  acc: 0.5254
+  6/450 trn-loss-MF: 0.7020  trn-loss-MF: 0.7020 trn-loss-MF: 16.7698 trn-auc: 0.7612  acc: 0.6271 val-auc: 0.7952  acc: 0.7119
+  7/450 trn-loss-MF: 0.6035  trn-loss-MF: 0.6035 trn-loss-MF: 16.7637 trn-auc: 0.7873  acc: 0.6660 val-auc: 0.7567  acc: 0.6441
+  8/450 trn-loss-MF: 0.5553  trn-loss-MF: 0.5553 trn-loss-MF: 16.6504 trn-auc: 0.8001  acc: 0.6716 val-auc: 0.7115  acc: 0.5593
+  9/450 trn-loss-MF: 0.5193  trn-loss-MF: 0.5193 trn-loss-MF: 16.5003 trn-auc: 0.8114  acc: 0.6865 val-auc: 0.7396  acc: 0.6102
+ 10/450 trn-loss-MF: 0.4740  trn-loss-MF: 0.4740 trn-loss-MF: 16.3411 trn-auc: 0.8506  acc: 0.7607 val-auc: 0.8044  acc: 0.7288
+ 11/450 trn-loss-MF: 0.4519  trn-loss-MF: 0.4519 trn-loss-MF: 16.0261 trn-auc: 0.8484  acc: 0.7458 val-auc: 0.7839  acc: 0.6780
+ 12/450 trn-loss-MF: 0.4245  trn-loss-MF: 0.4245 trn-loss-MF: 15.6493 trn-auc: 0.8746  acc: 0.7959 val-auc: 0.8097  acc: 0.7288
+ 13/450 trn-loss-MF: 0.3819  trn-loss-MF: 0.3819 trn-loss-MF: 15.2105 trn-auc: 0.8831  acc: 0.8145 val-auc: 0.8206  acc: 0.7458
+ 14/450 trn-loss-MF: 0.3583  trn-loss-MF: 0.3583 trn-loss-MF: 14.8751 trn-auc: 0.8658  acc: 0.7811 val-auc: 0.8132  acc: 0.7288
+ 15/450 trn-loss-MF: 0.3635  trn-loss-MF: 0.3635 trn-loss-MF: 14.6936 trn-auc: 0.9014  acc: 0.8423 val-auc: 0.8304  acc: 0.7627
+ 16/450 trn-loss-MF: 0.3195  trn-loss-MF: 0.3195 trn-loss-MF: 14.5858 trn-auc: 0.9120  acc: 0.8590 val-auc: 0.8292  acc: 0.7627
+ 17/450 trn-loss-MF: 0.3189  trn-loss-MF: 0.3189 trn-loss-MF: 14.3681 trn-auc: 0.8930  acc: 0.8219 val-auc: 0.8601  acc: 0.7797
+ 18/450 trn-loss-MF: 0.3238  trn-loss-MF: 0.3238 trn-loss-MF: 14.4533 trn-auc: 0.9174  acc: 0.8664 val-auc: 0.8528  acc: 0.7966
+ 19/450 trn-loss-MF: 0.2857  trn-loss-MF: 0.2857 trn-loss-MF: 14.2525 trn-auc: 0.9248  acc: 0.8776 val-auc: 0.8528  acc: 0.7966
+ 20/450 trn-loss-MF: 0.2981  trn-loss-MF: 0.2981 trn-loss-MF: 13.5337 trn-auc: 0.9103  acc: 0.8479 val-auc: 0.8499  acc: 0.7966
+ 21/450 trn-loss-MF: 0.2886  trn-loss-MF: 0.2886 trn-loss-MF: 13.7653 trn-auc: 0.9252  acc: 0.8757 val-auc: 0.8597  acc: 0.8136
+ 22/450 trn-loss-MF: 0.2657  trn-loss-MF: 0.2657 trn-loss-MF: 12.2776 trn-auc: 0.9473  acc: 0.9221 val-auc: 0.8682  acc: 0.8305
+ 23/450 trn-loss-MF: 0.2584  trn-loss-MF: 0.2584 trn-loss-MF: 13.1036 trn-auc: 0.9426  acc: 0.9054 val-auc: 0.8585  acc: 0.8136
+ 24/450 trn-loss-MF: 0.2301  trn-loss-MF: 0.2301 trn-loss-MF: 12.3670 trn-auc: 0.9372  acc: 0.8905 val-auc: 0.8821  acc: 0.8475
+ 25/450 trn-loss-MF: 0.2263  trn-loss-MF: 0.2263 trn-loss-MF: 11.3097 trn-auc: 0.9582  acc: 0.9332 val-auc: 0.8682  acc: 0.8305
+ 26/450 trn-loss-MF: 0.2033  trn-loss-MF: 0.2033 trn-loss-MF: 10.8680 trn-auc: 0.9708  acc: 0.9555 val-auc: 0.8919  acc: 0.8644
+ 27/450 trn-loss-MF: 0.1887  trn-loss-MF: 0.1887 trn-loss-MF: 10.7982 trn-auc: 0.9686  acc: 0.9499 val-auc: 0.8919  acc: 0.8644
+ 28/450 trn-loss-MF: 0.1766  trn-loss-MF: 0.1766 trn-loss-MF: 11.1383 trn-auc: 0.9765  acc: 0.9610 val-auc: 0.8878  acc: 0.8644
+ 29/450 trn-loss-MF: 0.1578  trn-loss-MF: 0.1578 trn-loss-MF: 11.6638 trn-auc: 0.9749  acc: 0.9555 val-auc: 0.9197  acc: 0.8983
+ 30/450 trn-loss-MF: 0.1469  trn-loss-MF: 0.1469 trn-loss-MF: 11.0288 trn-auc: 0.9939  acc: 0.9907 val-auc: 0.9155  acc: 0.8983
+ 31/450 trn-loss-MF: 0.1368  trn-loss-MF: 0.1368 trn-loss-MF: 11.0922 trn-auc: 0.9921  acc: 0.9870 val-auc: 0.9197  acc: 0.8983
+ 32/450 trn-loss-MF: 0.1217  trn-loss-MF: 0.1217 trn-loss-MF: 11.8270 trn-auc: 0.9927  acc: 0.9889 val-auc: 0.9294  acc: 0.9153
+ 33/450 trn-loss-MF: 0.1138  trn-loss-MF: 0.1138 trn-loss-MF: 10.1910 trn-auc: 0.9842  acc: 0.9740 val-auc: 0.9294  acc: 0.9153
+ 34/450 trn-loss-MF: 0.1170  trn-loss-MF: 0.1170 trn-loss-MF: 11.0575 trn-auc: 0.9975  acc: 0.9963 val-auc: 0.9208  acc: 0.8983
+ 35/450 trn-loss-MF: 0.1058  trn-loss-MF: 0.1058 trn-loss-MF: 9.8484 trn-auc: 0.9566  acc: 0.9239 val-auc: 0.9140  acc: 0.8814
+ 36/450 trn-loss-MF: 0.1372  trn-loss-MF: 0.1372 trn-loss-MF: 9.6673 trn-auc: 0.9142  acc: 0.8961 val-auc: 0.8142  acc: 0.7797
+ 37/450 trn-loss-MF: 0.2906  trn-loss-MF: 0.2906 trn-loss-MF: 9.7606 trn-auc: 0.8465  acc: 0.7347 val-auc: 0.8037  acc: 0.6949
+ 38/450 trn-loss-MF: 0.5057  trn-loss-MF: 0.5057 trn-loss-MF: 9.9944 trn-auc: 0.7692  acc: 0.7069 val-auc: 0.6664  acc: 0.6271
+ 39/450 trn-loss-MF: 0.7695  trn-loss-MF: 0.7695 trn-loss-MF: 10.1642 trn-auc: 0.7620  acc: 0.5622 val-auc: 0.7676  acc: 0.5763
+ 40/450 trn-loss-MF: 0.8287  trn-loss-MF: 0.8287 trn-loss-MF: 9.8063 trn-auc: 0.7759  acc: 0.5955 val-auc: 0.7744  acc: 0.5932
+ 41/450 trn-loss-MF: 0.7514  trn-loss-MF: 0.7514 trn-loss-MF: 9.6493 trn-auc: 0.7574  acc: 0.6178 val-auc: 0.7419  acc: 0.6102
+ 42/450 trn-loss-MF: 0.6628  trn-loss-MF: 0.6628 trn-loss-MF: 10.4838 trn-auc: 0.7416  acc: 0.6382 val-auc: 0.6967  acc: 0.6271
+ 43/450 trn-loss-MF: 0.7417  trn-loss-MF: 0.7417 trn-loss-MF: 9.5206 trn-auc: 0.8149  acc: 0.7106 val-auc: 0.7647  acc: 0.6610
+ 44/450 trn-loss-MF: 0.6501  trn-loss-MF: 0.6501 trn-loss-MF: 10.3423 trn-auc: 0.7906  acc: 0.6327 val-auc: 0.7991  acc: 0.6441
+ 45/450 trn-loss-MF: 0.5829  trn-loss-MF: 0.5829 trn-loss-MF: 9.1590 trn-auc: 0.7723  acc: 0.5881 val-auc: 0.7669  acc: 0.5932
+ 46/450 trn-loss-MF: 0.5901  trn-loss-MF: 0.5901 trn-loss-MF: 9.6621 trn-auc: 0.7698  acc: 0.5788 val-auc: 0.7750  acc: 0.5932
+ 47/450 trn-loss-MF: 0.5980  trn-loss-MF: 0.5980 trn-loss-MF: 9.7171 trn-auc: 0.7789  acc: 0.5974 val-auc: 0.7696  acc: 0.5932
+ 48/450 trn-loss-MF: 0.5860  trn-loss-MF: 0.5860 trn-loss-MF: 9.0603 trn-auc: 0.7848  acc: 0.6104 val-auc: 0.7894  acc: 0.6271
+ 49/450 trn-loss-MF: 0.5601  trn-loss-MF: 0.5601 trn-loss-MF: 8.9786 trn-auc: 0.7953  acc: 0.6345 val-auc: 0.8003  acc: 0.6441
+ 50/450 trn-loss-MF: 0.5343  trn-loss-MF: 0.5343 trn-loss-MF: 8.9840 trn-auc: 0.8285  acc: 0.6976 val-auc: 0.8190  acc: 0.6949
+ 51/450 trn-loss-MF: 0.5167  trn-loss-MF: 0.5167 trn-loss-MF: 9.1337 trn-auc: 0.8439  acc: 0.7291 val-auc: 0.8459  acc: 0.7458
+ 52/450 trn-loss-MF: 0.5018  trn-loss-MF: 0.5018 trn-loss-MF: 9.5079 trn-auc: 0.8541  acc: 0.7514 val-auc: 0.8459  acc: 0.7458
+ 53/450 trn-loss-MF: 0.4836  trn-loss-MF: 0.4836 trn-loss-MF: 8.9471 trn-auc: 0.8595  acc: 0.7607 val-auc: 0.8447  acc: 0.7458
+ 54/450 trn-loss-MF: 0.4636  trn-loss-MF: 0.4636 trn-loss-MF: 9.1879 trn-auc: 0.8629  acc: 0.7681 val-auc: 0.8252  acc: 0.7119
+ 55/450 trn-loss-MF: 0.4438  trn-loss-MF: 0.4438 trn-loss-MF: 9.1434 trn-auc: 0.8628  acc: 0.7681 val-auc: 0.8093  acc: 0.7119
+ 56/450 trn-loss-MF: 0.4243  trn-loss-MF: 0.4243 trn-loss-MF: 8.8856 trn-auc: 0.8679  acc: 0.7774 val-auc: 0.8093  acc: 0.7119
+ 57/450 trn-loss-MF: 0.4050  trn-loss-MF: 0.4050 trn-loss-MF: 8.8914 trn-auc: 0.8812  acc: 0.7978 val-auc: 0.8093  acc: 0.7119
+ 58/450 trn-loss-MF: 0.3875  trn-loss-MF: 0.3875 trn-loss-MF: 9.7011 trn-auc: 0.8858  acc: 0.8052 val-auc: 0.7910  acc: 0.6780
+ 59/450 trn-loss-MF: 0.3709  trn-loss-MF: 0.3709 trn-loss-MF: 9.9370 trn-auc: 0.8905  acc: 0.8145 val-auc: 0.7996  acc: 0.6949
+ 60/450 trn-loss-MF: 0.3595  trn-loss-MF: 0.3595 trn-loss-MF: 9.7783 trn-auc: 0.8910  acc: 0.8163 val-auc: 0.7996  acc: 0.6949
+ 61/450 trn-loss-MF: 0.3497  trn-loss-MF: 0.3497 trn-loss-MF: 9.6360 trn-auc: 0.8967  acc: 0.8275 val-auc: 0.7996  acc: 0.6949
+ 62/450 trn-loss-MF: 0.3399  trn-loss-MF: 0.3399 trn-loss-MF: 8.9490 trn-auc: 0.8981  acc: 0.8312 val-auc: 0.7784  acc: 0.6949
+ 63/450 trn-loss-MF: 0.3341  trn-loss-MF: 0.3341 trn-loss-MF: 8.5577 trn-auc: 0.9037  acc: 0.8404 val-auc: 0.8081  acc: 0.7119
+ 64/450 trn-loss-MF: 0.3256  trn-loss-MF: 0.3256 trn-loss-MF: 8.6113 trn-auc: 0.9042  acc: 0.8404 val-auc: 0.7996  acc: 0.6949
+ 65/450 trn-loss-MF: 0.3181  trn-loss-MF: 0.3181 trn-loss-MF: 8.9640 trn-auc: 0.9073  acc: 0.8460 val-auc: 0.8277  acc: 0.7458
+ 66/450 trn-loss-MF: 0.3097  trn-loss-MF: 0.3097 trn-loss-MF: 9.5544 trn-auc: 0.9100  acc: 0.8516 val-auc: 0.8191  acc: 0.7288
+ 67/450 trn-loss-MF: 0.3030  trn-loss-MF: 0.3030 trn-loss-MF: 8.6196 trn-auc: 0.9210  acc: 0.8701 val-auc: 0.8179  acc: 0.7288
+ 68/450 trn-loss-MF: 0.3036  trn-loss-MF: 0.3036 trn-loss-MF: 8.7586 trn-auc: 0.9183  acc: 0.8646 val-auc: 0.8289  acc: 0.7458
+ 69/450 trn-loss-MF: 0.3007  trn-loss-MF: 0.3007 trn-loss-MF: 8.4179 trn-auc: 0.9306  acc: 0.8868 val-auc: 0.8472  acc: 0.7797
+ 70/450 trn-loss-MF: 0.2967  trn-loss-MF: 0.2967 trn-loss-MF: 8.4822 trn-auc: 0.9276  acc: 0.8813 val-auc: 0.8667  acc: 0.8136
+ 71/450 trn-loss-MF: 0.2911  trn-loss-MF: 0.2911 trn-loss-MF: 8.7188 trn-auc: 0.9324  acc: 0.8887 val-auc: 0.8765  acc: 0.8305
+ 72/450 trn-loss-MF: 0.2811  trn-loss-MF: 0.2811 trn-loss-MF: 8.9073 trn-auc: 0.9411  acc: 0.9035 val-auc: 0.8626  acc: 0.8136
+ 73/450 trn-loss-MF: 0.2712  trn-loss-MF: 0.2712 trn-loss-MF: 9.0906 trn-auc: 0.9443  acc: 0.9091 val-auc: 0.8724  acc: 0.8305
+ 74/450 trn-loss-MF: 0.2591  trn-loss-MF: 0.2591 trn-loss-MF: 8.8539 trn-auc: 0.9537  acc: 0.9239 val-auc: 0.8585  acc: 0.8136
+ 75/450 trn-loss-MF: 0.2497  trn-loss-MF: 0.2497 trn-loss-MF: 8.7244 trn-auc: 0.9606  acc: 0.9351 val-auc: 0.8499  acc: 0.7966
+ 76/450 trn-loss-MF: 0.2383  trn-loss-MF: 0.2383 trn-loss-MF: 8.4722 trn-auc: 0.9638  acc: 0.9406 val-auc: 0.8499  acc: 0.7966
+ 77/450 trn-loss-MF: 0.2268  trn-loss-MF: 0.2268 trn-loss-MF: 8.9294 trn-auc: 0.9700  acc: 0.9518 val-auc: 0.8499  acc: 0.7966
+ 78/450 trn-loss-MF: 0.2206  trn-loss-MF: 0.2206 trn-loss-MF: 8.9605 trn-auc: 0.9543  acc: 0.9239 val-auc: 0.8443  acc: 0.7797
+ 79/450 trn-loss-MF: 0.2328  trn-loss-MF: 0.2328 trn-loss-MF: 8.7427 trn-auc: 0.9401  acc: 0.9276 val-auc: 0.8426  acc: 0.8136
+ 80/450 trn-loss-MF: 0.2965  trn-loss-MF: 0.2965 trn-loss-MF: 9.2088 trn-auc: 0.8542  acc: 0.7514 val-auc: 0.8620  acc: 0.7627
+ 81/450 trn-loss-MF: 0.5517  trn-loss-MF: 0.5517 trn-loss-MF: 9.3267 trn-auc: 0.8311  acc: 0.7069 val-auc: 0.8200  acc: 0.6949
+ 82/450 trn-loss-MF: 0.6046  trn-loss-MF: 0.6046 trn-loss-MF: 9.0561 trn-auc: 0.8445  acc: 0.7273 val-auc: 0.8200  acc: 0.6949
+ 83/450 trn-loss-MF: 0.5581  trn-loss-MF: 0.5581 trn-loss-MF: 9.4909 trn-auc: 0.8567  acc: 0.7532 val-auc: 0.8436  acc: 0.7288
+ 84/450 trn-loss-MF: 0.5107  trn-loss-MF: 0.5107 trn-loss-MF: 9.1457 trn-auc: 0.8714  acc: 0.7792 val-auc: 0.8371  acc: 0.7288
+ 85/450 trn-loss-MF: 0.4789  trn-loss-MF: 0.4789 trn-loss-MF: 8.6573 trn-auc: 0.8886  acc: 0.8182 val-auc: 0.8740  acc: 0.7966
+ 86/450 trn-loss-MF: 0.4566  trn-loss-MF: 0.4566 trn-loss-MF: 9.0365 trn-auc: 0.8990  acc: 0.8534 val-auc: 0.9213  acc: 0.8644
+ 87/450 trn-loss-MF: 0.4341  trn-loss-MF: 0.4341 trn-loss-MF: 8.5424 trn-auc: 0.9189  acc: 0.8868 val-auc: 0.9238  acc: 0.8983
+ 88/450 trn-loss-MF: 0.4125  trn-loss-MF: 0.4125 trn-loss-MF: 9.5094 trn-auc: 0.9333  acc: 0.8942 val-auc: 0.8969  acc: 0.8475
+ 89/450 trn-loss-MF: 0.3606  trn-loss-MF: 0.3606 trn-loss-MF: 8.6124 trn-auc: 0.9238  acc: 0.8683 val-auc: 0.8871  acc: 0.8305
+ 90/450 trn-loss-MF: 0.3278  trn-loss-MF: 0.3278 trn-loss-MF: 9.1569 trn-auc: 0.9487  acc: 0.9128 val-auc: 0.8830  acc: 0.8305
+ 91/450 trn-loss-MF: 0.2823  trn-loss-MF: 0.2823 trn-loss-MF: 8.5485 trn-auc: 0.9627  acc: 0.9443 val-auc: 0.8927  acc: 0.8475
+ 92/450 trn-loss-MF: 0.2552  trn-loss-MF: 0.2552 trn-loss-MF: 8.4456 trn-auc: 0.9536  acc: 0.9202 val-auc: 0.9066  acc: 0.8644
+ 93/450 trn-loss-MF: 0.2200  trn-loss-MF: 0.2200 trn-loss-MF: 8.6099 trn-auc: 0.9694  acc: 0.9536 val-auc: 0.9238  acc: 0.8983
+ 94/450 trn-loss-MF: 0.1718  trn-loss-MF: 0.1718 trn-loss-MF: 8.6621 trn-auc: 0.9698  acc: 0.9555 val-auc: 0.9197  acc: 0.8983
+ 95/450 trn-loss-MF: 0.1767  trn-loss-MF: 0.1767 trn-loss-MF: 8.8182 trn-auc: 0.9210  acc: 0.8905 val-auc: 0.8733  acc: 0.8475
+ 96/450 trn-loss-MF: 0.3031  trn-loss-MF: 0.3031 trn-loss-MF: 8.3273 trn-auc: 0.8894  acc: 0.8200 val-auc: 0.8584  acc: 0.7797
+ 97/450 trn-loss-MF: 0.3756  trn-loss-MF: 0.3756 trn-loss-MF: 8.8460 trn-auc: 0.8948  acc: 0.8108 val-auc: 0.9278  acc: 0.8644
+ 98/450 trn-loss-MF: 0.3406  trn-loss-MF: 0.3406 trn-loss-MF: 9.1062 trn-auc: 0.9232  acc: 0.8590 val-auc: 0.9266  acc: 0.8644
+ 99/450 trn-loss-MF: 0.2788  trn-loss-MF: 0.2788 trn-loss-MF: 9.9552 trn-auc: 0.9452  acc: 0.8998 val-auc: 0.8969  acc: 0.8475
+100/450 trn-loss-MF: 0.2282  trn-loss-MF: 0.2282 trn-loss-MF: 8.6320 trn-auc: 0.9557  acc: 0.9369 val-auc: 0.9185  acc: 0.8983
+101/450 trn-loss-MF: 0.2253  trn-loss-MF: 0.2253 trn-loss-MF: 9.2493 trn-auc: 0.9445  acc: 0.9369 val-auc: 0.9185  acc: 0.8983
+102/450 trn-loss-MF: 0.2536  trn-loss-MF: 0.2536 trn-loss-MF: 8.5609 trn-auc: 0.9463  acc: 0.9239 val-auc: 0.9070  acc: 0.8814
+103/450 trn-loss-MF: 0.2086  trn-loss-MF: 0.2086 trn-loss-MF: 8.4033 trn-auc: 0.9480  acc: 0.9091 val-auc: 0.9013  acc: 0.8644
+104/450 trn-loss-MF: 0.1926  trn-loss-MF: 0.1926 trn-loss-MF: 8.4041 trn-auc: 0.9488  acc: 0.9109 val-auc: 0.9043  acc: 0.8644
+105/450 trn-loss-MF: 0.1877  trn-loss-MF: 0.1877 trn-loss-MF: 8.4962 trn-auc: 0.9695  acc: 0.9462 val-auc: 0.9238  acc: 0.8983
+106/450 trn-loss-MF: 0.1603  trn-loss-MF: 0.1603 trn-loss-MF: 8.5650 trn-auc: 0.9770  acc: 0.9610 val-auc: 0.9324  acc: 0.9153
+107/450 trn-loss-MF: 0.1316  trn-loss-MF: 0.1316 trn-loss-MF: 8.8740 trn-auc: 0.9823  acc: 0.9759 val-auc: 0.9324  acc: 0.9153
+108/450 trn-loss-MF: 0.1135  trn-loss-MF: 0.1135 trn-loss-MF: 8.7754 trn-auc: 0.9919  acc: 0.9852 val-auc: 0.9336  acc: 0.9153
+109/450 trn-loss-MF: 0.0823  trn-loss-MF: 0.0823 trn-loss-MF: 8.8394 trn-auc: 0.9852  acc: 0.9814 val-auc: 0.9336  acc: 0.9153
+110/450 trn-loss-MF: 0.1003  trn-loss-MF: 0.1003 trn-loss-MF: 8.5674 trn-auc: 0.9762  acc: 0.9592 val-auc: 0.9250  acc: 0.8983
+111/450 trn-loss-MF: 0.1216  trn-loss-MF: 0.1216 trn-loss-MF: 8.7387 trn-auc: 0.9844  acc: 0.9759 val-auc: 0.8952  acc: 0.8814
+112/450 trn-loss-MF: 0.0950  trn-loss-MF: 0.0950 trn-loss-MF: 8.9846 trn-auc: 0.9757  acc: 0.9666 val-auc: 0.8854  acc: 0.8644
+113/450 trn-loss-MF: 0.0907  trn-loss-MF: 0.0907 trn-loss-MF: 8.6044 trn-auc: 0.9638  acc: 0.9481 val-auc: 0.8972  acc: 0.8644
+114/450 trn-loss-MF: 0.1451  trn-loss-MF: 0.1451 trn-loss-MF: 8.7039 trn-auc: 0.8790  acc: 0.8423 val-auc: 0.8562  acc: 0.8136
+115/450 trn-loss-MF: 0.4363  trn-loss-MF: 0.4363 trn-loss-MF: 8.9315 trn-auc: 0.8917  acc: 0.8015 val-auc: 0.8785  acc: 0.8136
+116/450 trn-loss-MF: 0.3705  trn-loss-MF: 0.3705 trn-loss-MF: 9.2549 trn-auc: 0.8579  acc: 0.7681 val-auc: 0.8787  acc: 0.7966
+117/450 trn-loss-MF: 0.4562  trn-loss-MF: 0.4562 trn-loss-MF: 8.7864 trn-auc: 0.8779  acc: 0.7922 val-auc: 0.8926  acc: 0.8136
+118/450 trn-loss-MF: 0.4189  trn-loss-MF: 0.4189 trn-loss-MF: 9.7411 trn-auc: 0.8974  acc: 0.8108 val-auc: 0.8985  acc: 0.8136
+119/450 trn-loss-MF: 0.3609  trn-loss-MF: 0.3609 trn-loss-MF: 9.7528 trn-auc: 0.8969  acc: 0.8126 val-auc: 0.8590  acc: 0.7797
+120/450 trn-loss-MF: 0.3526  trn-loss-MF: 0.3526 trn-loss-MF: 9.5934 trn-auc: 0.9250  acc: 0.8738 val-auc: 0.8957  acc: 0.8475
+121/450 trn-loss-MF: 0.3173  trn-loss-MF: 0.3173 trn-loss-MF: 9.0809 trn-auc: 0.9413  acc: 0.9109 val-auc: 0.9099  acc: 0.8814
+122/450 trn-loss-MF: 0.2721  trn-loss-MF: 0.2721 trn-loss-MF: 10.2279 trn-auc: 0.9407  acc: 0.9147 val-auc: 0.9111  acc: 0.8814
+123/450 trn-loss-MF: 0.2491  trn-loss-MF: 0.2491 trn-loss-MF: 9.3864 trn-auc: 0.9500  acc: 0.9202 val-auc: 0.9238  acc: 0.8983
+124/450 trn-loss-MF: 0.2244  trn-loss-MF: 0.2244 trn-loss-MF: 9.1522 trn-auc: 0.9691  acc: 0.9555 val-auc: 0.9336  acc: 0.9153
+125/450 trn-loss-MF: 0.1870  trn-loss-MF: 0.1870 trn-loss-MF: 9.4739 trn-auc: 0.9771  acc: 0.9629 val-auc: 0.9336  acc: 0.9153
+126/450 trn-loss-MF: 0.1664  trn-loss-MF: 0.1664 trn-loss-MF: 8.9998 trn-auc: 0.9822  acc: 0.9685 val-auc: 0.9336  acc: 0.9153
+127/450 trn-loss-MF: 0.1433  trn-loss-MF: 0.1433 trn-loss-MF: 8.8286 trn-auc: 0.9860  acc: 0.9759 val-auc: 0.9336  acc: 0.9153
+128/450 trn-loss-MF: 0.1165  trn-loss-MF: 0.1165 trn-loss-MF: 9.2449 trn-auc: 0.9815  acc: 0.9703 val-auc: 0.9433  acc: 0.9322
+129/450 trn-loss-MF: 0.1094  trn-loss-MF: 0.1094 trn-loss-MF: 9.1109 trn-auc: 0.9765  acc: 0.9592 val-auc: 0.9421  acc: 0.9322
+130/450 trn-loss-MF: 0.1188  trn-loss-MF: 0.1188 trn-loss-MF: 9.7820 trn-auc: 0.9527  acc: 0.9351 val-auc: 0.9250  acc: 0.8983
+131/450 trn-loss-MF: 0.1967  trn-loss-MF: 0.1967 trn-loss-MF: 8.7535 trn-auc: 0.9518  acc: 0.9351 val-auc: 0.9282  acc: 0.9153
+132/450 trn-loss-MF: 0.2125  trn-loss-MF: 0.2125 trn-loss-MF: 8.6480 trn-auc: 0.9475  acc: 0.9165 val-auc: 0.9043  acc: 0.8644
+133/450 trn-loss-MF: 0.1896  trn-loss-MF: 0.1896 trn-loss-MF: 8.5868 trn-auc: 0.9130  acc: 0.8590 val-auc: 0.9270  acc: 0.8814
+134/450 trn-loss-MF: 0.3258  trn-loss-MF: 0.3258 trn-loss-MF: 8.8390 trn-auc: 0.9068  acc: 0.8516 val-auc: 0.8894  acc: 0.8305
+135/450 trn-loss-MF: 0.3520  trn-loss-MF: 0.3520 trn-loss-MF: 9.2456 trn-auc: 0.9075  acc: 0.8404 val-auc: 0.8847  acc: 0.8305
+136/450 trn-loss-MF: 0.3203  trn-loss-MF: 0.3203 trn-loss-MF: 9.3437 trn-auc: 0.9462  acc: 0.9147 val-auc: 0.8745  acc: 0.8475
+137/450 trn-loss-MF: 0.2388  trn-loss-MF: 0.2388 trn-loss-MF: 9.3368 trn-auc: 0.9461  acc: 0.9258 val-auc: 0.9001  acc: 0.8644
+138/450 trn-loss-MF: 0.2320  trn-loss-MF: 0.2320 trn-loss-MF: 8.8790 trn-auc: 0.9443  acc: 0.9072 val-auc: 0.9054  acc: 0.8644
+139/450 trn-loss-MF: 0.2022  trn-loss-MF: 0.2022 trn-loss-MF: 8.6927 trn-auc: 0.9382  acc: 0.9035 val-auc: 0.8928  acc: 0.8814
+140/450 trn-loss-MF: 0.2026  trn-loss-MF: 0.2026 trn-loss-MF: 8.8496 trn-auc: 0.9663  acc: 0.9518 val-auc: 0.9025  acc: 0.8644
+141/450 trn-loss-MF: 0.1852  trn-loss-MF: 0.1852 trn-loss-MF: 9.4346 trn-auc: 0.9692  acc: 0.9573 val-auc: 0.9197  acc: 0.8983
+142/450 trn-loss-MF: 0.1672  trn-loss-MF: 0.1672 trn-loss-MF: 8.3142 trn-auc: 0.9757  acc: 0.9610 val-auc: 0.9336  acc: 0.9153
+143/450 trn-loss-MF: 0.1502  trn-loss-MF: 0.1502 trn-loss-MF: 9.4484 trn-auc: 0.9765  acc: 0.9610 val-auc: 0.9164  acc: 0.8814
+144/450 trn-loss-MF: 0.1426  trn-loss-MF: 0.1426 trn-loss-MF: 8.6499 trn-auc: 0.9692  acc: 0.9573 val-auc: 0.9099  acc: 0.8814
+145/450 trn-loss-MF: 0.1683  trn-loss-MF: 0.1683 trn-loss-MF: 8.4773 trn-auc: 0.9761  acc: 0.9647 val-auc: 0.9140  acc: 0.8814
+146/450 trn-loss-MF: 0.1384  trn-loss-MF: 0.1384 trn-loss-MF: 8.5816 trn-auc: 0.8641  acc: 0.7848 val-auc: 0.8625  acc: 0.7797
+147/450 trn-loss-MF: 0.4651  trn-loss-MF: 0.4651 trn-loss-MF: 8.9318 trn-auc: 0.8477  acc: 0.7347 val-auc: 0.8509  acc: 0.7288
+148/450 trn-loss-MF: 0.5074  trn-loss-MF: 0.5074 trn-loss-MF: 9.0221 trn-auc: 0.8526  acc: 0.7495 val-auc: 0.8227  acc: 0.7119
+149/450 trn-loss-MF: 0.4631  trn-loss-MF: 0.4631 trn-loss-MF: 8.8431 trn-auc: 0.8401  acc: 0.7199 val-auc: 0.8129  acc: 0.6949
+150/450 trn-loss-MF: 0.4867  trn-loss-MF: 0.4867 trn-loss-MF: 8.5719 trn-auc: 0.8536  acc: 0.7607 val-auc: 0.8189  acc: 0.7288
+151/450 trn-loss-MF: 0.4541  trn-loss-MF: 0.4541 trn-loss-MF: 9.9494 trn-auc: 0.8635  acc: 0.7737 val-auc: 0.8553  acc: 0.7797
+152/450 trn-loss-MF: 0.4427  trn-loss-MF: 0.4427 trn-loss-MF: 8.1996 trn-auc: 0.8780  acc: 0.7941 val-auc: 0.8553  acc: 0.7797
+153/450 trn-loss-MF: 0.4281  trn-loss-MF: 0.4281 trn-loss-MF: 9.4049 trn-auc: 0.8946  acc: 0.8182 val-auc: 0.9030  acc: 0.8305
+154/450 trn-loss-MF: 0.4289  trn-loss-MF: 0.4289 trn-loss-MF: 8.5233 trn-auc: 0.8951  acc: 0.8349 val-auc: 0.8808  acc: 0.8136
+155/450 trn-loss-MF: 0.4222  trn-loss-MF: 0.4222 trn-loss-MF: 8.3247 trn-auc: 0.9297  acc: 0.8998 val-auc: 0.8735  acc: 0.8305
+156/450 trn-loss-MF: 0.3407  trn-loss-MF: 0.3407 trn-loss-MF: 8.4491 trn-auc: 0.9066  acc: 0.8701 val-auc: 0.8830  acc: 0.8305
+157/450 trn-loss-MF: 0.3590  trn-loss-MF: 0.3590 trn-loss-MF: 9.1749 trn-auc: 0.8816  acc: 0.8182 val-auc: 0.8000  acc: 0.7458
+158/450 trn-loss-MF: 0.4081  trn-loss-MF: 0.4081 trn-loss-MF: 9.2759 trn-auc: 0.8763  acc: 0.7885 val-auc: 0.8418  acc: 0.7458
+159/450 trn-loss-MF: 0.3992  trn-loss-MF: 0.3992 trn-loss-MF: 10.0137 trn-auc: 0.8897  acc: 0.8052 val-auc: 0.8309  acc: 0.7288
+160/450 trn-loss-MF: 0.3820  trn-loss-MF: 0.3820 trn-loss-MF: 9.3211 trn-auc: 0.8906  acc: 0.8071 val-auc: 0.8492  acc: 0.7627
+161/450 trn-loss-MF: 0.3387  trn-loss-MF: 0.3387 trn-loss-MF: 9.1331 trn-auc: 0.9045  acc: 0.8720 val-auc: 0.8821  acc: 0.8475
+162/450 trn-loss-MF: 0.3318  trn-loss-MF: 0.3318 trn-loss-MF: 9.3086 trn-auc: 0.8838  acc: 0.7996 val-auc: 0.8539  acc: 0.7627
+163/450 trn-loss-MF: 0.4140  trn-loss-MF: 0.4140 trn-loss-MF: 9.5849 trn-auc: 0.8709  acc: 0.7774 val-auc: 0.8569  acc: 0.7627
+164/450 trn-loss-MF: 0.4032  trn-loss-MF: 0.4032 trn-loss-MF: 8.9337 trn-auc: 0.8783  acc: 0.7941 val-auc: 0.8654  acc: 0.7797
+165/450 trn-loss-MF: 0.3811  trn-loss-MF: 0.3811 trn-loss-MF: 9.2886 trn-auc: 0.8967  acc: 0.8200 val-auc: 0.8838  acc: 0.8136
+166/450 trn-loss-MF: 0.3428  trn-loss-MF: 0.3428 trn-loss-MF: 9.4644 trn-auc: 0.9107  acc: 0.8442 val-auc: 0.8859  acc: 0.8305
+167/450 trn-loss-MF: 0.2924  trn-loss-MF: 0.2924 trn-loss-MF: 8.9534 trn-auc: 0.9444  acc: 0.9054 val-auc: 0.8928  acc: 0.8814
+168/450 trn-loss-MF: 0.2435  trn-loss-MF: 0.2435 trn-loss-MF: 8.9086 trn-auc: 0.9471  acc: 0.9202 val-auc: 0.8760  acc: 0.8644
+169/450 trn-loss-MF: 0.2246  trn-loss-MF: 0.2246 trn-loss-MF: 9.1033 trn-auc: 0.9649  acc: 0.9443 val-auc: 0.8899  acc: 0.8814
+170/450 trn-loss-MF: 0.1823  trn-loss-MF: 0.1823 trn-loss-MF: 9.6502 trn-auc: 0.9716  acc: 0.9536 val-auc: 0.8899  acc: 0.8814
+171/450 trn-loss-MF: 0.1542  trn-loss-MF: 0.1542 trn-loss-MF: 9.0118 trn-auc: 0.9764  acc: 0.9629 val-auc: 0.8801  acc: 0.8644
+172/450 trn-loss-MF: 0.1361  trn-loss-MF: 0.1361 trn-loss-MF: 8.7961 trn-auc: 0.9809  acc: 0.9685 val-auc: 0.9026  acc: 0.8983
+173/450 trn-loss-MF: 0.1287  trn-loss-MF: 0.1287 trn-loss-MF: 9.7032 trn-auc: 0.9796  acc: 0.9685 val-auc: 0.9026  acc: 0.8983
+174/450 trn-loss-MF: 0.1188  trn-loss-MF: 0.1188 trn-loss-MF: 8.4383 trn-auc: 0.9532  acc: 0.9351 val-auc: 0.8846  acc: 0.8814
+175/450 trn-loss-MF: 0.1957  trn-loss-MF: 0.1957 trn-loss-MF: 9.2750 trn-auc: 0.9331  acc: 0.8942 val-auc: 0.8831  acc: 0.8644
+176/450 trn-loss-MF: 0.2474  trn-loss-MF: 0.2474 trn-loss-MF: 9.4117 trn-auc: 0.9109  acc: 0.8479 val-auc: 0.9043  acc: 0.8644
+177/450 trn-loss-MF: 0.2999  trn-loss-MF: 0.2999 trn-loss-MF: 8.7643 trn-auc: 0.9204  acc: 0.8664 val-auc: 0.8692  acc: 0.8475
+178/450 trn-loss-MF: 0.2757  trn-loss-MF: 0.2757 trn-loss-MF: 8.6226 trn-auc: 0.8955  acc: 0.8720 val-auc: 0.8431  acc: 0.8644
+179/450 trn-loss-MF: 0.4511  trn-loss-MF: 0.4511 trn-loss-MF: 8.4595 trn-auc: 0.9232  acc: 0.8720 val-auc: 0.8757  acc: 0.8475
+180/450 trn-loss-MF: 0.3052  trn-loss-MF: 0.3052 trn-loss-MF: 6.9716 trn-auc: 0.9071  acc: 0.8312 val-auc: 0.8883  acc: 0.8305
+181/450 trn-loss-MF: 0.3505  trn-loss-MF: 0.3505 trn-loss-MF: 7.3218 trn-auc: 0.9033  acc: 0.8275 val-auc: 0.8969  acc: 0.8475
+182/450 trn-loss-MF: 0.3271  trn-loss-MF: 0.3271 trn-loss-MF: 6.9809 trn-auc: 0.9225  acc: 0.8683 val-auc: 0.8969  acc: 0.8475
+183/450 trn-loss-MF: 0.2831  trn-loss-MF: 0.2831 trn-loss-MF: 6.8105 trn-auc: 0.9527  acc: 0.9202 val-auc: 0.9043  acc: 0.8644
+184/450 trn-loss-MF: 0.2507  trn-loss-MF: 0.2507 trn-loss-MF: 7.0002 trn-auc: 0.9629  acc: 0.9518 val-auc: 0.8940  acc: 0.8814
+185/450 trn-loss-MF: 0.2394  trn-loss-MF: 0.2394 trn-loss-MF: 6.2102 trn-auc: 0.8532  acc: 0.7811 val-auc: 0.8204  acc: 0.7627
+186/450 trn-loss-MF: 0.5396  trn-loss-MF: 0.5396 trn-loss-MF: 6.8180 trn-auc: 0.8544  acc: 0.7532 val-auc: 0.8106  acc: 0.7458
+187/450 trn-loss-MF: 0.5042  trn-loss-MF: 0.5042 trn-loss-MF: 6.8135 trn-auc: 0.8705  acc: 0.7737 val-auc: 0.8383  acc: 0.7458
+188/450 trn-loss-MF: 0.4353  trn-loss-MF: 0.4353 trn-loss-MF: 6.1176 trn-auc: 0.8909  acc: 0.8237 val-auc: 0.8990  acc: 0.8644
+189/450 trn-loss-MF: 0.4075  trn-loss-MF: 0.4075 trn-loss-MF: 6.3985 trn-auc: 0.8697  acc: 0.8349 val-auc: 0.8255  acc: 0.8136
+190/450 trn-loss-MF: 0.4683  trn-loss-MF: 0.4683 trn-loss-MF: 6.5149 trn-auc: 0.8583  acc: 0.7551 val-auc: 0.8238  acc: 0.7288
+191/450 trn-loss-MF: 0.5017  trn-loss-MF: 0.5017 trn-loss-MF: 8.2251 trn-auc: 0.8490  acc: 0.7532 val-auc: 0.8356  acc: 0.7288
+192/450 trn-loss-MF: 0.5133  trn-loss-MF: 0.5133 trn-loss-MF: 8.0328 trn-auc: 0.8535  acc: 0.7495 val-auc: 0.8663  acc: 0.7627
+193/450 trn-loss-MF: 0.4871  trn-loss-MF: 0.4871 trn-loss-MF: 7.4279 trn-auc: 0.8340  acc: 0.7106 val-auc: 0.8468  acc: 0.7288
+194/450 trn-loss-MF: 0.4925  trn-loss-MF: 0.4925 trn-loss-MF: 8.4690 trn-auc: 0.8342  acc: 0.7087 val-auc: 0.8313  acc: 0.7288
+195/450 trn-loss-MF: 0.4771  trn-loss-MF: 0.4771 trn-loss-MF: 7.9320 trn-auc: 0.8553  acc: 0.7532 val-auc: 0.8606  acc: 0.7797
+196/450 trn-loss-MF: 0.4560  trn-loss-MF: 0.4560 trn-loss-MF: 8.3040 trn-auc: 0.8755  acc: 0.7885 val-auc: 0.8594  acc: 0.7797
+197/450 trn-loss-MF: 0.4335  trn-loss-MF: 0.4335 trn-loss-MF: 8.9798 trn-auc: 0.8802  acc: 0.7941 val-auc: 0.8606  acc: 0.7797
+198/450 trn-loss-MF: 0.3997  trn-loss-MF: 0.3997 trn-loss-MF: 8.5956 trn-auc: 0.8960  acc: 0.8182 val-auc: 0.8606  acc: 0.7797
+199/450 trn-loss-MF: 0.3736  trn-loss-MF: 0.3736 trn-loss-MF: 8.2500 trn-auc: 0.9017  acc: 0.8293 val-auc: 0.8801  acc: 0.8136
+200/450 trn-loss-MF: 0.3437  trn-loss-MF: 0.3437 trn-loss-MF: 8.7902 trn-auc: 0.9140  acc: 0.8442 val-auc: 0.8957  acc: 0.8475
+201/450 trn-loss-MF: 0.3200  trn-loss-MF: 0.3200 trn-loss-MF: 8.6279 trn-auc: 0.9347  acc: 0.8813 val-auc: 0.9054  acc: 0.8644
+202/450 trn-loss-MF: 0.2723  trn-loss-MF: 0.2723 trn-loss-MF: 7.9033 trn-auc: 0.8863  acc: 0.8237 val-auc: 0.8794  acc: 0.8305
+203/450 trn-loss-MF: 0.3747  trn-loss-MF: 0.3747 trn-loss-MF: 8.5546 trn-auc: 0.8784  acc: 0.8163 val-auc: 0.8655  acc: 0.8136
+204/450 trn-loss-MF: 0.3932  trn-loss-MF: 0.3932 trn-loss-MF: 7.7280 trn-auc: 0.9192  acc: 0.8664 val-auc: 0.8830  acc: 0.8305
+205/450 trn-loss-MF: 0.2814  trn-loss-MF: 0.2814 trn-loss-MF: 8.6233 trn-auc: 0.9236  acc: 0.8701 val-auc: 0.9025  acc: 0.8644
+206/450 trn-loss-MF: 0.2623  trn-loss-MF: 0.2623 trn-loss-MF: 8.2023 trn-auc: 0.9336  acc: 0.8998 val-auc: 0.9238  acc: 0.8983
+207/450 trn-loss-MF: 0.2307  trn-loss-MF: 0.2307 trn-loss-MF: 7.8908 trn-auc: 0.9569  acc: 0.9314 val-auc: 0.9336  acc: 0.9153
+208/450 trn-loss-MF: 0.2005  trn-loss-MF: 0.2005 trn-loss-MF: 7.9035 trn-auc: 0.9546  acc: 0.9202 val-auc: 0.9336  acc: 0.9153
+209/450 trn-loss-MF: 0.1839  trn-loss-MF: 0.1839 trn-loss-MF: 7.9168 trn-auc: 0.9620  acc: 0.9351 val-auc: 0.9336  acc: 0.9153
+210/450 trn-loss-MF: 0.1593  trn-loss-MF: 0.1593 trn-loss-MF: 8.1308 trn-auc: 0.9644  acc: 0.9536 val-auc: 0.9433  acc: 0.9322
+211/450 trn-loss-MF: 0.1473  trn-loss-MF: 0.1473 trn-loss-MF: 8.1770 trn-auc: 0.9752  acc: 0.9610 val-auc: 0.9336  acc: 0.9153
+212/450 trn-loss-MF: 0.1261  trn-loss-MF: 0.1261 trn-loss-MF: 7.9742 trn-auc: 0.9770  acc: 0.9647 val-auc: 0.9336  acc: 0.9153
+213/450 trn-loss-MF: 0.1202  trn-loss-MF: 0.1202 trn-loss-MF: 8.2112 trn-auc: 0.9875  acc: 0.9796 val-auc: 0.9197  acc: 0.8983
+214/450 trn-loss-MF: 0.1019  trn-loss-MF: 0.1019 trn-loss-MF: 8.8035 trn-auc: 0.9844  acc: 0.9740 val-auc: 0.9336  acc: 0.9153
+215/450 trn-loss-MF: 0.1035  trn-loss-MF: 0.1035 trn-loss-MF: 7.7758 trn-auc: 0.9354  acc: 0.9147 val-auc: 0.8739  acc: 0.8475
+216/450 trn-loss-MF: 0.2213  trn-loss-MF: 0.2213 trn-loss-MF: 8.6627 trn-auc: 0.9169  acc: 0.8590 val-auc: 0.8762  acc: 0.8136
+217/450 trn-loss-MF: 0.3103  trn-loss-MF: 0.3103 trn-loss-MF: 8.9058 trn-auc: 0.8732  acc: 0.7718 val-auc: 0.8297  acc: 0.7288
+218/450 trn-loss-MF: 0.3991  trn-loss-MF: 0.3991 trn-loss-MF: 8.7197 trn-auc: 0.9272  acc: 0.8757 val-auc: 0.8676  acc: 0.7966
+219/450 trn-loss-MF: 0.2599  trn-loss-MF: 0.2599 trn-loss-MF: 8.7112 trn-auc: 0.7932  acc: 0.8219 val-auc: 0.7344  acc: 0.7627
+220/450 trn-loss-MF: 0.7837  trn-loss-MF: 0.7837 trn-loss-MF: 9.5284 trn-auc: 0.8541  acc: 0.7551 val-auc: 0.8448  acc: 0.7288
+221/450 trn-loss-MF: 0.5682  trn-loss-MF: 0.5682 trn-loss-MF: 9.0958 trn-auc: 0.8847  acc: 0.7866 val-auc: 0.8503  acc: 0.7288
+222/450 trn-loss-MF: 0.4368  trn-loss-MF: 0.4368 trn-loss-MF: 8.7971 trn-auc: 0.8348  acc: 0.7254 val-auc: 0.7733  acc: 0.6271
+223/450 trn-loss-MF: 0.5291  trn-loss-MF: 0.5291 trn-loss-MF: 9.1330 trn-auc: 0.8417  acc: 0.7124 val-auc: 0.8228  acc: 0.6780
+224/450 trn-loss-MF: 0.5228  trn-loss-MF: 0.5228 trn-loss-MF: 8.5188 trn-auc: 0.8828  acc: 0.7922 val-auc: 0.8321  acc: 0.7288
+225/450 trn-loss-MF: 0.4467  trn-loss-MF: 0.4467 trn-loss-MF: 8.3149 trn-auc: 0.8887  acc: 0.8423 val-auc: 0.7687  acc: 0.7119
+226/450 trn-loss-MF: 0.4558  trn-loss-MF: 0.4558 trn-loss-MF: 9.2461 trn-auc: 0.9276  acc: 0.8831 val-auc: 0.8509  acc: 0.8136
+227/450 trn-loss-MF: 0.3850  trn-loss-MF: 0.3850 trn-loss-MF: 8.4223 trn-auc: 0.9142  acc: 0.8571 val-auc: 0.8550  acc: 0.8136
+228/450 trn-loss-MF: 0.3932  trn-loss-MF: 0.3932 trn-loss-MF: 8.4794 trn-auc: 0.9301  acc: 0.8942 val-auc: 0.8843  acc: 0.8644
+229/450 trn-loss-MF: 0.3401  trn-loss-MF: 0.3401 trn-loss-MF: 8.0600 trn-auc: 0.9458  acc: 0.9314 val-auc: 0.8899  acc: 0.8814
+230/450 trn-loss-MF: 0.3005  trn-loss-MF: 0.3005 trn-loss-MF: 8.4316 trn-auc: 0.9566  acc: 0.9388 val-auc: 0.9038  acc: 0.8983
+231/450 trn-loss-MF: 0.2630  trn-loss-MF: 0.2630 trn-loss-MF: 8.4453 trn-auc: 0.9555  acc: 0.9332 val-auc: 0.9038  acc: 0.8983
+232/450 trn-loss-MF: 0.2228  trn-loss-MF: 0.2228 trn-loss-MF: 9.2617 trn-auc: 0.9653  acc: 0.9481 val-auc: 0.8940  acc: 0.8814
+233/450 trn-loss-MF: 0.1960  trn-loss-MF: 0.1960 trn-loss-MF: 9.0000 trn-auc: 0.9719  acc: 0.9555 val-auc: 0.9038  acc: 0.8983
+234/450 trn-loss-MF: 0.1599  trn-loss-MF: 0.1599 trn-loss-MF: 8.6254 trn-auc: 0.9699  acc: 0.9573 val-auc: 0.9124  acc: 0.9153
+235/450 trn-loss-MF: 0.1558  trn-loss-MF: 0.1558 trn-loss-MF: 8.4829 trn-auc: 0.9723  acc: 0.9555 val-auc: 0.8831  acc: 0.8644
+236/450 trn-loss-MF: 0.1416  trn-loss-MF: 0.1416 trn-loss-MF: 8.8502 trn-auc: 0.9798  acc: 0.9685 val-auc: 0.8928  acc: 0.8814
+237/450 trn-loss-MF: 0.1063  trn-loss-MF: 0.1063 trn-loss-MF: 8.8677 trn-auc: 0.9732  acc: 0.9647 val-auc: 0.9124  acc: 0.9153
+238/450 trn-loss-MF: 0.1227  trn-loss-MF: 0.1227 trn-loss-MF: 8.3154 trn-auc: 0.9196  acc: 0.8701 val-auc: 0.8538  acc: 0.8136
+239/450 trn-loss-MF: 0.2884  trn-loss-MF: 0.2884 trn-loss-MF: 8.5273 trn-auc: 0.9508  acc: 0.9202 val-auc: 0.8969  acc: 0.8475
+240/450 trn-loss-MF: 0.2084  trn-loss-MF: 0.2084 trn-loss-MF: 7.9724 trn-auc: 0.9184  acc: 0.8868 val-auc: 0.9070  acc: 0.8814
+241/450 trn-loss-MF: 0.3078  trn-loss-MF: 0.3078 trn-loss-MF: 8.2090 trn-auc: 0.9207  acc: 0.8757 val-auc: 0.8762  acc: 0.8136
+242/450 trn-loss-MF: 0.2807  trn-loss-MF: 0.2807 trn-loss-MF: 7.7573 trn-auc: 0.8630  acc: 0.7885 val-auc: 0.8188  acc: 0.7458
+243/450 trn-loss-MF: 0.4309  trn-loss-MF: 0.4309 trn-loss-MF: 8.9098 trn-auc: 0.8967  acc: 0.8293 val-auc: 0.8373  acc: 0.7288
+244/450 trn-loss-MF: 0.3423  trn-loss-MF: 0.3423 trn-loss-MF: 8.6405 trn-auc: 0.9089  acc: 0.8516 val-auc: 0.8345  acc: 0.7627
+245/450 trn-loss-MF: 0.2943  trn-loss-MF: 0.2943 trn-loss-MF: 8.0358 trn-auc: 0.9219  acc: 0.8776 val-auc: 0.8818  acc: 0.8305
+246/450 trn-loss-MF: 0.2518  trn-loss-MF: 0.2518 trn-loss-MF: 7.1778 trn-auc: 0.9319  acc: 0.8868 val-auc: 0.9043  acc: 0.8644
+247/450 trn-loss-MF: 0.2410  trn-loss-MF: 0.2410 trn-loss-MF: 8.3964 trn-auc: 0.9164  acc: 0.8664 val-auc: 0.8581  acc: 0.7966
+248/450 trn-loss-MF: 0.2991  trn-loss-MF: 0.2991 trn-loss-MF: 7.8948 trn-auc: 0.9348  acc: 0.8942 val-auc: 0.8916  acc: 0.8475
+249/450 trn-loss-MF: 0.2394  trn-loss-MF: 0.2394 trn-loss-MF: 6.9280 trn-auc: 0.9532  acc: 0.9295 val-auc: 0.8887  acc: 0.8814
+250/450 trn-loss-MF: 0.2055  trn-loss-MF: 0.2055 trn-loss-MF: 8.5970 trn-auc: 0.9626  acc: 0.9388 val-auc: 0.9336  acc: 0.9153
+251/450 trn-loss-MF: 0.1842  trn-loss-MF: 0.1842 trn-loss-MF: 8.5519 trn-auc: 0.9475  acc: 0.9147 val-auc: 0.9111  acc: 0.8814
+252/450 trn-loss-MF: 0.2108  trn-loss-MF: 0.2108 trn-loss-MF: 8.0090 trn-auc: 0.9471  acc: 0.9239 val-auc: 0.9070  acc: 0.8814
+253/450 trn-loss-MF: 0.2252  trn-loss-MF: 0.2252 trn-loss-MF: 7.4160 trn-auc: 0.8640  acc: 0.7718 val-auc: 0.7569  acc: 0.6780
+254/450 trn-loss-MF: 0.4218  trn-loss-MF: 0.4218 trn-loss-MF: 7.9499 trn-auc: 0.8892  acc: 0.8033 val-auc: 0.8481  acc: 0.7627
+255/450 trn-loss-MF: 0.3302  trn-loss-MF: 0.3302 trn-loss-MF: 8.5483 trn-auc: 0.9346  acc: 0.8924 val-auc: 0.9013  acc: 0.8644
+256/450 trn-loss-MF: 0.2735  trn-loss-MF: 0.2735 trn-loss-MF: 8.0206 trn-auc: 0.9503  acc: 0.9388 val-auc: 0.9185  acc: 0.8983
+257/450 trn-loss-MF: 0.2802  trn-loss-MF: 0.2802 trn-loss-MF: 8.0630 trn-auc: 0.9473  acc: 0.9147 val-auc: 0.9111  acc: 0.8814
+258/450 trn-loss-MF: 0.2182  trn-loss-MF: 0.2182 trn-loss-MF: 7.2961 trn-auc: 0.9361  acc: 0.8924 val-auc: 0.8904  acc: 0.8475
+259/450 trn-loss-MF: 0.2276  trn-loss-MF: 0.2276 trn-loss-MF: 8.4117 trn-auc: 0.9457  acc: 0.9165 val-auc: 0.9001  acc: 0.8644
+260/450 trn-loss-MF: 0.1983  trn-loss-MF: 0.1983 trn-loss-MF: 7.3769 trn-auc: 0.9448  acc: 0.9332 val-auc: 0.8580  acc: 0.8475
+261/450 trn-loss-MF: 0.2074  trn-loss-MF: 0.2074 trn-loss-MF: 7.2703 trn-auc: 0.9631  acc: 0.9462 val-auc: 0.8940  acc: 0.8814
+262/450 trn-loss-MF: 0.1702  trn-loss-MF: 0.1702 trn-loss-MF: 7.0447 trn-auc: 0.9783  acc: 0.9647 val-auc: 0.8940  acc: 0.8814
+263/450 trn-loss-MF: 0.1245  trn-loss-MF: 0.1245 trn-loss-MF: 7.5564 trn-auc: 0.9804  acc: 0.9685 val-auc: 0.9038  acc: 0.8983
+264/450 trn-loss-MF: 0.1149  trn-loss-MF: 0.1149 trn-loss-MF: 7.8788 trn-auc: 0.9890  acc: 0.9814 val-auc: 0.8952  acc: 0.8814
+265/450 trn-loss-MF: 0.1007  trn-loss-MF: 0.1007 trn-loss-MF: 7.7451 trn-auc: 0.9859  acc: 0.9796 val-auc: 0.8952  acc: 0.8814
+266/450 trn-loss-MF: 0.0957  trn-loss-MF: 0.0957 trn-loss-MF: 7.3318 trn-auc: 0.9885  acc: 0.9796 val-auc: 0.9347  acc: 0.9153
+267/450 trn-loss-MF: 0.0847  trn-loss-MF: 0.0847 trn-loss-MF: 7.2401 trn-auc: 0.9859  acc: 0.9740 val-auc: 0.9054  acc: 0.8644
+268/450 trn-loss-MF: 0.0809  trn-loss-MF: 0.0809 trn-loss-MF: 7.9735 trn-auc: 0.9914  acc: 0.9852 val-auc: 0.9238  acc: 0.8983
+269/450 trn-loss-MF: 0.0706  trn-loss-MF: 0.0706 trn-loss-MF: 8.0355 trn-auc: 0.9920  acc: 0.9889 val-auc: 0.9238  acc: 0.8983
+270/450 trn-loss-MF: 0.0664  trn-loss-MF: 0.0664 trn-loss-MF: 7.6055 trn-auc: 0.9753  acc: 0.9610 val-auc: 0.9140  acc: 0.8814
+271/450 trn-loss-MF: 0.1110  trn-loss-MF: 0.1110 trn-loss-MF: 7.1082 trn-auc: 0.9528  acc: 0.9388 val-auc: 0.8792  acc: 0.8475
+272/450 trn-loss-MF: 0.2131  trn-loss-MF: 0.2131 trn-loss-MF: 7.7442 trn-auc: 0.9203  acc: 0.8646 val-auc: 0.8709  acc: 0.8136
+273/450 trn-loss-MF: 0.3775  trn-loss-MF: 0.3775 trn-loss-MF: 6.8928 trn-auc: 0.9119  acc: 0.8516 val-auc: 0.8652  acc: 0.7966
+274/450 trn-loss-MF: 0.3983  trn-loss-MF: 0.3983 trn-loss-MF: 6.5586 trn-auc: 0.8761  acc: 0.7904 val-auc: 0.8273  acc: 0.7288
+275/450 trn-loss-MF: 0.4793  trn-loss-MF: 0.4793 trn-loss-MF: 6.8001 trn-auc: 0.8953  acc: 0.8275 val-auc: 0.8371  acc: 0.7458
+276/450 trn-loss-MF: 0.3524  trn-loss-MF: 0.3524 trn-loss-MF: 7.8581 trn-auc: 0.7404  acc: 0.5881 val-auc: 0.7031  acc: 0.5254
+277/450 trn-loss-MF: 0.9768  trn-loss-MF: 0.9768 trn-loss-MF: 8.1562 trn-auc: 0.7800  acc: 0.6011 val-auc: 0.7582  acc: 0.5593
+278/450 trn-loss-MF: 0.7349  trn-loss-MF: 0.7349 trn-loss-MF: 7.8295 trn-auc: 0.7882  acc: 0.6308 val-auc: 0.7959  acc: 0.6271
+279/450 trn-loss-MF: 0.6381  trn-loss-MF: 0.6381 trn-loss-MF: 7.4700 trn-auc: 0.8202  acc: 0.7236 val-auc: 0.8091  acc: 0.7119
+280/450 trn-loss-MF: 0.6521  trn-loss-MF: 0.6521 trn-loss-MF: 7.0826 trn-auc: 0.8249  acc: 0.7384 val-auc: 0.7982  acc: 0.6949
+281/450 trn-loss-MF: 0.6347  trn-loss-MF: 0.6347 trn-loss-MF: 8.3582 trn-auc: 0.8279  acc: 0.7161 val-auc: 0.7979  acc: 0.6780
+282/450 trn-loss-MF: 0.5751  trn-loss-MF: 0.5751 trn-loss-MF: 9.1188 trn-auc: 0.8152  acc: 0.6957 val-auc: 0.8035  acc: 0.6949
+283/450 trn-loss-MF: 0.5709  trn-loss-MF: 0.5709 trn-loss-MF: 8.6341 trn-auc: 0.8115  acc: 0.6939 val-auc: 0.7509  acc: 0.6271
+284/450 trn-loss-MF: 0.5899  trn-loss-MF: 0.5899 trn-loss-MF: 8.4876 trn-auc: 0.8164  acc: 0.7013 val-auc: 0.7787  acc: 0.6610
+285/450 trn-loss-MF: 0.5707  trn-loss-MF: 0.5707 trn-loss-MF: 8.0539 trn-auc: 0.8499  acc: 0.7458 val-auc: 0.8007  acc: 0.6949
+286/450 trn-loss-MF: 0.5297  trn-loss-MF: 0.5297 trn-loss-MF: 8.8451 trn-auc: 0.8535  acc: 0.7495 val-auc: 0.8244  acc: 0.7288
+287/450 trn-loss-MF: 0.5099  trn-loss-MF: 0.5099 trn-loss-MF: 8.3928 trn-auc: 0.8561  acc: 0.7644 val-auc: 0.8330  acc: 0.7458
+288/450 trn-loss-MF: 0.4936  trn-loss-MF: 0.4936 trn-loss-MF: 7.6212 trn-auc: 0.8631  acc: 0.7774 val-auc: 0.8108  acc: 0.7288
+289/450 trn-loss-MF: 0.4699  trn-loss-MF: 0.4699 trn-loss-MF: 7.9374 trn-auc: 0.8665  acc: 0.7811 val-auc: 0.8345  acc: 0.7627
+290/450 trn-loss-MF: 0.4510  trn-loss-MF: 0.4510 trn-loss-MF: 8.7649 trn-auc: 0.8910  acc: 0.8312 val-auc: 0.8892  acc: 0.8475
+291/450 trn-loss-MF: 0.4155  trn-loss-MF: 0.4155 trn-loss-MF: 8.4100 trn-auc: 0.8914  acc: 0.8293 val-auc: 0.8581  acc: 0.7966
+292/450 trn-loss-MF: 0.4011  trn-loss-MF: 0.4011 trn-loss-MF: 8.3050 trn-auc: 0.8867  acc: 0.8071 val-auc: 0.8451  acc: 0.7627
+293/450 trn-loss-MF: 0.3959  trn-loss-MF: 0.3959 trn-loss-MF: 7.4264 trn-auc: 0.8739  acc: 0.8145 val-auc: 0.8638  acc: 0.8136
+294/450 trn-loss-MF: 0.4181  trn-loss-MF: 0.4181 trn-loss-MF: 8.7530 trn-auc: 0.9070  acc: 0.8516 val-auc: 0.8904  acc: 0.8475
+295/450 trn-loss-MF: 0.3532  trn-loss-MF: 0.3532 trn-loss-MF: 7.9728 trn-auc: 0.9154  acc: 0.8516 val-auc: 0.8883  acc: 0.8305
+296/450 trn-loss-MF: 0.3300  trn-loss-MF: 0.3300 trn-loss-MF: 8.4428 trn-auc: 0.9129  acc: 0.8460 val-auc: 0.8785  acc: 0.8136
+297/450 trn-loss-MF: 0.3198  trn-loss-MF: 0.3198 trn-loss-MF: 7.1478 trn-auc: 0.9287  acc: 0.8961 val-auc: 0.9152  acc: 0.8814
+298/450 trn-loss-MF: 0.2980  trn-loss-MF: 0.2980 trn-loss-MF: 8.5268 trn-auc: 0.9407  acc: 0.9109 val-auc: 0.8813  acc: 0.8644
+299/450 trn-loss-MF: 0.2821  trn-loss-MF: 0.2821 trn-loss-MF: 7.8074 trn-auc: 0.9489  acc: 0.9165 val-auc: 0.9111  acc: 0.8814
+300/450 trn-loss-MF: 0.2420  trn-loss-MF: 0.2420 trn-loss-MF: 6.6773 trn-auc: 0.9533  acc: 0.9239 val-auc: 0.9111  acc: 0.8814
+301/450 trn-loss-MF: 0.2095  trn-loss-MF: 0.2095 trn-loss-MF: 6.9202 trn-auc: 0.9646  acc: 0.9462 val-auc: 0.9111  acc: 0.8814
+302/450 trn-loss-MF: 0.1796  trn-loss-MF: 0.1796 trn-loss-MF: 7.4072 trn-auc: 0.9594  acc: 0.9369 val-auc: 0.8833  acc: 0.8475
+303/450 trn-loss-MF: 0.1729  trn-loss-MF: 0.1729 trn-loss-MF: 7.8146 trn-auc: 0.9506  acc: 0.9202 val-auc: 0.8747  acc: 0.8305
+304/450 trn-loss-MF: 0.1831  trn-loss-MF: 0.1831 trn-loss-MF: 7.4333 trn-auc: 0.9604  acc: 0.9406 val-auc: 0.8886  acc: 0.8475
+305/450 trn-loss-MF: 0.1670  trn-loss-MF: 0.1670 trn-loss-MF: 7.3197 trn-auc: 0.9658  acc: 0.9536 val-auc: 0.8972  acc: 0.8644
+306/450 trn-loss-MF: 0.1492  trn-loss-MF: 0.1492 trn-loss-MF: 7.2101 trn-auc: 0.9651  acc: 0.9499 val-auc: 0.9155  acc: 0.8983
+307/450 trn-loss-MF: 0.1371  trn-loss-MF: 0.1371 trn-loss-MF: 7.7183 trn-auc: 0.9662  acc: 0.9518 val-auc: 0.9197  acc: 0.8983
+308/450 trn-loss-MF: 0.1366  trn-loss-MF: 0.1366 trn-loss-MF: 7.4842 trn-auc: 0.9746  acc: 0.9592 val-auc: 0.9070  acc: 0.8814
+309/450 trn-loss-MF: 0.1262  trn-loss-MF: 0.1262 trn-loss-MF: 6.6604 trn-auc: 0.9477  acc: 0.9128 val-auc: 0.9043  acc: 0.8644
+310/450 trn-loss-MF: 0.1916  trn-loss-MF: 0.1916 trn-loss-MF: 6.6172 trn-auc: 0.9566  acc: 0.9295 val-auc: 0.9013  acc: 0.8644
+311/450 trn-loss-MF: 0.1527  trn-loss-MF: 0.1527 trn-loss-MF: 7.9349 trn-auc: 0.9773  acc: 0.9629 val-auc: 0.9111  acc: 0.8814
+312/450 trn-loss-MF: 0.1064  trn-loss-MF: 0.1064 trn-loss-MF: 7.9417 trn-auc: 0.9598  acc: 0.9443 val-auc: 0.8735  acc: 0.8305
+313/450 trn-loss-MF: 0.1455  trn-loss-MF: 0.1455 trn-loss-MF: 7.2737 trn-auc: 0.9720  acc: 0.9573 val-auc: 0.9238  acc: 0.8983
+314/450 trn-loss-MF: 0.1363  trn-loss-MF: 0.1363 trn-loss-MF: 7.3811 trn-auc: 0.9614  acc: 0.9351 val-auc: 0.9054  acc: 0.8644
+315/450 trn-loss-MF: 0.1417  trn-loss-MF: 0.1417 trn-loss-MF: 7.4383 trn-auc: 0.9666  acc: 0.9425 val-auc: 0.8916  acc: 0.8475
+316/450 trn-loss-MF: 0.1300  trn-loss-MF: 0.1300 trn-loss-MF: 7.5847 trn-auc: 0.9780  acc: 0.9685 val-auc: 0.9013  acc: 0.8644
+317/450 trn-loss-MF: 0.1368  trn-loss-MF: 0.1368 trn-loss-MF: 6.9613 trn-auc: 0.9686  acc: 0.9647 val-auc: 0.9250  acc: 0.8983
+318/450 trn-loss-MF: 0.1404  trn-loss-MF: 0.1404 trn-loss-MF: 7.6289 trn-auc: 0.9573  acc: 0.9258 val-auc: 0.8916  acc: 0.8475
+319/450 trn-loss-MF: 0.1769  trn-loss-MF: 0.1769 trn-loss-MF: 7.3050 trn-auc: 0.9669  acc: 0.9406 val-auc: 0.9111  acc: 0.8814
+320/450 trn-loss-MF: 0.1404  trn-loss-MF: 0.1404 trn-loss-MF: 7.3028 trn-auc: 0.9804  acc: 0.9703 val-auc: 0.9197  acc: 0.8983
+321/450 trn-loss-MF: 0.1199  trn-loss-MF: 0.1199 trn-loss-MF: 7.7075 trn-auc: 0.9678  acc: 0.9536 val-auc: 0.9013  acc: 0.8644
+322/450 trn-loss-MF: 0.1471  trn-loss-MF: 0.1471 trn-loss-MF: 7.1259 trn-auc: 0.9598  acc: 0.9425 val-auc: 0.8694  acc: 0.8305
+323/450 trn-loss-MF: 0.1828  trn-loss-MF: 0.1828 trn-loss-MF: 6.6119 trn-auc: 0.8892  acc: 0.8108 val-auc: 0.8457  acc: 0.7627
+324/450 trn-loss-MF: 0.4487  trn-loss-MF: 0.4487 trn-loss-MF: 7.8297 trn-auc: 0.8651  acc: 0.7625 val-auc: 0.8359  acc: 0.7458
+325/450 trn-loss-MF: 0.4755  trn-loss-MF: 0.4755 trn-loss-MF: 8.1646 trn-auc: 0.9244  acc: 0.8831 val-auc: 0.9087  acc: 0.8814
+326/450 trn-loss-MF: 0.2848  trn-loss-MF: 0.2848 trn-loss-MF: 7.7375 trn-auc: 0.9133  acc: 0.8553 val-auc: 0.8608  acc: 0.8136
+327/450 trn-loss-MF: 0.3719  trn-loss-MF: 0.3719 trn-loss-MF: 8.5335 trn-auc: 0.9291  acc: 0.9017 val-auc: 0.9140  acc: 0.8814
+328/450 trn-loss-MF: 0.3167  trn-loss-MF: 0.3167 trn-loss-MF: 8.1520 trn-auc: 0.9313  acc: 0.8813 val-auc: 0.8945  acc: 0.8475
+329/450 trn-loss-MF: 0.2533  trn-loss-MF: 0.2533 trn-loss-MF: 7.6319 trn-auc: 0.9236  acc: 0.8868 val-auc: 0.8760  acc: 0.8644
+time: 183.0561 sec.
+tst-auc: 0.9433  acc: 0.9322
+sens: [[0.9999999995238095, 0.9374999997070312, 0.9999999985714286], [0.9999999995238095, 0.8749999997265625, 0.9999999985714286], [0.9523809519274377, 0.9374999997070312, 0.9999999985714286], [0.9523809519274377, 0.9062499997167969, 0.8571428559183674], [0.9999999995238095, 0.9354838706659729, 0.8749999989062499], [0.9523809519274377, 0.9999999996774194, 0.9999999987499999], [0.9047619043310657, 0.8709677416545265, 0.7499999990624999], [0.9523809519274377, 0.9677419351716962, 0.7499999990624999], [0.9999999995238095, 0.9032258061602497, 0.8571428559183674]]
+spes: [[0.9743589741091387, 0.9999999996428571, 0.9811320752865789], [0.8974358972057856, 0.9999999996428571, 0.9999999998113207], [0.9487179484746877, 0.9642857139413265, 0.9999999998113207], [0.9743589741091387, 0.9285714282397959, 0.9622641507618369], [0.9743589741091387, 0.9655172410463734, 0.9807692305806213], [0.9999999997435898, 0.9655172410463734, 0.9999999998076923], [0.8974358972057856, 0.8620689652199762, 0.9999999998076923], [0.9743589741091387, 0.8965517238287752, 0.9999999998076923], [0.9736842102700831, 0.9642857139413265, 0.9615384613535503]]
+(539,)
+(59,)

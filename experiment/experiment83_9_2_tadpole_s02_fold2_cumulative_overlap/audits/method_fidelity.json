@@ -1,0 +1,101 @@
+{
+  "base": "E83.8.5.2-S02",
+  "cam_width": 240,
+  "experiment": "Experiment 83.9.2",
+  "groups": {
+    "G1": {
+      "added_residual": "zero",
+      "darg_members": "extended",
+      "dpsl_legal": "original"
+    },
+    "G2": {
+      "added_residual": "allowed",
+      "darg_members": "extended",
+      "dpsl_legal": "extended"
+    },
+    "G3": {
+      "added_residual": "zero",
+      "darg_members": "extended",
+      "dpsl_legal": "original"
+    },
+    "G4": {
+      "added_residual": "allowed",
+      "darg_members": "extended",
+      "dpsl_legal": "extended"
+    }
+  },
+  "loss_coefficients_locked": {
+    "conditional_adversarial": 0.01,
+    "dpsl_residual_cap": 0.08,
+    "dpsl_shared_cap": 0.001,
+    "paper_aloss": 0.01,
+    "preservation": 0.01,
+    "relation_bce": 0.05
+  },
+  "modal_dims": [
+    145,
+    148,
+    3,
+    36,
+    24,
+    9
+  ],
+  "model_modules_locked": [
+    "GFR",
+    "CAM240",
+    "RES",
+    "PEN",
+    "GCN",
+    "DARG Positive-DCR",
+    "DPSL SCMR-DA-SRPE",
+    "frozen RN50 MMGPL-12"
+  ],
+  "optimizer_locked": {
+    "darg": [
+      0.001,
+      0.01
+    ],
+    "dpsl": [
+      0.0005,
+      0.01
+    ],
+    "gfr_cam": [
+      0.012,
+      0.11
+    ]
+  },
+  "source_review": {
+    "abide_core": "/model/spromptgl/experiment/maintenance/DPSL-github-history-20261124/rehearsal/public-main-latest/experiment/DPSL/code/vendor/history/experiment82_4_6_10_fold8_dual_asd/core.py",
+    "abide_core_logic": {
+      "4096_pairs": true,
+      "check_mask": true,
+      "engine": true,
+      "rng_preservation": true,
+      "same_different_balance": true,
+      "setup": true
+    },
+    "abide_core_sha256": "26a679105737d20e4c528ed0c5118f3a36dd0540f68a204775300e6d0d875dab",
+    "abide_cumulative": "/model/spromptgl/experiment/maintenance/DPSL-github-history-20261124/rehearsal/public-main-latest/experiment/DPSL/code/history_fold2_3/cumulative.py",
+    "abide_cumulative_logic": {
+      "4096_pairs": true,
+      "checked_mask": true,
+      "engine": true,
+      "legal_scope": true,
+      "residual_mask": true,
+      "rng_preservation": true,
+      "same_different_balance": true,
+      "setup": true
+    },
+    "abide_cumulative_sha256": "272af8de693037b0c18e0e47d0e11da151e9477631987bc13ddc66fd0889f428",
+    "archived_fallback": true,
+    "author_repo": "https://github.com/wanxixi11/SPromptGL",
+    "paper_pdf": "https://papers.miccai.org/miccai-2025/paper/5129_paper.pdf",
+    "requested_abide_core": "/model/spromptgl/experiment/DPSL/code/vendor/history/experiment82_4_6_10_fold8_dual_asd/core.py",
+    "requested_abide_core_exists": false,
+    "requested_abide_cumulative": "/model/spromptgl/experiment/DPSL/code/history_fold2_3/cumulative.py",
+    "requested_abide_cumulative_exists": false,
+    "saber_repo": "https://github.com/tangaii/SPromptGL",
+    "tadpole_repo": "https://github.com/tangaii/sp"
+  },
+  "status": "PASS"
+}

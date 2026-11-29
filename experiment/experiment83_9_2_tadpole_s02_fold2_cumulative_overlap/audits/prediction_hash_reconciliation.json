@@ -1,0 +1,41 @@
+{
+  "status": "PASS_WITH_STALE_TRAINING_RECORD",
+  "records": [
+    {
+      "group": "G1",
+      "fold": 2,
+      "recorded_training_audit_sha256": "0bc6d696fd7aae61a1d995b81110f65c77753b516c25113c423b0544927680c4",
+      "actual_formal_prediction_sha256": "8e1ed8f5f735f4e4fa1f813fd77d523c799bae6ec850b0c378d9da3bdf43f62b",
+      "semantic_identity_check": "PASS",
+      "metric_recalculation_check": "PASS",
+      "note": "The training audit self-recorded prediction hash is stale. The canonical formal CSV is retained and independently verified by patient identity, test membership, probabilities, and metrics."
+    },
+    {
+      "group": "G2",
+      "fold": 2,
+      "recorded_training_audit_sha256": "0f19a92b56377625c0907a98cd0e55ec4e62652c9d43a321b6044e21543ba37b",
+      "actual_formal_prediction_sha256": "d15c5975e703d68c77819abbc548d403a1cd291d3f1623f0a31b76fb4f0aeafc",
+      "semantic_identity_check": "PASS",
+      "metric_recalculation_check": "PASS",
+      "note": "The training audit self-recorded prediction hash is stale. The canonical formal CSV is retained and independently verified by patient identity, test membership, probabilities, and metrics."
+    },
+    {
+      "group": "G3",
+      "fold": 2,
+      "recorded_training_audit_sha256": "037014db4bf06d4daad63626c6ee5f54456ea5fff645c7b7ad89630563d84fc9",
+      "actual_formal_prediction_sha256": "17ec26fb3d2824080d295b73000ad5eafac4967aeffca545ad0ced93e8a34a58",
+      "semantic_identity_check": "PASS",
+      "metric_recalculation_check": "PASS",
+      "note": "The training audit self-recorded prediction hash is stale. The canonical formal CSV is retained and independently verified by patient identity, test membership, probabilities, and metrics."
+    },
+    {
+      "group": "G4",
+      "fold": 2,
+      "recorded_training_audit_sha256": "028b4839799f6ae5a3da940e23bb7ef13a5e8f2c1e088c28247b0a19d4077f12",
+      "actual_formal_prediction_sha256": "da52a1c458111bcd1f37f7683726dbc859dbf4877ff8e94c3eaf3ded73f8c89d",
+      "semantic_identity_check": "PASS",
+      "metric_recalculation_check": "PASS",
+      "note": "The training audit self-recorded prediction hash is stale. The canonical formal CSV is retained and independently verified by patient identity, test membership, probabilities, and metrics."
+    }
+  ]
+}

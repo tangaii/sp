@@ -1,0 +1,69 @@
+{
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "dpsl_scope_audit_sha256": "e4b03730d9161d486317b3dff0108b4e5dc5e2741eb8ea75c2ca2984becc64b9",
+  "experiment": "Experiment 83.9.2",
+  "formal_training_allowed": true,
+  "groups": {
+    "G1": {
+      "added_0based": [
+        339,
+        456,
+        509
+      ],
+      "formal_fold": 2,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    },
+    "G2": {
+      "added_0based": [
+        339,
+        456,
+        509
+      ],
+      "formal_fold": 2,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    },
+    "G3": {
+      "added_0based": [
+        456,
+        509
+      ],
+      "formal_fold": 2,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    },
+    "G4": {
+      "added_0based": [
+        456,
+        509
+      ],
+      "formal_fold": 2,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    }
+  },
+  "historical_b0_best_sha256": {
+    "2": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8"
+  },
+  "membership_audit_sha256": "6aa21e9b859ae40ecf1fd4cbf3e0f1712bf4e322ff601ecd4f5291ff8897d753",
+  "method_fidelity_sha256": "5db6bf1bc2f87c7b9715348c5758b8334946420221c987a58285fc00fccb838c",
+  "parity_sha256": "bf77f2865f4efb40491edc79dd66e6b2a50d0b11d1d097f38de47ee45e3a20ba",
+  "preflight_checks": [
+    "data_identity",
+    "fold2_target_identity",
+    "s02_source_identity",
+    "e8391_inheritance_identity",
+    "configuration",
+    "abide_scope_logic",
+    "warmup_pairing",
+    "darg_membership",
+    "dpsl_scope",
+    "rng_optimizer",
+    "author_log_format",
+    "source_hashes"
+  ],
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "status": "PASS",
+  "warmup_pairing_sha256": "7cdfc9b594212c6325e7610cc9822d5946ca3505089e8930d3acc7402cfb02b8"
+}

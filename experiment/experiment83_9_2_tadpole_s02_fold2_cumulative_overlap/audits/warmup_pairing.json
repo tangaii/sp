@@ -1,0 +1,4757 @@
+{
+  "experiment": "Experiment 83.9.2",
+  "folds": {
+    "G1": {
+      "added_0based": [
+        339,
+        456,
+        509
+      ],
+      "checks": {
+        "injection": true,
+        "pairing": true,
+        "rng_unchanged_after_injection": true,
+        "warmup_logs": true
+      },
+      "darg_gradient": {
+        "max_norm": 0.0004162726690992713,
+        "min_nonzero_norm": 6.838580257628735e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.838580257628735e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00017825805116444826,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.021651562245097e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            5.265272648102837e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.54645430383971e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00015311094466596842,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.2875331776740495e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            6.448912245105021e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            6.314473466773052e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.0275554561521858e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.6960260836640373e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            8.241338946390897e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.745770638692193e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            5.606183549389243e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            8.292920028907247e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.0547861317463685e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            1.9316360067023197e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010238548566121608,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0697354557341896e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            8.8848355517257e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.791683517803904e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            4.527474447968416e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.1749585610232316e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.236342076386791e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            2.8448675948311575e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            8.936805534176528e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.7244567061425187e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            8.923091809265316e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            9.909166692523286e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            8.725764200789854e-05,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.4082815141591709e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            9.773959027370438e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.1681377954082564e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            7.193210331024602e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.2010324250441045e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            7.220906991278753e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.00012340904504526407,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7262055886676535e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.188840815302683e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.9014967367402278e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.612913133110851e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002866768045350909,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.03674494009465e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020050459716003388,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.384293374139816e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            9.337942901765928e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.162603727309033e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            8.761436038184911e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.0001610174949746579,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.0004162726690992713,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011267037916695699,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.00031797675183042884,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034405250335112214,
+            true
+          ]
+        ]
+      },
+      "different_class_pairs": 2048,
+      "dpsl_legal_count": 538,
+      "extended_train_count": 541,
+      "fold": 2,
+      "pair_count": 4096,
+      "pair_sha256": "381ad22e351801c339b703a17ddde164b49d352cf28be3dbe5b905216db41dcb",
+      "pairing": {
+        "canonical_spectral_source": "B0",
+        "epoch_10_injection": {
+          "different_class_pairs": 2048,
+          "dpsl_legal_count": 538,
+          "dpsl_legal_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+          "dpsl_scope": "original",
+          "excluded_residual_rows": [
+            339,
+            456,
+            509
+          ],
+          "extended_train_count": 541,
+          "extended_train_sha256": "6d7a2f28f1fd64d134c13a84d9a1c486ee645403c00a09c133b0da40235c43c5",
+          "original_train_count": 538,
+          "original_train_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+          "pair_rng_after_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_before_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_unchanged": true,
+          "pair_sha256": "381ad22e351801c339b703a17ddde164b49d352cf28be3dbe5b905216db41dcb",
+          "same_class_pairs": 2048,
+          "spectral_audit": {
+            "canonical_spectral_source": "B0",
+            "prompt_vector_file_sha256": "999439580169b9c3422744eb9a68585f0f1c0cb0bb8bfed04c1c63c1cc93bedf",
+            "prompt_vectors_exact": true,
+            "recomputed_spectral_statistics_max_abs_difference": 0.0,
+            "recomputed_spectral_statistics_within_tolerance": true,
+            "reference": "B0",
+            "reference_checkpoint_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+            "spectral_statistics_exact": true,
+            "spectral_statistics_sha256": "80e6c54a49177d4e17aadb237a44b43451e0daca6d4cdb5d27015b05bbb696e7"
+          },
+          "status": "PASS"
+        },
+        "history_exact": true,
+        "initial_fields_missing_from_reference": [],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "post_warmup_model_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "post_warmup_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "post_warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "pre_epoch_11_state": {
+          "initial_model_sha256": "e3ecf9c019d1880c6abb12a106ab3a7761c54d214e806db710e8a89f4538fa91",
+          "initial_optimizer_sha256": "064664450c5ef7fe53f0897f8514392209f96581428ec4f55d49899e4aa63132",
+          "initial_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "initial_shared_darg_cam_gfr_sha256": "132bebb64b3a70cb580d8afcc35d094ab7f39163f0c7db3f56a0f822b857cbdf",
+          "initial_shared_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187"
+        },
+        "prompt_vector_file_sha256": "999439580169b9c3422744eb9a68585f0f1c0cb0bb8bfed04c1c63c1cc93bedf",
+        "prompt_vectors_exact": true,
+        "recomputed_spectral_statistics_max_abs_difference": 0.0,
+        "recomputed_spectral_statistics_within_tolerance": true,
+        "reference": "B0",
+        "reference_checkpoint_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "relation_pairs_exact": true,
+        "shared_state_exact": true,
+        "spectral_statistics_exact": true,
+        "spectral_statistics_sha256": "80e6c54a49177d4e17aadb237a44b43451e0daca6d4cdb5d27015b05bbb696e7",
+        "status": "PASS",
+        "training_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb"
+      },
+      "same_class_pairs": 2048,
+      "status": "PASS",
+      "warmup": {
+        "author_log_records": [
+          {
+            "epoch": 1,
+            "trn_acc": 0.36988847583643125,
+            "trn_auc": 0.6492950608440512,
+            "trn_loss_mf_1": 1.3745455741882324,
+            "trn_loss_mf_2": 1.3745455741882324,
+            "trn_loss_mf_3": 16.73505401611328,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6780127629184234
+          },
+          {
+            "epoch": 2,
+            "trn_acc": 0.533457249070632,
+            "trn_auc": 0.507110480309709,
+            "trn_loss_mf_1": 1.721366286277771,
+            "trn_loss_mf_2": 1.721366286277771,
+            "trn_loss_mf_3": 16.758695602416992,
+            "val_acc": 0.5166666666666667,
+            "val_auc": 0.4905181623931624
+          },
+          {
+            "epoch": 3,
+            "trn_acc": 0.41263940520446096,
+            "trn_auc": 0.6725421006082848,
+            "trn_loss_mf_1": 1.6860154867172241,
+            "trn_loss_mf_2": 1.6860154867172241,
+            "trn_loss_mf_3": 16.785438537597656,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6746262123620613
+          },
+          {
+            "epoch": 4,
+            "trn_acc": 0.6078066914498141,
+            "trn_auc": 0.7516719446797818,
+            "trn_loss_mf_1": 1.4961543083190918,
+            "trn_loss_mf_2": 1.4961543083190918,
+            "trn_loss_mf_3": 16.861186981201172,
+            "val_acc": 0.5333333333333333,
+            "val_auc": 0.6901997373695488
+          },
+          {
+            "epoch": 5,
+            "trn_acc": 0.6059479553903345,
+            "trn_auc": 0.6868323946116207,
+            "trn_loss_mf_1": 0.7278098464012146,
+            "trn_loss_mf_2": 0.7278098464012146,
+            "trn_loss_mf_3": 16.87556266784668,
+            "val_acc": 0.65,
+            "val_auc": 0.6849309299191374
+          },
+          {
+            "epoch": 6,
+            "trn_acc": 0.5855018587360595,
+            "trn_auc": 0.7340354080887592,
+            "trn_loss_mf_1": 0.7239336967468262,
+            "trn_loss_mf_2": 0.7239336967468262,
+            "trn_loss_mf_3": 16.83130645751953,
+            "val_acc": 0.55,
+            "val_auc": 0.6974083961112263
+          },
+          {
+            "epoch": 7,
+            "trn_acc": 0.6245353159851301,
+            "trn_auc": 0.7725218337420235,
+            "trn_loss_mf_1": 0.6753043532371521,
+            "trn_loss_mf_2": 0.6753043532371521,
+            "trn_loss_mf_3": 16.76536750793457,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7734567581265694
+          },
+          {
+            "epoch": 8,
+            "trn_acc": 0.6561338289962825,
+            "trn_auc": 0.7808667999706803,
+            "trn_loss_mf_1": 0.5644213557243347,
+            "trn_loss_mf_2": 0.5644213557243347,
+            "trn_loss_mf_3": 16.754770278930664,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7678413043979081
+          },
+          {
+            "epoch": 9,
+            "trn_acc": 0.6654275092936803,
+            "trn_auc": 0.7922218709992429,
+            "trn_loss_mf_1": 0.5251360535621643,
+            "trn_loss_mf_2": 0.5251360535621643,
+            "trn_loss_mf_3": 16.65955924987793,
+            "val_acc": 0.5833333333333334,
+            "val_auc": 0.7549066826779091
+          },
+          {
+            "epoch": 10,
+            "trn_acc": 0.7379182156133829,
+            "trn_auc": 0.8290877914525262,
+            "trn_loss_mf_1": 0.5187643766403198,
+            "trn_loss_mf_2": 0.5187643766403198,
+            "trn_loss_mf_3": 16.512805938720703,
+            "val_acc": 0.6666666666666666,
+            "val_auc": 0.7758415261363374
+          }
+        ],
+        "base_state_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "base_state_without_adaptive_gate_sha256": "325f8c7f5f30539779a78d94ceb4aeb3c228888197ace7ffc64ef6794a0e965b",
+        "base_weight_decay": 0.11,
+        "effective_gate_after_warmup": [
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.009900000877678394,
+          0.0010000000474974513
+        ],
+        "epochs": 10,
+        "fallback_modal": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "fold": 2,
+        "gate_initialization": {
+          "effective_gate_after": [
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.009900000877678394,
+            0.0010000000474974513
+          ],
+          "gate_scales": [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ],
+          "mode": "after_warmup",
+          "non_gate_optimizer_state_sha256": "602da9dfb29e4db698e4c548c8bb8e10e8876bc31c89bbb8b16a4e1b5af4ea9d",
+          "optimizer_non_gate_state_unchanged": true,
+          "optimizer_state_present_before": false,
+          "optimizer_state_removed": true,
+          "parameter_identity_preserved": true,
+          "probabilities_after": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.9900000691413879,
+            0.10000000149011612
+          ],
+          "probabilities_before": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612
+          ],
+          "probabilities_target": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.99,
+            0.1
+          ],
+          "rng_sha256_after": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_sha256_before": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_unchanged": true,
+          "status": "PASS"
+        },
+        "gate_probabilities_after_warmup": [
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.9900000691413879,
+          0.10000000149011612
+        ],
+        "graph_supervision": false,
+        "graph_supervision_schedule": "epoch_11_onward",
+        "history": [
+          {
+            "epoch": 1,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.0219844970293934e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008333796635270119,
+                "graph_density": 0.0005714189677484412,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 204,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0043389941565692425,
+                "graph_density": 0.2568304174159538,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 91690,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001518329489044845,
+                "graph_density": 0.003254847257469062,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1162,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00483736302703619,
+                "graph_density": 0.009338778619967172,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3334,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007514462806284428,
+                "graph_density": 0.011977389735746738,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4276,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.8003876209259033,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 2,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.3364976902963122e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00971080269664526,
+                "graph_density": 0.000526601793807387,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 188,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0038847944233566523,
+                "graph_density": 0.25277446317428837,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 90242,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0013353184331208467,
+                "graph_density": 0.003204427936785376,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1144,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.005297094117850065,
+                "graph_density": 0.009658100984297183,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3448,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006380654871463776,
+                "graph_density": 0.01194937900203358,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4266,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1437301635742188,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 3,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.8828825165684293e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.012641923502087593,
+                "graph_density": 0.00035853739152843367,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 128,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0036585149355232716,
+                "graph_density": 0.24884175616096088,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 88838,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0016181104583665729,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006934108678251505,
+                "graph_density": 0.00980935894634824,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3502,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006841085851192474,
+                "graph_density": 0.011893357534607261,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4246,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1048754453659058,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 4,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 2.3403960991430495e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004933910444378853,
+                "graph_density": 0.00011204293485263553,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 40,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00389687716960907,
+                "graph_density": 0.2459174355613071,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87794,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0017209684010595083,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007801478728652,
+                "graph_density": 0.010022240522568247,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3578,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008080068975687027,
+                "graph_density": 0.011803723186725153,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4214,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.9006125330924988,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 5,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.249101654390074e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0011863627005368471,
+                "graph_density": 5.0419320683685986e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 18,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0037987546529620886,
+                "graph_density": 0.24427040441897335,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87206,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001931193983182311,
+                "graph_density": 0.0032436429639837987,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1158,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007721169386059046,
+                "graph_density": 0.010296745712957205,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3676,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007495433557778597,
+                "graph_density": 0.011898959681349894,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4248,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12780247628688812,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 6,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.315365398355198e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.014641920104622841,
+                "graph_density": 0.00016246225553632153,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 58,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003865191014483571,
+                "graph_density": 0.24358134036962964,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86960,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0023929683957248926,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008594240061938763,
+                "graph_density": 0.010884971120933541,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3886,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007970474660396576,
+                "graph_density": 0.012162260578253587,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4342,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12821996212005615,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 7,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.790412067023908e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.02204330638051033,
+                "graph_density": 0.0002857094838742206,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 102,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0041213007643818855,
+                "graph_density": 0.24337406094015226,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86886,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.002749241190031171,
+                "graph_density": 0.003226836523755903,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1152,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009139827452600002,
+                "graph_density": 0.011742099572556203,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4192,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008539965376257896,
+                "graph_density": 0.012515195823039388,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4468,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.0778244361281395,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 8,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.217106219783773e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009189518168568611,
+                "graph_density": 7.28279076542131e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 26,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004171765875071287,
+                "graph_density": 0.24395108205464333,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87092,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003952549770474434,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.010456259362399578,
+                "graph_density": 0.013064206203817303,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4664,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009332679212093353,
+                "graph_density": 0.01308661479078783,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4672,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.04718206822872162,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 9,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.837365980530194e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0012664503883570433,
+                "graph_density": 3.921502719842244e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 14,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004277730360627174,
+                "graph_density": 0.24454490960936232,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87304,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0057331835851073265,
+                "graph_density": 0.003411707366262752,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1218,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011866026557981968,
+                "graph_density": 0.014901710335400525,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 5320,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01040597539395094,
+                "graph_density": 0.01368604449224943,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4886,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.10001437366008759,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 10,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.3344820238312423e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0008909134776331484,
+                "graph_density": 7.843005439684488e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 28,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004403227940201759,
+                "graph_density": 0.24530680156636023,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87576,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008455530740320683,
+                "graph_density": 0.003607782502254864,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1288,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01356828399002552,
+                "graph_density": 0.017971686750362738,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 6416,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011197693645954132,
+                "graph_density": 0.014498355769931038,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 5176,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.12017732113599777,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          }
+        ],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "initial_shared_darg_cam_gfr_sha256": "54658ef7b33eda96da4f6d00dbb8ed57cd6cbb95ea77910accb12ae4edea6e77",
+        "initial_shared_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "optimizer_state_without_adaptive_gate_sha256": "0a85921543291cdd6c756271144d708f2b7f06d8615c0d9fea2be4b6e6d01279",
+        "pair_sha256": "dba9f3b27f4c0bcd2321bd6cdd6eba13bf1da1c6839c5a05a6ca21ac4c52e0f9",
+        "res_only": false,
+        "rng_state_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "shared_darg_cam_gfr_state_sha256": "5395bb824f2c34ceb0806f4fa73bf589e9b008e12ef7cefc3a355ff6a22a22bf",
+        "shared_optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "source": "Y3/Z0 exact 10-step original-graph warmup",
+        "supervision_coefficient": 0.01,
+        "supervision_kind": "none",
+        "train_index_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+        "train_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb",
+        "update_vector_audits": []
+      }
+    },
+    "G2": {
+      "added_0based": [
+        339,
+        456,
+        509
+      ],
+      "checks": {
+        "injection": true,
+        "pairing": true,
+        "rng_unchanged_after_injection": true,
+        "warmup_logs": true
+      },
+      "darg_gradient": {
+        "max_norm": 0.0004162726690992713,
+        "min_nonzero_norm": 6.838580257628735e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.838580257628735e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00017825805116444826,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.021651562245097e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            5.265272648102837e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.54645430383971e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00015311094466596842,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.2875331776740495e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            6.448912245105021e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            6.314473466773052e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.0275554561521858e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.6960260836640373e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            8.241338946390897e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.745770638692193e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            5.606183549389243e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            8.292920028907247e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.0547861317463685e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            1.9316360067023197e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010238548566121608,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0697354557341896e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            8.8848355517257e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.791683517803904e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            4.527474447968416e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.1749585610232316e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.236342076386791e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            2.8448675948311575e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            8.936805534176528e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.7244567061425187e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            8.923091809265316e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            9.909166692523286e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            8.725764200789854e-05,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.4082815141591709e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            9.773959027370438e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.1681377954082564e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            7.193210331024602e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.2010324250441045e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            7.220906991278753e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.00012340904504526407,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7262055886676535e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.188840815302683e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.9014967367402278e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.612913133110851e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002866768045350909,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.03674494009465e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020050459716003388,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.384293374139816e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            9.337942901765928e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.162603727309033e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            8.761436038184911e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.0001610174949746579,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.0004162726690992713,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011267037916695699,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.00031797675183042884,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034405250335112214,
+            true
+          ]
+        ]
+      },
+      "different_class_pairs": 2048,
+      "dpsl_legal_count": 541,
+      "extended_train_count": 541,
+      "fold": 2,
+      "pair_count": 4096,
+      "pair_sha256": "381ad22e351801c339b703a17ddde164b49d352cf28be3dbe5b905216db41dcb",
+      "pairing": {
+        "canonical_spectral_source": "B0",
+        "epoch_10_injection": {
+          "different_class_pairs": 2048,
+          "dpsl_legal_count": 541,
+          "dpsl_legal_sha256": "6d7a2f28f1fd64d134c13a84d9a1c486ee645403c00a09c133b0da40235c43c5",
+          "dpsl_scope": "extended",
+          "excluded_residual_rows": [],
+          "extended_train_count": 541,
+          "extended_train_sha256": "6d7a2f28f1fd64d134c13a84d9a1c486ee645403c00a09c133b0da40235c43c5",
+          "original_train_count": 538,
+          "original_train_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+          "pair_rng_after_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_before_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_unchanged": true,
+          "pair_sha256": "381ad22e351801c339b703a17ddde164b49d352cf28be3dbe5b905216db41dcb",
+          "same_class_pairs": 2048,
+          "spectral_audit": {
+            "canonical_stats_source": "epoch_10_warmup_cam_recomputed_on_extended_members",
+            "legal_index_sha256": "6d7a2f28f1fd64d134c13a84d9a1c486ee645403c00a09c133b0da40235c43c5",
+            "scope": "extended",
+            "spectral_statistics_exact": false
+          },
+          "status": "PASS"
+        },
+        "history_exact": true,
+        "initial_fields_missing_from_reference": [],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "post_warmup_model_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "post_warmup_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "post_warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "pre_epoch_11_state": {
+          "initial_model_sha256": "e3ecf9c019d1880c6abb12a106ab3a7761c54d214e806db710e8a89f4538fa91",
+          "initial_optimizer_sha256": "064664450c5ef7fe53f0897f8514392209f96581428ec4f55d49899e4aa63132",
+          "initial_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "initial_shared_darg_cam_gfr_sha256": "132bebb64b3a70cb580d8afcc35d094ab7f39163f0c7db3f56a0f822b857cbdf",
+          "initial_shared_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187"
+        },
+        "prompt_vector_file_sha256": "999439580169b9c3422744eb9a68585f0f1c0cb0bb8bfed04c1c63c1cc93bedf",
+        "prompt_vectors_exact": true,
+        "recomputed_spectral_statistics_max_abs_difference": 0.0,
+        "recomputed_spectral_statistics_within_tolerance": true,
+        "reference": "B0",
+        "reference_checkpoint_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "relation_pairs_exact": true,
+        "shared_state_exact": true,
+        "spectral_statistics_exact": true,
+        "spectral_statistics_sha256": "80e6c54a49177d4e17aadb237a44b43451e0daca6d4cdb5d27015b05bbb696e7",
+        "status": "PASS",
+        "training_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb"
+      },
+      "same_class_pairs": 2048,
+      "status": "PASS",
+      "warmup": {
+        "author_log_records": [
+          {
+            "epoch": 1,
+            "trn_acc": 0.36988847583643125,
+            "trn_auc": 0.6492950608440512,
+            "trn_loss_mf_1": 1.3745455741882324,
+            "trn_loss_mf_2": 1.3745455741882324,
+            "trn_loss_mf_3": 16.73505401611328,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6780127629184234
+          },
+          {
+            "epoch": 2,
+            "trn_acc": 0.533457249070632,
+            "trn_auc": 0.507110480309709,
+            "trn_loss_mf_1": 1.721366286277771,
+            "trn_loss_mf_2": 1.721366286277771,
+            "trn_loss_mf_3": 16.758695602416992,
+            "val_acc": 0.5166666666666667,
+            "val_auc": 0.4905181623931624
+          },
+          {
+            "epoch": 3,
+            "trn_acc": 0.41263940520446096,
+            "trn_auc": 0.6725421006082848,
+            "trn_loss_mf_1": 1.6860154867172241,
+            "trn_loss_mf_2": 1.6860154867172241,
+            "trn_loss_mf_3": 16.785438537597656,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6746262123620613
+          },
+          {
+            "epoch": 4,
+            "trn_acc": 0.6078066914498141,
+            "trn_auc": 0.7516719446797818,
+            "trn_loss_mf_1": 1.4961543083190918,
+            "trn_loss_mf_2": 1.4961543083190918,
+            "trn_loss_mf_3": 16.861186981201172,
+            "val_acc": 0.5333333333333333,
+            "val_auc": 0.6901997373695488
+          },
+          {
+            "epoch": 5,
+            "trn_acc": 0.6059479553903345,
+            "trn_auc": 0.6868323946116207,
+            "trn_loss_mf_1": 0.7278098464012146,
+            "trn_loss_mf_2": 0.7278098464012146,
+            "trn_loss_mf_3": 16.87556266784668,
+            "val_acc": 0.65,
+            "val_auc": 0.6849309299191374
+          },
+          {
+            "epoch": 6,
+            "trn_acc": 0.5855018587360595,
+            "trn_auc": 0.7340354080887592,
+            "trn_loss_mf_1": 0.7239336967468262,
+            "trn_loss_mf_2": 0.7239336967468262,
+            "trn_loss_mf_3": 16.83130645751953,
+            "val_acc": 0.55,
+            "val_auc": 0.6974083961112263
+          },
+          {
+            "epoch": 7,
+            "trn_acc": 0.6245353159851301,
+            "trn_auc": 0.7725218337420235,
+            "trn_loss_mf_1": 0.6753043532371521,
+            "trn_loss_mf_2": 0.6753043532371521,
+            "trn_loss_mf_3": 16.76536750793457,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7734567581265694
+          },
+          {
+            "epoch": 8,
+            "trn_acc": 0.6561338289962825,
+            "trn_auc": 0.7808667999706803,
+            "trn_loss_mf_1": 0.5644213557243347,
+            "trn_loss_mf_2": 0.5644213557243347,
+            "trn_loss_mf_3": 16.754770278930664,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7678413043979081
+          },
+          {
+            "epoch": 9,
+            "trn_acc": 0.6654275092936803,
+            "trn_auc": 0.7922218709992429,
+            "trn_loss_mf_1": 0.5251360535621643,
+            "trn_loss_mf_2": 0.5251360535621643,
+            "trn_loss_mf_3": 16.65955924987793,
+            "val_acc": 0.5833333333333334,
+            "val_auc": 0.7549066826779091
+          },
+          {
+            "epoch": 10,
+            "trn_acc": 0.7379182156133829,
+            "trn_auc": 0.8290877914525262,
+            "trn_loss_mf_1": 0.5187643766403198,
+            "trn_loss_mf_2": 0.5187643766403198,
+            "trn_loss_mf_3": 16.512805938720703,
+            "val_acc": 0.6666666666666666,
+            "val_auc": 0.7758415261363374
+          }
+        ],
+        "base_state_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "base_state_without_adaptive_gate_sha256": "325f8c7f5f30539779a78d94ceb4aeb3c228888197ace7ffc64ef6794a0e965b",
+        "base_weight_decay": 0.11,
+        "effective_gate_after_warmup": [
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.009900000877678394,
+          0.0010000000474974513
+        ],
+        "epochs": 10,
+        "fallback_modal": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "fold": 2,
+        "gate_initialization": {
+          "effective_gate_after": [
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.009900000877678394,
+            0.0010000000474974513
+          ],
+          "gate_scales": [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ],
+          "mode": "after_warmup",
+          "non_gate_optimizer_state_sha256": "6a890f0de1e5690d0a28260f71fa06b9fa018f5dd117b86ac7ccfbfba7cc6cd6",
+          "optimizer_non_gate_state_unchanged": true,
+          "optimizer_state_present_before": false,
+          "optimizer_state_removed": true,
+          "parameter_identity_preserved": true,
+          "probabilities_after": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.9900000691413879,
+            0.10000000149011612
+          ],
+          "probabilities_before": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612
+          ],
+          "probabilities_target": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.99,
+            0.1
+          ],
+          "rng_sha256_after": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_sha256_before": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_unchanged": true,
+          "status": "PASS"
+        },
+        "gate_probabilities_after_warmup": [
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.9900000691413879,
+          0.10000000149011612
+        ],
+        "graph_supervision": false,
+        "graph_supervision_schedule": "epoch_11_onward",
+        "history": [
+          {
+            "epoch": 1,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.0219844970293934e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008333796635270119,
+                "graph_density": 0.0005714189677484412,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 204,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0043389941565692425,
+                "graph_density": 0.2568304174159538,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 91690,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001518329489044845,
+                "graph_density": 0.003254847257469062,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1162,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00483736302703619,
+                "graph_density": 0.009338778619967172,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3334,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007514462806284428,
+                "graph_density": 0.011977389735746738,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4276,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.8003876209259033,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 2,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.3364976902963122e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00971080269664526,
+                "graph_density": 0.000526601793807387,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 188,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0038847944233566523,
+                "graph_density": 0.25277446317428837,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 90242,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0013353184331208467,
+                "graph_density": 0.003204427936785376,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1144,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.005297094117850065,
+                "graph_density": 0.009658100984297183,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3448,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006380654871463776,
+                "graph_density": 0.01194937900203358,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4266,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1437301635742188,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 3,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.8828825165684293e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.012641923502087593,
+                "graph_density": 0.00035853739152843367,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 128,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0036585149355232716,
+                "graph_density": 0.24884175616096088,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 88838,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0016181104583665729,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006934108678251505,
+                "graph_density": 0.00980935894634824,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3502,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006841085851192474,
+                "graph_density": 0.011893357534607261,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4246,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1048754453659058,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 4,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 2.3403960991430495e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004933910444378853,
+                "graph_density": 0.00011204293485263553,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 40,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00389687716960907,
+                "graph_density": 0.2459174355613071,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87794,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0017209684010595083,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007801478728652,
+                "graph_density": 0.010022240522568247,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3578,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008080068975687027,
+                "graph_density": 0.011803723186725153,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4214,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.9006125330924988,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 5,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.249101654390074e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0011863627005368471,
+                "graph_density": 5.0419320683685986e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 18,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0037987546529620886,
+                "graph_density": 0.24427040441897335,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87206,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001931193983182311,
+                "graph_density": 0.0032436429639837987,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1158,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007721169386059046,
+                "graph_density": 0.010296745712957205,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3676,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007495433557778597,
+                "graph_density": 0.011898959681349894,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4248,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12780247628688812,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 6,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.315365398355198e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.014641920104622841,
+                "graph_density": 0.00016246225553632153,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 58,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003865191014483571,
+                "graph_density": 0.24358134036962964,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86960,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0023929683957248926,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008594240061938763,
+                "graph_density": 0.010884971120933541,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3886,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007970474660396576,
+                "graph_density": 0.012162260578253587,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4342,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12821996212005615,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 7,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.790412067023908e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.02204330638051033,
+                "graph_density": 0.0002857094838742206,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 102,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0041213007643818855,
+                "graph_density": 0.24337406094015226,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86886,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.002749241190031171,
+                "graph_density": 0.003226836523755903,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1152,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009139827452600002,
+                "graph_density": 0.011742099572556203,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4192,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008539965376257896,
+                "graph_density": 0.012515195823039388,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4468,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.0778244361281395,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 8,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.217106219783773e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009189518168568611,
+                "graph_density": 7.28279076542131e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 26,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004171765875071287,
+                "graph_density": 0.24395108205464333,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87092,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003952549770474434,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.010456259362399578,
+                "graph_density": 0.013064206203817303,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4664,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009332679212093353,
+                "graph_density": 0.01308661479078783,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4672,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.04718206822872162,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 9,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.837365980530194e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0012664503883570433,
+                "graph_density": 3.921502719842244e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 14,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004277730360627174,
+                "graph_density": 0.24454490960936232,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87304,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0057331835851073265,
+                "graph_density": 0.003411707366262752,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1218,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011866026557981968,
+                "graph_density": 0.014901710335400525,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 5320,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01040597539395094,
+                "graph_density": 0.01368604449224943,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4886,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.10001437366008759,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 10,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.3344820238312423e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0008909134776331484,
+                "graph_density": 7.843005439684488e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 28,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004403227940201759,
+                "graph_density": 0.24530680156636023,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87576,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008455530740320683,
+                "graph_density": 0.003607782502254864,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1288,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01356828399002552,
+                "graph_density": 0.017971686750362738,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 6416,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011197693645954132,
+                "graph_density": 0.014498355769931038,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 5176,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.12017732113599777,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          }
+        ],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "initial_shared_darg_cam_gfr_sha256": "54658ef7b33eda96da4f6d00dbb8ed57cd6cbb95ea77910accb12ae4edea6e77",
+        "initial_shared_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "optimizer_state_without_adaptive_gate_sha256": "a7d360b560ca4aafac2c5406f0af35783fcbe73657d2eb9886c9b3dc8f46d926",
+        "pair_sha256": "dba9f3b27f4c0bcd2321bd6cdd6eba13bf1da1c6839c5a05a6ca21ac4c52e0f9",
+        "res_only": false,
+        "rng_state_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "shared_darg_cam_gfr_state_sha256": "5395bb824f2c34ceb0806f4fa73bf589e9b008e12ef7cefc3a355ff6a22a22bf",
+        "shared_optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "source": "Y3/Z0 exact 10-step original-graph warmup",
+        "supervision_coefficient": 0.01,
+        "supervision_kind": "none",
+        "train_index_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+        "train_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb",
+        "update_vector_audits": []
+      }
+    },
+    "G3": {
+      "added_0based": [
+        456,
+        509
+      ],
+      "checks": {
+        "injection": true,
+        "pairing": true,
+        "rng_unchanged_after_injection": true,
+        "warmup_logs": true
+      },
+      "darg_gradient": {
+        "max_norm": 0.00041317689465358853,
+        "min_nonzero_norm": 6.567848487293304e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.567848487293304e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00019278698891866952,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.0963247152394615e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            7.92761147749843e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.769032668467844e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00014013539475854486,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.4663506590295583e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            7.917644325061701e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            7.207004728115862e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.1002393623348325e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.9063023501075804e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            9.405085620528553e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.899019586446229e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            6.301763642113656e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            9.10020935407374e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.086080480192322e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            2.6190468815912027e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010411749099148437,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0309553292463534e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            9.746595424076077e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.836310603830498e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            5.3144642151892185e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.3036436939728446e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.8003638514492195e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            3.272647290941677e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            9.728180157253519e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.6818885342217982e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            9.302284888690338e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            7.75951411924325e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            0.0001043568117893301,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.684984272287693e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            0.00012162878556409851,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.265849540592171e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            6.884767935844138e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.180802352493629e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            6.409829802578315e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.000124351994600147,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7786310460651293e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.2683263776125386e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.6317791707697324e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.8601454434683546e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002951805654447526,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.139092561672442e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020798580953851342,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.498498260043561e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            0.00010852499690372497,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.039974373881705e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            9.233367745764554e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.00016141012019943446,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.00041317689465358853,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011244789493503049,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.0003167105314787477,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034387936466373503,
+            true
+          ]
+        ]
+      },
+      "different_class_pairs": 2048,
+      "dpsl_legal_count": 538,
+      "extended_train_count": 540,
+      "fold": 2,
+      "pair_count": 4096,
+      "pair_sha256": "6bd0ea7b2b4610460fef5326578699dfb4e38562067283027d0d738fd2babab8",
+      "pairing": {
+        "canonical_spectral_source": "B0",
+        "epoch_10_injection": {
+          "different_class_pairs": 2048,
+          "dpsl_legal_count": 538,
+          "dpsl_legal_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+          "dpsl_scope": "original",
+          "excluded_residual_rows": [
+            456,
+            509
+          ],
+          "extended_train_count": 540,
+          "extended_train_sha256": "78aebecb138d311ee2f0792242de88b6657458687430b2f11694c1130278c10a",
+          "original_train_count": 538,
+          "original_train_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+          "pair_rng_after_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_before_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_unchanged": true,
+          "pair_sha256": "6bd0ea7b2b4610460fef5326578699dfb4e38562067283027d0d738fd2babab8",
+          "same_class_pairs": 2048,
+          "spectral_audit": {
+            "canonical_spectral_source": "B0",
+            "prompt_vector_file_sha256": "999439580169b9c3422744eb9a68585f0f1c0cb0bb8bfed04c1c63c1cc93bedf",
+            "prompt_vectors_exact": true,
+            "recomputed_spectral_statistics_max_abs_difference": 0.0,
+            "recomputed_spectral_statistics_within_tolerance": true,
+            "reference": "B0",
+            "reference_checkpoint_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+            "spectral_statistics_exact": true,
+            "spectral_statistics_sha256": "80e6c54a49177d4e17aadb237a44b43451e0daca6d4cdb5d27015b05bbb696e7"
+          },
+          "status": "PASS"
+        },
+        "history_exact": true,
+        "initial_fields_missing_from_reference": [],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "post_warmup_model_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "post_warmup_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "post_warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "pre_epoch_11_state": {
+          "initial_model_sha256": "e3ecf9c019d1880c6abb12a106ab3a7761c54d214e806db710e8a89f4538fa91",
+          "initial_optimizer_sha256": "064664450c5ef7fe53f0897f8514392209f96581428ec4f55d49899e4aa63132",
+          "initial_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "initial_shared_darg_cam_gfr_sha256": "132bebb64b3a70cb580d8afcc35d094ab7f39163f0c7db3f56a0f822b857cbdf",
+          "initial_shared_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187"
+        },
+        "prompt_vector_file_sha256": "999439580169b9c3422744eb9a68585f0f1c0cb0bb8bfed04c1c63c1cc93bedf",
+        "prompt_vectors_exact": true,
+        "recomputed_spectral_statistics_max_abs_difference": 0.0,
+        "recomputed_spectral_statistics_within_tolerance": true,
+        "reference": "B0",
+        "reference_checkpoint_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "relation_pairs_exact": true,
+        "shared_state_exact": true,
+        "spectral_statistics_exact": true,
+        "spectral_statistics_sha256": "80e6c54a49177d4e17aadb237a44b43451e0daca6d4cdb5d27015b05bbb696e7",
+        "status": "PASS",
+        "training_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb"
+      },
+      "same_class_pairs": 2048,
+      "status": "PASS",
+      "warmup": {
+        "author_log_records": [
+          {
+            "epoch": 1,
+            "trn_acc": 0.36988847583643125,
+            "trn_auc": 0.6492950608440512,
+            "trn_loss_mf_1": 1.3745455741882324,
+            "trn_loss_mf_2": 1.3745455741882324,
+            "trn_loss_mf_3": 16.73505401611328,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6780127629184234
+          },
+          {
+            "epoch": 2,
+            "trn_acc": 0.533457249070632,
+            "trn_auc": 0.507110480309709,
+            "trn_loss_mf_1": 1.721366286277771,
+            "trn_loss_mf_2": 1.721366286277771,
+            "trn_loss_mf_3": 16.758695602416992,
+            "val_acc": 0.5166666666666667,
+            "val_auc": 0.4905181623931624
+          },
+          {
+            "epoch": 3,
+            "trn_acc": 0.41263940520446096,
+            "trn_auc": 0.6725421006082848,
+            "trn_loss_mf_1": 1.6860154867172241,
+            "trn_loss_mf_2": 1.6860154867172241,
+            "trn_loss_mf_3": 16.785438537597656,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6746262123620613
+          },
+          {
+            "epoch": 4,
+            "trn_acc": 0.6078066914498141,
+            "trn_auc": 0.7516719446797818,
+            "trn_loss_mf_1": 1.4961543083190918,
+            "trn_loss_mf_2": 1.4961543083190918,
+            "trn_loss_mf_3": 16.861186981201172,
+            "val_acc": 0.5333333333333333,
+            "val_auc": 0.6901997373695488
+          },
+          {
+            "epoch": 5,
+            "trn_acc": 0.6059479553903345,
+            "trn_auc": 0.6868323946116207,
+            "trn_loss_mf_1": 0.7278098464012146,
+            "trn_loss_mf_2": 0.7278098464012146,
+            "trn_loss_mf_3": 16.87556266784668,
+            "val_acc": 0.65,
+            "val_auc": 0.6849309299191374
+          },
+          {
+            "epoch": 6,
+            "trn_acc": 0.5855018587360595,
+            "trn_auc": 0.7340354080887592,
+            "trn_loss_mf_1": 0.7239336967468262,
+            "trn_loss_mf_2": 0.7239336967468262,
+            "trn_loss_mf_3": 16.83130645751953,
+            "val_acc": 0.55,
+            "val_auc": 0.6974083961112263
+          },
+          {
+            "epoch": 7,
+            "trn_acc": 0.6245353159851301,
+            "trn_auc": 0.7725218337420235,
+            "trn_loss_mf_1": 0.6753043532371521,
+            "trn_loss_mf_2": 0.6753043532371521,
+            "trn_loss_mf_3": 16.76536750793457,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7734567581265694
+          },
+          {
+            "epoch": 8,
+            "trn_acc": 0.6561338289962825,
+            "trn_auc": 0.7808667999706803,
+            "trn_loss_mf_1": 0.5644213557243347,
+            "trn_loss_mf_2": 0.5644213557243347,
+            "trn_loss_mf_3": 16.754770278930664,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7678413043979081
+          },
+          {
+            "epoch": 9,
+            "trn_acc": 0.6654275092936803,
+            "trn_auc": 0.7922218709992429,
+            "trn_loss_mf_1": 0.5251360535621643,
+            "trn_loss_mf_2": 0.5251360535621643,
+            "trn_loss_mf_3": 16.65955924987793,
+            "val_acc": 0.5833333333333334,
+            "val_auc": 0.7549066826779091
+          },
+          {
+            "epoch": 10,
+            "trn_acc": 0.7379182156133829,
+            "trn_auc": 0.8290877914525262,
+            "trn_loss_mf_1": 0.5187643766403198,
+            "trn_loss_mf_2": 0.5187643766403198,
+            "trn_loss_mf_3": 16.512805938720703,
+            "val_acc": 0.6666666666666666,
+            "val_auc": 0.7758415261363374
+          }
+        ],
+        "base_state_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "base_state_without_adaptive_gate_sha256": "325f8c7f5f30539779a78d94ceb4aeb3c228888197ace7ffc64ef6794a0e965b",
+        "base_weight_decay": 0.11,
+        "effective_gate_after_warmup": [
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.009900000877678394,
+          0.0010000000474974513
+        ],
+        "epochs": 10,
+        "fallback_modal": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "fold": 2,
+        "gate_initialization": {
+          "effective_gate_after": [
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.009900000877678394,
+            0.0010000000474974513
+          ],
+          "gate_scales": [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ],
+          "mode": "after_warmup",
+          "non_gate_optimizer_state_sha256": "105b5dbcf18dd96a60eed5eb487091a056098277ec6a505261511f1250ffd69c",
+          "optimizer_non_gate_state_unchanged": true,
+          "optimizer_state_present_before": false,
+          "optimizer_state_removed": true,
+          "parameter_identity_preserved": true,
+          "probabilities_after": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.9900000691413879,
+            0.10000000149011612
+          ],
+          "probabilities_before": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612
+          ],
+          "probabilities_target": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.99,
+            0.1
+          ],
+          "rng_sha256_after": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_sha256_before": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_unchanged": true,
+          "status": "PASS"
+        },
+        "gate_probabilities_after_warmup": [
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.9900000691413879,
+          0.10000000149011612
+        ],
+        "graph_supervision": false,
+        "graph_supervision_schedule": "epoch_11_onward",
+        "history": [
+          {
+            "epoch": 1,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.0219844970293934e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008333796635270119,
+                "graph_density": 0.0005714189677484412,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 204,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0043389941565692425,
+                "graph_density": 0.2568304174159538,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 91690,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001518329489044845,
+                "graph_density": 0.003254847257469062,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1162,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00483736302703619,
+                "graph_density": 0.009338778619967172,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3334,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007514462806284428,
+                "graph_density": 0.011977389735746738,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4276,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.8003876209259033,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 2,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.3364976902963122e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00971080269664526,
+                "graph_density": 0.000526601793807387,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 188,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0038847944233566523,
+                "graph_density": 0.25277446317428837,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 90242,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0013353184331208467,
+                "graph_density": 0.003204427936785376,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1144,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.005297094117850065,
+                "graph_density": 0.009658100984297183,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3448,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006380654871463776,
+                "graph_density": 0.01194937900203358,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4266,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1437301635742188,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 3,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.8828825165684293e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.012641923502087593,
+                "graph_density": 0.00035853739152843367,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 128,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0036585149355232716,
+                "graph_density": 0.24884175616096088,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 88838,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0016181104583665729,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006934108678251505,
+                "graph_density": 0.00980935894634824,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3502,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006841085851192474,
+                "graph_density": 0.011893357534607261,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4246,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1048754453659058,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 4,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 2.3403960991430495e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004933910444378853,
+                "graph_density": 0.00011204293485263553,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 40,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00389687716960907,
+                "graph_density": 0.2459174355613071,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87794,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0017209684010595083,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007801478728652,
+                "graph_density": 0.010022240522568247,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3578,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008080068975687027,
+                "graph_density": 0.011803723186725153,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4214,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.9006125330924988,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 5,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.249101654390074e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0011863627005368471,
+                "graph_density": 5.0419320683685986e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 18,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0037987546529620886,
+                "graph_density": 0.24427040441897335,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87206,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001931193983182311,
+                "graph_density": 0.0032436429639837987,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1158,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007721169386059046,
+                "graph_density": 0.010296745712957205,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3676,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007495433557778597,
+                "graph_density": 0.011898959681349894,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4248,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12780247628688812,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 6,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.315365398355198e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.014641920104622841,
+                "graph_density": 0.00016246225553632153,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 58,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003865191014483571,
+                "graph_density": 0.24358134036962964,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86960,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0023929683957248926,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008594240061938763,
+                "graph_density": 0.010884971120933541,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3886,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007970474660396576,
+                "graph_density": 0.012162260578253587,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4342,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12821996212005615,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 7,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.790412067023908e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.02204330638051033,
+                "graph_density": 0.0002857094838742206,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 102,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0041213007643818855,
+                "graph_density": 0.24337406094015226,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86886,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.002749241190031171,
+                "graph_density": 0.003226836523755903,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1152,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009139827452600002,
+                "graph_density": 0.011742099572556203,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4192,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008539965376257896,
+                "graph_density": 0.012515195823039388,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4468,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.0778244361281395,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 8,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.217106219783773e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009189518168568611,
+                "graph_density": 7.28279076542131e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 26,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004171765875071287,
+                "graph_density": 0.24395108205464333,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87092,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003952549770474434,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.010456259362399578,
+                "graph_density": 0.013064206203817303,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4664,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009332679212093353,
+                "graph_density": 0.01308661479078783,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4672,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.04718206822872162,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 9,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.837365980530194e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0012664503883570433,
+                "graph_density": 3.921502719842244e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 14,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004277730360627174,
+                "graph_density": 0.24454490960936232,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87304,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0057331835851073265,
+                "graph_density": 0.003411707366262752,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1218,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011866026557981968,
+                "graph_density": 0.014901710335400525,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 5320,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01040597539395094,
+                "graph_density": 0.01368604449224943,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4886,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.10001437366008759,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 10,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.3344820238312423e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0008909134776331484,
+                "graph_density": 7.843005439684488e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 28,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004403227940201759,
+                "graph_density": 0.24530680156636023,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87576,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008455530740320683,
+                "graph_density": 0.003607782502254864,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1288,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01356828399002552,
+                "graph_density": 0.017971686750362738,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 6416,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011197693645954132,
+                "graph_density": 0.014498355769931038,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 5176,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.12017732113599777,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          }
+        ],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "initial_shared_darg_cam_gfr_sha256": "54658ef7b33eda96da4f6d00dbb8ed57cd6cbb95ea77910accb12ae4edea6e77",
+        "initial_shared_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "optimizer_state_without_adaptive_gate_sha256": "49f15df4790b4308595e7261d487da8d1957d5ec85d7d711f9c711b4c1668af2",
+        "pair_sha256": "dba9f3b27f4c0bcd2321bd6cdd6eba13bf1da1c6839c5a05a6ca21ac4c52e0f9",
+        "res_only": false,
+        "rng_state_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "shared_darg_cam_gfr_state_sha256": "5395bb824f2c34ceb0806f4fa73bf589e9b008e12ef7cefc3a355ff6a22a22bf",
+        "shared_optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "source": "Y3/Z0 exact 10-step original-graph warmup",
+        "supervision_coefficient": 0.01,
+        "supervision_kind": "none",
+        "train_index_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+        "train_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb",
+        "update_vector_audits": []
+      }
+    },
+    "G4": {
+      "added_0based": [
+        456,
+        509
+      ],
+      "checks": {
+        "injection": true,
+        "pairing": true,
+        "rng_unchanged_after_injection": true,
+        "warmup_logs": true
+      },
+      "darg_gradient": {
+        "max_norm": 0.00041317689465358853,
+        "min_nonzero_norm": 6.567848487293304e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.567848487293304e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00019278698891866952,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.0963247152394615e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            7.92761147749843e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.769032668467844e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00014013539475854486,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.4663506590295583e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            7.917644325061701e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            7.207004728115862e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.1002393623348325e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.9063023501075804e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            9.405085620528553e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.899019586446229e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            6.301763642113656e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            9.10020935407374e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.086080480192322e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            2.6190468815912027e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010411749099148437,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0309553292463534e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            9.746595424076077e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.836310603830498e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            5.3144642151892185e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.3036436939728446e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.8003638514492195e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            3.272647290941677e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            9.728180157253519e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.6818885342217982e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            9.302284888690338e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            7.75951411924325e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            0.0001043568117893301,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.684984272287693e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            0.00012162878556409851,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.265849540592171e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            6.884767935844138e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.180802352493629e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            6.409829802578315e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.000124351994600147,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7786310460651293e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.2683263776125386e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.6317791707697324e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.8601454434683546e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002951805654447526,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.139092561672442e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020798580953851342,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.498498260043561e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            0.00010852499690372497,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.039974373881705e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            9.233367745764554e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.00016141012019943446,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.00041317689465358853,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011244789493503049,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.0003167105314787477,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034387936466373503,
+            true
+          ]
+        ]
+      },
+      "different_class_pairs": 2048,
+      "dpsl_legal_count": 540,
+      "extended_train_count": 540,
+      "fold": 2,
+      "pair_count": 4096,
+      "pair_sha256": "6bd0ea7b2b4610460fef5326578699dfb4e38562067283027d0d738fd2babab8",
+      "pairing": {
+        "canonical_spectral_source": "B0",
+        "epoch_10_injection": {
+          "different_class_pairs": 2048,
+          "dpsl_legal_count": 540,
+          "dpsl_legal_sha256": "78aebecb138d311ee2f0792242de88b6657458687430b2f11694c1130278c10a",
+          "dpsl_scope": "extended",
+          "excluded_residual_rows": [],
+          "extended_train_count": 540,
+          "extended_train_sha256": "78aebecb138d311ee2f0792242de88b6657458687430b2f11694c1130278c10a",
+          "original_train_count": 538,
+          "original_train_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+          "pair_rng_after_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_before_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "pair_rng_unchanged": true,
+          "pair_sha256": "6bd0ea7b2b4610460fef5326578699dfb4e38562067283027d0d738fd2babab8",
+          "same_class_pairs": 2048,
+          "spectral_audit": {
+            "canonical_stats_source": "epoch_10_warmup_cam_recomputed_on_extended_members",
+            "legal_index_sha256": "78aebecb138d311ee2f0792242de88b6657458687430b2f11694c1130278c10a",
+            "scope": "extended",
+            "spectral_statistics_exact": false
+          },
+          "status": "PASS"
+        },
+        "history_exact": true,
+        "initial_fields_missing_from_reference": [],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "post_warmup_model_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "post_warmup_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "post_warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "pre_epoch_11_state": {
+          "initial_model_sha256": "e3ecf9c019d1880c6abb12a106ab3a7761c54d214e806db710e8a89f4538fa91",
+          "initial_optimizer_sha256": "064664450c5ef7fe53f0897f8514392209f96581428ec4f55d49899e4aa63132",
+          "initial_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "initial_shared_darg_cam_gfr_sha256": "132bebb64b3a70cb580d8afcc35d094ab7f39163f0c7db3f56a0f822b857cbdf",
+          "initial_shared_optimizer_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187"
+        },
+        "prompt_vector_file_sha256": "999439580169b9c3422744eb9a68585f0f1c0cb0bb8bfed04c1c63c1cc93bedf",
+        "prompt_vectors_exact": true,
+        "recomputed_spectral_statistics_max_abs_difference": 0.0,
+        "recomputed_spectral_statistics_within_tolerance": true,
+        "reference": "B0",
+        "reference_checkpoint_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "relation_pairs_exact": true,
+        "shared_state_exact": true,
+        "spectral_statistics_exact": true,
+        "spectral_statistics_sha256": "80e6c54a49177d4e17aadb237a44b43451e0daca6d4cdb5d27015b05bbb696e7",
+        "status": "PASS",
+        "training_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb"
+      },
+      "same_class_pairs": 2048,
+      "status": "PASS",
+      "warmup": {
+        "author_log_records": [
+          {
+            "epoch": 1,
+            "trn_acc": 0.36988847583643125,
+            "trn_auc": 0.6492950608440512,
+            "trn_loss_mf_1": 1.3745455741882324,
+            "trn_loss_mf_2": 1.3745455741882324,
+            "trn_loss_mf_3": 16.73505401611328,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6780127629184234
+          },
+          {
+            "epoch": 2,
+            "trn_acc": 0.533457249070632,
+            "trn_auc": 0.507110480309709,
+            "trn_loss_mf_1": 1.721366286277771,
+            "trn_loss_mf_2": 1.721366286277771,
+            "trn_loss_mf_3": 16.758695602416992,
+            "val_acc": 0.5166666666666667,
+            "val_auc": 0.4905181623931624
+          },
+          {
+            "epoch": 3,
+            "trn_acc": 0.41263940520446096,
+            "trn_auc": 0.6725421006082848,
+            "trn_loss_mf_1": 1.6860154867172241,
+            "trn_loss_mf_2": 1.6860154867172241,
+            "trn_loss_mf_3": 16.785438537597656,
+            "val_acc": 0.4166666666666667,
+            "val_auc": 0.6746262123620613
+          },
+          {
+            "epoch": 4,
+            "trn_acc": 0.6078066914498141,
+            "trn_auc": 0.7516719446797818,
+            "trn_loss_mf_1": 1.4961543083190918,
+            "trn_loss_mf_2": 1.4961543083190918,
+            "trn_loss_mf_3": 16.861186981201172,
+            "val_acc": 0.5333333333333333,
+            "val_auc": 0.6901997373695488
+          },
+          {
+            "epoch": 5,
+            "trn_acc": 0.6059479553903345,
+            "trn_auc": 0.6868323946116207,
+            "trn_loss_mf_1": 0.7278098464012146,
+            "trn_loss_mf_2": 0.7278098464012146,
+            "trn_loss_mf_3": 16.87556266784668,
+            "val_acc": 0.65,
+            "val_auc": 0.6849309299191374
+          },
+          {
+            "epoch": 6,
+            "trn_acc": 0.5855018587360595,
+            "trn_auc": 0.7340354080887592,
+            "trn_loss_mf_1": 0.7239336967468262,
+            "trn_loss_mf_2": 0.7239336967468262,
+            "trn_loss_mf_3": 16.83130645751953,
+            "val_acc": 0.55,
+            "val_auc": 0.6974083961112263
+          },
+          {
+            "epoch": 7,
+            "trn_acc": 0.6245353159851301,
+            "trn_auc": 0.7725218337420235,
+            "trn_loss_mf_1": 0.6753043532371521,
+            "trn_loss_mf_2": 0.6753043532371521,
+            "trn_loss_mf_3": 16.76536750793457,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7734567581265694
+          },
+          {
+            "epoch": 8,
+            "trn_acc": 0.6561338289962825,
+            "trn_auc": 0.7808667999706803,
+            "trn_loss_mf_1": 0.5644213557243347,
+            "trn_loss_mf_2": 0.5644213557243347,
+            "trn_loss_mf_3": 16.754770278930664,
+            "val_acc": 0.6333333333333333,
+            "val_auc": 0.7678413043979081
+          },
+          {
+            "epoch": 9,
+            "trn_acc": 0.6654275092936803,
+            "trn_auc": 0.7922218709992429,
+            "trn_loss_mf_1": 0.5251360535621643,
+            "trn_loss_mf_2": 0.5251360535621643,
+            "trn_loss_mf_3": 16.65955924987793,
+            "val_acc": 0.5833333333333334,
+            "val_auc": 0.7549066826779091
+          },
+          {
+            "epoch": 10,
+            "trn_acc": 0.7379182156133829,
+            "trn_auc": 0.8290877914525262,
+            "trn_loss_mf_1": 0.5187643766403198,
+            "trn_loss_mf_2": 0.5187643766403198,
+            "trn_loss_mf_3": 16.512805938720703,
+            "val_acc": 0.6666666666666666,
+            "val_auc": 0.7758415261363374
+          }
+        ],
+        "base_state_sha256": "adb6a3685f37f4ba8554dc4762765aeadca743aad96143511a7583deabb5565b",
+        "base_state_without_adaptive_gate_sha256": "325f8c7f5f30539779a78d94ceb4aeb3c228888197ace7ffc64ef6794a0e965b",
+        "base_weight_decay": 0.11,
+        "effective_gate_after_warmup": [
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.009900000877678394,
+          0.0010000000474974513
+        ],
+        "epochs": 10,
+        "fallback_modal": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "fold": 2,
+        "gate_initialization": {
+          "effective_gate_after": [
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.009900000877678394,
+            0.0010000000474974513
+          ],
+          "gate_scales": [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ],
+          "mode": "after_warmup",
+          "non_gate_optimizer_state_sha256": "01b0f599d18d45a13dbe1491dafb0f71cceebc2af01ee292c8331463f8b6c7ff",
+          "optimizer_non_gate_state_unchanged": true,
+          "optimizer_state_present_before": false,
+          "optimizer_state_removed": true,
+          "parameter_identity_preserved": true,
+          "probabilities_after": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.9900000691413879,
+            0.10000000149011612
+          ],
+          "probabilities_before": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612
+          ],
+          "probabilities_target": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.99,
+            0.1
+          ],
+          "rng_sha256_after": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_sha256_before": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+          "rng_unchanged": true,
+          "status": "PASS"
+        },
+        "gate_probabilities_after_warmup": [
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.9900000691413879,
+          0.10000000149011612
+        ],
+        "graph_supervision": false,
+        "graph_supervision_schedule": "epoch_11_onward",
+        "history": [
+          {
+            "epoch": 1,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.0219844970293934e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008333796635270119,
+                "graph_density": 0.0005714189677484412,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 204,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0043389941565692425,
+                "graph_density": 0.2568304174159538,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 91690,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001518329489044845,
+                "graph_density": 0.003254847257469062,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1162,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00483736302703619,
+                "graph_density": 0.009338778619967172,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3334,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007514462806284428,
+                "graph_density": 0.011977389735746738,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4276,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.8003876209259033,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 2,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.3364976902963122e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00971080269664526,
+                "graph_density": 0.000526601793807387,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 188,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0038847944233566523,
+                "graph_density": 0.25277446317428837,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 90242,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0013353184331208467,
+                "graph_density": 0.003204427936785376,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1144,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.005297094117850065,
+                "graph_density": 0.009658100984297183,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3448,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006380654871463776,
+                "graph_density": 0.01194937900203358,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4266,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1437301635742188,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 3,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 1.8828825165684293e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.012641923502087593,
+                "graph_density": 0.00035853739152843367,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 128,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0036585149355232716,
+                "graph_density": 0.24884175616096088,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 88838,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0016181104583665729,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006934108678251505,
+                "graph_density": 0.00980935894634824,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3502,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.006841085851192474,
+                "graph_density": 0.011893357534607261,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4246,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 1.1048754453659058,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 4,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 2.3403960991430495e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004933910444378853,
+                "graph_density": 0.00011204293485263553,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 40,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.00389687716960907,
+                "graph_density": 0.2459174355613071,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87794,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0017209684010595083,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007801478728652,
+                "graph_density": 0.010022240522568247,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3578,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008080068975687027,
+                "graph_density": 0.011803723186725153,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4214,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.9006125330924988,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 5,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.249101654390074e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0011863627005368471,
+                "graph_density": 5.0419320683685986e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 18,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0037987546529620886,
+                "graph_density": 0.24427040441897335,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87206,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.001931193983182311,
+                "graph_density": 0.0032436429639837987,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1158,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007721169386059046,
+                "graph_density": 0.010296745712957205,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3676,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007495433557778597,
+                "graph_density": 0.011898959681349894,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4248,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12780247628688812,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 6,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.315365398355198e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.014641920104622841,
+                "graph_density": 0.00016246225553632153,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 58,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003865191014483571,
+                "graph_density": 0.24358134036962964,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86960,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0023929683957248926,
+                "graph_density": 0.003232438670498535,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1154,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008594240061938763,
+                "graph_density": 0.010884971120933541,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 3886,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.007970474660396576,
+                "graph_density": 0.012162260578253587,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4342,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.12821996212005615,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 7,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.790412067023908e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.02204330638051033,
+                "graph_density": 0.0002857094838742206,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 102,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0041213007643818855,
+                "graph_density": 0.24337406094015226,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 86886,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.002749241190031171,
+                "graph_density": 0.003226836523755903,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1152,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009139827452600002,
+                "graph_density": 0.011742099572556203,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4192,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008539965376257896,
+                "graph_density": 0.012515195823039388,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4468,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": 0.0778244361281395,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 8,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 4.217106219783773e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009189518168568611,
+                "graph_density": 7.28279076542131e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 26,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004171765875071287,
+                "graph_density": 0.24395108205464333,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87092,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.003952549770474434,
+                "graph_density": 0.003288460137924853,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1174,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.010456259362399578,
+                "graph_density": 0.013064206203817303,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 4664,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.009332679212093353,
+                "graph_density": 0.01308661479078783,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4672,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.04718206822872162,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 9,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.837365980530194e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0012664503883570433,
+                "graph_density": 3.921502719842244e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 14,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004277730360627174,
+                "graph_density": 0.24454490960936232,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87304,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0057331835851073265,
+                "graph_density": 0.003411707366262752,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1218,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011866026557981968,
+                "graph_density": 0.014901710335400525,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 5320,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01040597539395094,
+                "graph_density": 0.01368604449224943,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 4886,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.10001437366008759,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          },
+          {
+            "epoch": 10,
+            "graph_gradient_audit": [
+              {
+                "gradient_finite": true,
+                "gradient_norm": 3.3344820238312423e-09,
+                "graph_density": 0.0,
+                "modality": "UCSFFSX",
+                "off_diagonal_edge_count": 0,
+                "parameter": "darg.core.graphs.0.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.0008909134776331484,
+                "graph_density": 7.843005439684488e-05,
+                "modality": "UCBERKELEYAV45",
+                "off_diagonal_edge_count": 28,
+                "parameter": "darg.core.graphs.1.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.004403227940201759,
+                "graph_density": 0.24530680156636023,
+                "modality": "UPENNBIOMK9",
+                "off_diagonal_edge_count": 87576,
+                "parameter": "darg.core.graphs.2.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.008455530740320683,
+                "graph_density": 0.003607782502254864,
+                "modality": "RISK_FACTOR",
+                "off_diagonal_edge_count": 1288,
+                "parameter": "darg.core.graphs.3.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.01356828399002552,
+                "graph_density": 0.017971686750362738,
+                "modality": "COGNITIVE_TEST",
+                "off_diagonal_edge_count": 6416,
+                "parameter": "darg.core.graphs.4.p.weight",
+                "status": "VALID"
+              },
+              {
+                "gradient_finite": true,
+                "gradient_norm": 0.011197693645954132,
+                "graph_density": 0.014498355769931038,
+                "modality": "ROI_AVERAGE",
+                "off_diagonal_edge_count": 5176,
+                "parameter": "darg.core.graphs.5.p.weight",
+                "status": "VALID"
+              }
+            ],
+            "graph_supervision": 0.0,
+            "loss": -0.12017732113599777,
+            "supervision_coefficient": 0.01,
+            "supervision_kind": "none"
+          }
+        ],
+        "initial_model_sha256": "527dfa51212b430170ac00239da4bfcd3fd729e6ec6c1a13e187825f8b2437f6",
+        "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+        "initial_shared_darg_cam_gfr_sha256": "54658ef7b33eda96da4f6d00dbb8ed57cd6cbb95ea77910accb12ae4edea6e77",
+        "initial_shared_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+        "optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "optimizer_state_without_adaptive_gate_sha256": "6a108e4e26600c45d038669d7049a9d83936d50cdc7a0956d033dff3d09baef1",
+        "pair_sha256": "dba9f3b27f4c0bcd2321bd6cdd6eba13bf1da1c6839c5a05a6ca21ac4c52e0f9",
+        "res_only": false,
+        "rng_state_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+        "shared_darg_cam_gfr_state_sha256": "5395bb824f2c34ceb0806f4fa73bf589e9b008e12ef7cefc3a355ff6a22a22bf",
+        "shared_optimizer_state_sha256": "9dbd8b60fc396f08a53417fd83b6980c7864fb4915fe7531148ac59550a79187",
+        "source": "Y3/Z0 exact 10-step original-graph warmup",
+        "supervision_coefficient": 0.01,
+        "supervision_kind": "none",
+        "train_index_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+        "train_labels_sha256": "e988c0b5081783563eddd90a81e5dbe69c050aea25265409333df9ea3ec892cb",
+        "update_vector_audits": []
+      }
+    }
+  },
+  "status": "PASS"
+}

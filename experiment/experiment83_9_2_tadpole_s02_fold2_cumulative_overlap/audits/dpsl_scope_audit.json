@@ -1,0 +1,1513 @@
+{
+  "experiment": "Experiment 83.9.2",
+  "folds": {
+    "G1": {
+      "added_allowed": false,
+      "added_label_isolation": {
+        "baseline_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "baseline_loss": 0.0006586395320482552,
+        "changed_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "changed_loss": 0.0006586395320482552,
+        "changed_rows": [
+          339,
+          456,
+          509
+        ],
+        "gradient_equal": true,
+        "loss_equal": true
+      },
+      "darg_gradient": {
+        "max_norm": 0.0004162726690992713,
+        "min_nonzero_norm": 6.838580257628735e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.838580257628735e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00017825805116444826,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.021651562245097e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            5.265272648102837e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.54645430383971e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00015311094466596842,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.2875331776740495e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            6.448912245105021e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            6.314473466773052e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.0275554561521858e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.6960260836640373e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            8.241338946390897e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.745770638692193e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            5.606183549389243e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            8.292920028907247e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.0547861317463685e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            1.9316360067023197e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010238548566121608,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0697354557341896e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            8.8848355517257e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.791683517803904e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            4.527474447968416e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.1749585610232316e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.236342076386791e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            2.8448675948311575e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            8.936805534176528e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.7244567061425187e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            8.923091809265316e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            9.909166692523286e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            8.725764200789854e-05,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.4082815141591709e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            9.773959027370438e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.1681377954082564e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            7.193210331024602e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.2010324250441045e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            7.220906991278753e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.00012340904504526407,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7262055886676535e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.188840815302683e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.9014967367402278e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.612913133110851e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002866768045350909,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.03674494009465e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020050459716003388,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.384293374139816e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            9.337942901765928e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.162603727309033e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            8.761436038184911e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.0001610174949746579,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.0004162726690992713,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011267037916695699,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.00031797675183042884,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034405250335112214,
+            true
+          ]
+        ]
+      },
+      "dpsl_scope": "original",
+      "excluded_rows": [
+        339,
+        456,
+        509
+      ],
+      "fold": 2,
+      "gradient_budget_configured": 0.001,
+      "legal_count": 538,
+      "legal_index_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+      "native_full_added_equal": true,
+      "other_test_label_isolation": {
+        "baseline_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "baseline_loss": 0.0006586395320482552,
+        "changed_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "changed_loss": 0.0006586395320482552,
+        "changed_rows": [
+          1,
+          27,
+          40,
+          60,
+          67,
+          76,
+          77,
+          87,
+          90,
+          93,
+          103,
+          105,
+          108,
+          135,
+          146,
+          165,
+          166,
+          168,
+          173,
+          185,
+          196,
+          211,
+          216,
+          236,
+          268,
+          305,
+          314,
+          319,
+          330,
+          338,
+          344,
+          347,
+          374,
+          376,
+          382,
+          385,
+          405,
+          412,
+          414,
+          432,
+          436,
+          454,
+          475,
+          478,
+          492,
+          500,
+          501,
+          504,
+          516,
+          523,
+          528,
+          533,
+          545,
+          562,
+          567,
+          570,
+          575
+        ],
+        "gradient_equal": true,
+        "loss_equal": true
+      },
+      "pair_sha256": "381ad22e351801c339b703a17ddde164b49d352cf28be3dbe5b905216db41dcb",
+      "residual_cap_configured": 0.08,
+      "residual_ratio_max": 0.0,
+      "spectral_statistics_sha256": "ebd86122775476ddb6b5cd35d31fa6aba8b3823d88f8fb7ac76cadaa6f6e338b",
+      "status": "PASS",
+      "zero_components": {
+        "delta": 0,
+        "delta_parallel": 0,
+        "delta_perp": 0,
+        "raw_parallel": 0,
+        "raw_perp": 0
+      }
+    },
+    "G2": {
+      "added_allowed": true,
+      "added_label_isolation": {
+        "baseline_gradient_sha256": "518ad2fbda04e176372e611f7bce6329992e81f8bfff0e94beaef50ce5d4c1f7",
+        "baseline_loss": 0.0006585064111277461,
+        "changed_gradient_sha256": "7f575b319dca994a905ab315fd64d3b6de24d48c0be65f6c90e048567fba0081",
+        "changed_loss": 0.0007149528246372938,
+        "changed_rows": [
+          339,
+          456,
+          509
+        ],
+        "gradient_equal": false,
+        "loss_equal": false
+      },
+      "darg_gradient": {
+        "max_norm": 0.0004162726690992713,
+        "min_nonzero_norm": 6.838580257628735e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.838580257628735e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00017825805116444826,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.021651562245097e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            5.265272648102837e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.54645430383971e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00015311094466596842,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.2875331776740495e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            6.448912245105021e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            6.314473466773052e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.0275554561521858e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.6960260836640373e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            8.241338946390897e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.745770638692193e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            5.606183549389243e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            8.292920028907247e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.0547861317463685e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            1.9316360067023197e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010238548566121608,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0697354557341896e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            8.8848355517257e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.791683517803904e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            4.527474447968416e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.1749585610232316e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.236342076386791e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            2.8448675948311575e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            8.936805534176528e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.7244567061425187e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            8.923091809265316e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            9.909166692523286e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            8.725764200789854e-05,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.4082815141591709e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            9.773959027370438e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.1681377954082564e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            7.193210331024602e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.2010324250441045e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            7.220906991278753e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.00012340904504526407,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7262055886676535e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.188840815302683e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.9014967367402278e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.612913133110851e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002866768045350909,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.03674494009465e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020050459716003388,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.384293374139816e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            9.337942901765928e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.162603727309033e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            8.761436038184911e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.0001610174949746579,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.0004162726690992713,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011267037916695699,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.00031797675183042884,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034405250335112214,
+            true
+          ]
+        ]
+      },
+      "dpsl_scope": "extended",
+      "excluded_rows": [],
+      "fold": 2,
+      "gradient_budget_configured": 0.001,
+      "legal_count": 541,
+      "legal_index_sha256": "6d7a2f28f1fd64d134c13a84d9a1c486ee645403c00a09c133b0da40235c43c5",
+      "native_full_added_equal": true,
+      "other_test_label_isolation": {
+        "baseline_gradient_sha256": "518ad2fbda04e176372e611f7bce6329992e81f8bfff0e94beaef50ce5d4c1f7",
+        "baseline_loss": 0.0006585064111277461,
+        "changed_gradient_sha256": "518ad2fbda04e176372e611f7bce6329992e81f8bfff0e94beaef50ce5d4c1f7",
+        "changed_loss": 0.0006585064111277461,
+        "changed_rows": [
+          1,
+          27,
+          40,
+          60,
+          67,
+          76,
+          77,
+          87,
+          90,
+          93,
+          103,
+          105,
+          108,
+          135,
+          146,
+          165,
+          166,
+          168,
+          173,
+          185,
+          196,
+          211,
+          216,
+          236,
+          268,
+          305,
+          314,
+          319,
+          330,
+          338,
+          344,
+          347,
+          374,
+          376,
+          382,
+          385,
+          405,
+          412,
+          414,
+          432,
+          436,
+          454,
+          475,
+          478,
+          492,
+          500,
+          501,
+          504,
+          516,
+          523,
+          528,
+          533,
+          545,
+          562,
+          567,
+          570,
+          575
+        ],
+        "gradient_equal": true,
+        "loss_equal": true
+      },
+      "pair_sha256": "381ad22e351801c339b703a17ddde164b49d352cf28be3dbe5b905216db41dcb",
+      "residual_cap_configured": 0.08,
+      "residual_ratio_max": 0.0,
+      "spectral_statistics_sha256": "509a4937c0d9e2b564c6d50070471c7410718f0646d4b5d0ad943bad691ec0de",
+      "status": "PASS",
+      "zero_components": {
+        "delta": 0,
+        "delta_parallel": 0,
+        "delta_perp": 0,
+        "raw_parallel": 0,
+        "raw_perp": 0
+      }
+    },
+    "G3": {
+      "added_allowed": false,
+      "added_label_isolation": {
+        "baseline_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "baseline_loss": 0.0006586395320482552,
+        "changed_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "changed_loss": 0.0006586395320482552,
+        "changed_rows": [
+          456,
+          509
+        ],
+        "gradient_equal": true,
+        "loss_equal": true
+      },
+      "darg_gradient": {
+        "max_norm": 0.00041317689465358853,
+        "min_nonzero_norm": 6.567848487293304e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.567848487293304e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00019278698891866952,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.0963247152394615e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            7.92761147749843e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.769032668467844e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00014013539475854486,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.4663506590295583e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            7.917644325061701e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            7.207004728115862e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.1002393623348325e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.9063023501075804e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            9.405085620528553e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.899019586446229e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            6.301763642113656e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            9.10020935407374e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.086080480192322e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            2.6190468815912027e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010411749099148437,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0309553292463534e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            9.746595424076077e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.836310603830498e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            5.3144642151892185e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.3036436939728446e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.8003638514492195e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            3.272647290941677e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            9.728180157253519e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.6818885342217982e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            9.302284888690338e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            7.75951411924325e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            0.0001043568117893301,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.684984272287693e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            0.00012162878556409851,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.265849540592171e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            6.884767935844138e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.180802352493629e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            6.409829802578315e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.000124351994600147,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7786310460651293e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.2683263776125386e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.6317791707697324e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.8601454434683546e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002951805654447526,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.139092561672442e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020798580953851342,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.498498260043561e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            0.00010852499690372497,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.039974373881705e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            9.233367745764554e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.00016141012019943446,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.00041317689465358853,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011244789493503049,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.0003167105314787477,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034387936466373503,
+            true
+          ]
+        ]
+      },
+      "dpsl_scope": "original",
+      "excluded_rows": [
+        456,
+        509
+      ],
+      "fold": 2,
+      "gradient_budget_configured": 0.001,
+      "legal_count": 538,
+      "legal_index_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+      "native_full_added_equal": true,
+      "other_test_label_isolation": {
+        "baseline_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "baseline_loss": 0.0006586395320482552,
+        "changed_gradient_sha256": "db819dfa0605b691a6f856afb4546c64efd00bbbbdf720c4094c63f596e42622",
+        "changed_loss": 0.0006586395320482552,
+        "changed_rows": [
+          1,
+          27,
+          40,
+          60,
+          67,
+          76,
+          77,
+          87,
+          90,
+          93,
+          103,
+          105,
+          108,
+          135,
+          146,
+          165,
+          166,
+          168,
+          173,
+          185,
+          196,
+          211,
+          216,
+          236,
+          268,
+          305,
+          314,
+          319,
+          330,
+          338,
+          339,
+          344,
+          347,
+          374,
+          376,
+          382,
+          385,
+          405,
+          412,
+          414,
+          432,
+          436,
+          454,
+          475,
+          478,
+          492,
+          500,
+          501,
+          504,
+          516,
+          523,
+          528,
+          533,
+          545,
+          562,
+          567,
+          570,
+          575
+        ],
+        "gradient_equal": true,
+        "loss_equal": true
+      },
+      "pair_sha256": "6bd0ea7b2b4610460fef5326578699dfb4e38562067283027d0d738fd2babab8",
+      "residual_cap_configured": 0.08,
+      "residual_ratio_max": 0.0,
+      "spectral_statistics_sha256": "ebd86122775476ddb6b5cd35d31fa6aba8b3823d88f8fb7ac76cadaa6f6e338b",
+      "status": "PASS",
+      "zero_components": {
+        "delta": 0,
+        "delta_parallel": 0,
+        "delta_perp": 0,
+        "raw_parallel": 0,
+        "raw_perp": 0
+      }
+    },
+    "G4": {
+      "added_allowed": true,
+      "added_label_isolation": {
+        "baseline_gradient_sha256": "66f2d572afd4883242762064f69f3347d8139ab87824a685263ac2f3694119f9",
+        "baseline_loss": 0.0006583873764611781,
+        "changed_gradient_sha256": "6dbcb069c947f43738382630a1506406f34986bd3b02955601cc234089b722db",
+        "changed_loss": 0.0006943377666175365,
+        "changed_rows": [
+          456,
+          509
+        ],
+        "gradient_equal": false,
+        "loss_equal": false
+      },
+      "darg_gradient": {
+        "max_norm": 0.00041317689465358853,
+        "min_nonzero_norm": 6.567848487293304e-10,
+        "nonzero_finite": true,
+        "parameter_count": 53,
+        "parameters": [
+          [
+            "adaptive_gate_logits",
+            6.567848487293304e-10,
+            true
+          ],
+          [
+            "encoders.0.net.0.weight",
+            0.00019278698891866952,
+            true
+          ],
+          [
+            "encoders.0.net.0.bias",
+            2.0963247152394615e-05,
+            true
+          ],
+          [
+            "encoders.0.net.2.weight",
+            7.92761147749843e-06,
+            true
+          ],
+          [
+            "encoders.0.net.2.bias",
+            5.769032668467844e-06,
+            true
+          ],
+          [
+            "encoders.1.net.0.weight",
+            0.00014013539475854486,
+            true
+          ],
+          [
+            "encoders.1.net.0.bias",
+            1.4663506590295583e-05,
+            true
+          ],
+          [
+            "encoders.1.net.2.weight",
+            7.917644325061701e-06,
+            true
+          ],
+          [
+            "encoders.1.net.2.bias",
+            7.207004728115862e-06,
+            true
+          ],
+          [
+            "encoders.2.net.0.weight",
+            2.1002393623348325e-05,
+            true
+          ],
+          [
+            "encoders.2.net.0.bias",
+            1.9063023501075804e-05,
+            true
+          ],
+          [
+            "encoders.2.net.2.weight",
+            9.405085620528553e-06,
+            true
+          ],
+          [
+            "encoders.2.net.2.bias",
+            4.899019586446229e-06,
+            true
+          ],
+          [
+            "encoders.3.net.0.weight",
+            6.301763642113656e-05,
+            true
+          ],
+          [
+            "encoders.3.net.0.bias",
+            9.10020935407374e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.weight",
+            4.086080480192322e-06,
+            true
+          ],
+          [
+            "encoders.3.net.2.bias",
+            2.6190468815912027e-06,
+            true
+          ],
+          [
+            "encoders.4.net.0.weight",
+            0.00010411749099148437,
+            true
+          ],
+          [
+            "encoders.4.net.0.bias",
+            2.0309553292463534e-05,
+            true
+          ],
+          [
+            "encoders.4.net.2.weight",
+            9.746595424076077e-06,
+            true
+          ],
+          [
+            "encoders.4.net.2.bias",
+            6.836310603830498e-06,
+            true
+          ],
+          [
+            "encoders.5.net.0.weight",
+            5.3144642151892185e-05,
+            true
+          ],
+          [
+            "encoders.5.net.0.bias",
+            1.3036436939728446e-05,
+            true
+          ],
+          [
+            "encoders.5.net.2.weight",
+            5.8003638514492195e-06,
+            true
+          ],
+          [
+            "encoders.5.net.2.bias",
+            3.272647290941677e-06,
+            true
+          ],
+          [
+            "scorers.0.net.0.weight",
+            9.728180157253519e-05,
+            true
+          ],
+          [
+            "scorers.0.net.0.bias",
+            1.6818885342217982e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.weight",
+            9.302284888690338e-05,
+            true
+          ],
+          [
+            "scorers.0.net.2.bias",
+            7.75951411924325e-06,
+            true
+          ],
+          [
+            "scorers.1.net.0.weight",
+            0.0001043568117893301,
+            true
+          ],
+          [
+            "scorers.1.net.0.bias",
+            1.684984272287693e-05,
+            true
+          ],
+          [
+            "scorers.1.net.2.weight",
+            0.00012162878556409851,
+            true
+          ],
+          [
+            "scorers.1.net.2.bias",
+            5.265849540592171e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.weight",
+            6.884767935844138e-05,
+            true
+          ],
+          [
+            "scorers.2.net.0.bias",
+            4.180802352493629e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.weight",
+            6.409829802578315e-05,
+            true
+          ],
+          [
+            "scorers.2.net.2.bias",
+            0.000124351994600147,
+            true
+          ],
+          [
+            "scorers.3.net.0.weight",
+            4.7786310460651293e-05,
+            true
+          ],
+          [
+            "scorers.3.net.0.bias",
+            1.2683263776125386e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.weight",
+            2.6317791707697324e-05,
+            true
+          ],
+          [
+            "scorers.3.net.2.bias",
+            3.8601454434683546e-05,
+            true
+          ],
+          [
+            "scorers.4.net.0.weight",
+            0.0002951805654447526,
+            true
+          ],
+          [
+            "scorers.4.net.0.bias",
+            4.139092561672442e-05,
+            true
+          ],
+          [
+            "scorers.4.net.2.weight",
+            0.00020798580953851342,
+            true
+          ],
+          [
+            "scorers.4.net.2.bias",
+            6.498498260043561e-05,
+            true
+          ],
+          [
+            "scorers.5.net.0.weight",
+            0.00010852499690372497,
+            true
+          ],
+          [
+            "scorers.5.net.0.bias",
+            4.039974373881705e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.weight",
+            9.233367745764554e-05,
+            true
+          ],
+          [
+            "scorers.5.net.2.bias",
+            0.00016141012019943446,
+            true
+          ],
+          [
+            "discriminator.net.0.weight",
+            0.00041317689465358853,
+            true
+          ],
+          [
+            "discriminator.net.0.bias",
+            0.00011244789493503049,
+            true
+          ],
+          [
+            "discriminator.net.2.weight",
+            0.0003167105314787477,
+            true
+          ],
+          [
+            "discriminator.net.2.bias",
+            0.00034387936466373503,
+            true
+          ]
+        ]
+      },
+      "dpsl_scope": "extended",
+      "excluded_rows": [],
+      "fold": 2,
+      "gradient_budget_configured": 0.001,
+      "legal_count": 540,
+      "legal_index_sha256": "78aebecb138d311ee2f0792242de88b6657458687430b2f11694c1130278c10a",
+      "native_full_added_equal": true,
+      "other_test_label_isolation": {
+        "baseline_gradient_sha256": "66f2d572afd4883242762064f69f3347d8139ab87824a685263ac2f3694119f9",
+        "baseline_loss": 0.0006583873764611781,
+        "changed_gradient_sha256": "66f2d572afd4883242762064f69f3347d8139ab87824a685263ac2f3694119f9",
+        "changed_loss": 0.0006583873764611781,
+        "changed_rows": [
+          1,
+          27,
+          40,
+          60,
+          67,
+          76,
+          77,
+          87,
+          90,
+          93,
+          103,
+          105,
+          108,
+          135,
+          146,
+          165,
+          166,
+          168,
+          173,
+          185,
+          196,
+          211,
+          216,
+          236,
+          268,
+          305,
+          314,
+          319,
+          330,
+          338,
+          339,
+          344,
+          347,
+          374,
+          376,
+          382,
+          385,
+          405,
+          412,
+          414,
+          432,
+          436,
+          454,
+          475,
+          478,
+          492,
+          500,
+          501,
+          504,
+          516,
+          523,
+          528,
+          533,
+          545,
+          562,
+          567,
+          570,
+          575
+        ],
+        "gradient_equal": true,
+        "loss_equal": true
+      },
+      "pair_sha256": "6bd0ea7b2b4610460fef5326578699dfb4e38562067283027d0d738fd2babab8",
+      "residual_cap_configured": 0.08,
+      "residual_ratio_max": 0.0,
+      "spectral_statistics_sha256": "29b7d245a08ff3433b6f11ba4f684c597ebdc52baecd880ce7abf23d2adaba58",
+      "status": "PASS",
+      "zero_components": {
+        "delta": 0,
+        "delta_parallel": 0,
+        "delta_perp": 0,
+        "raw_parallel": 0,
+        "raw_perp": 0
+      }
+    }
+  },
+  "status": "PASS"
+}

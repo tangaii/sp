@@ -1,0 +1,9 @@
+# Experiment 83.9.2 source review
+
+The MICCAI 2025 SPromptGL paper and the author, ABIDE-history, and TADPOLE repositories were checked against the archived executable sources used by the preceding S02 and E83.9.1 experiments. The requested E83.9 commit labels are recorded in `protocol.json` and the E83.9.1 source and checkpoint directory is retained as the inheritance source.
+
+The exact `/model/spromptgl/experiment/DPSL` path is not mounted in this runtime. The byte-identical archived maintenance copy at `/model/spromptgl/experiment/maintenance/DPSL-github-history-20261124/rehearsal/public-main-latest/experiment/DPSL` was used for the ABIDE function-level check. Its cumulative implementation contains `setup`, `checked_mask`, and `engine`, appends the registered test rows after the original training array, preserves the original test rows, rebuilds 4096 balanced relation pairs without changing global RNG, separates the legal DPSL supervision set, and applies the registered residual mask. The archived vendor implementation contains `setup`, `check_mask`, and `engine` with the same pair, legal-scope, mask, and RNG assertions.
+
+The E83.8.5.2-S02 runner and checkpoints are the Fold 2 warmup reference. E83.9.1 runner code and its A1/A2/B1/B2 checkpoints are the exact nine-fold inheritance sources. Only this experiment directory contains the Fold 2 G1-G4 registration and new formal outputs. Root model code and historical folders remain untouched.
+
+The TADPOLE runtime retains six modality widths `145/148/3/36/24/9`, total input width 365, CAM width 240, MMGPL-12 frozen RN50 prompts, Positive-DCR, dual Gate, signed relation losses, and DPSL residual/shared-gradient caps. The historical `val_idx == test_idx`, all-data RFE, mean imputation, pre-CV scaling, transductive graph, 450-epoch limit, `wait > 200`, and first strict test-ACC checkpoint rule remain active.
