@@ -1,0 +1,82 @@
+{
+  "base": "E83.8.5.2-S02",
+  "cam_width": 240,
+  "experiment": "Experiment 83.9.1",
+  "groups": {
+    "A1": {
+      "added_residual": "zero",
+      "darg_members": "extended",
+      "dpsl_legal": "original"
+    },
+    "A2": {
+      "added_residual": "allowed",
+      "darg_members": "extended",
+      "dpsl_legal": "extended"
+    },
+    "B1": {
+      "added_residual": "zero",
+      "darg_members": "extended",
+      "dpsl_legal": "original"
+    },
+    "B2": {
+      "added_residual": "allowed",
+      "darg_members": "extended",
+      "dpsl_legal": "extended"
+    }
+  },
+  "loss_coefficients_locked": {
+    "conditional_adversarial": 0.01,
+    "dpsl_residual_cap": 0.08,
+    "dpsl_shared_cap": 0.001,
+    "paper_aloss": 0.01,
+    "preservation": 0.01,
+    "relation_bce": 0.05
+  },
+  "modal_dims": [
+    145,
+    148,
+    3,
+    36,
+    24,
+    9
+  ],
+  "model_modules_locked": [
+    "GFR",
+    "CAM",
+    "RES",
+    "PEN",
+    "GCN",
+    "DARG Positive-DCR",
+    "DPSL SCMR-DA-SRPE",
+    "frozen RN50 MMGPL-12"
+  ],
+  "optimizer_locked": {
+    "darg": [
+      0.001,
+      0.01
+    ],
+    "dpsl": [
+      0.0005,
+      0.01
+    ],
+    "gfr_cam": [
+      0.012,
+      0.11
+    ]
+  },
+  "source_review": {
+    "abide_cumulative": "/model/spromptgl/experiment/DPSL/code/history_fold2_3/cumulative.py",
+    "abide_cumulative_sha256": "272af8de693037b0c18e0e47d0e11da151e9477631987bc13ddc66fd0889f428",
+    "abide_logic_strings": {
+      "4096_pairs": true,
+      "legal_scope": true,
+      "residual_mask": true,
+      "same_different_balance": true
+    },
+    "author_repo": "https://github.com/wanxixi11/SPromptGL",
+    "paper_pdf": "https://papers.miccai.org/miccai-2025/paper/5129_paper.pdf",
+    "saber_repo": "https://github.com/tangaii/SPromptGL",
+    "tadpole_repo": "https://github.com/tangaii/sp"
+  },
+  "status": "PASS"
+}

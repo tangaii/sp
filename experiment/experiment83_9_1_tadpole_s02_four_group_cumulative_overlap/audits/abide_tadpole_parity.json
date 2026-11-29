@@ -1,0 +1,33 @@
+{
+  "cam_width": 240,
+  "cv": "StratifiedKFold(10, shuffle=True, random_state=10)",
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "experiment": "Experiment 83.9.1",
+  "historical_e839": {
+    "G1": {
+      "10": "6080a1a890cbf6c7d15b920c469b99fdc1f35bd6e98965fe2d20cf2ed0cf4dec",
+      "7": "e854e5ece7d13c2fc39c213d973bfded5e64d73e6a8600445dc7c1dbec4ff946"
+    },
+    "G2": {
+      "10": "d0bb60a73fb00f460d2117faa0e8dbff09f3abc42bd96fefdfb69062c86041a3",
+      "7": "9a938658b310508630c14b99754562112c834656acb3d620ad9e6578d8953e64"
+    }
+  },
+  "historical_s02_fold4_best_sha256": "5a3fadb65f2e95252945cdc1a4327d12ba6bb1944cb8a45816d59c759a21bd5f",
+  "historical_s02_fold4_latest_sha256": "20234aa6539888f7cc331be85421d23ffc910ee3ca5d434067724f14b31d1de0",
+  "max_epochs": 450,
+  "modal_dims": [
+    145,
+    148,
+    3,
+    36,
+    24,
+    9
+  ],
+  "seed": 0,
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "status": "PASS",
+  "val_equals_test": true,
+  "wait_gt": 200,
+  "warmup_epochs": 10
+}

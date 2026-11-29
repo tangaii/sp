@@ -1,0 +1,65 @@
+{
+  "experiment": "Experiment 83.9.1",
+  "status": "PASS",
+  "worker_count": 1,
+  "gpu_count": 1,
+  "trials": [
+    {
+      "workers": 1,
+      "elapsed_seconds": 5.953484080731869,
+      "processes": [
+        {
+          "returncode": 0,
+          "stdout": "{\"reserved\": 8388608, \"seconds\": 0.6020569317042828}",
+          "stderr": ""
+        }
+      ],
+      "stable": true
+    },
+    {
+      "workers": 2,
+      "elapsed_seconds": 6.657755937427282,
+      "processes": [
+        {
+          "returncode": 0,
+          "stdout": "{\"reserved\": 8388608, \"seconds\": 0.5291475281119347}",
+          "stderr": ""
+        },
+        {
+          "returncode": 0,
+          "stdout": "{\"reserved\": 8388608, \"seconds\": 0.5324140936136246}",
+          "stderr": ""
+        }
+      ],
+      "stable": true
+    },
+    {
+      "workers": 4,
+      "elapsed_seconds": 8.346544664353132,
+      "processes": [
+        {
+          "returncode": 0,
+          "stdout": "{\"reserved\": 8388608, \"seconds\": 0.531360425055027}",
+          "stderr": ""
+        },
+        {
+          "returncode": 0,
+          "stdout": "{\"reserved\": 8388608, \"seconds\": 0.49695373326539993}",
+          "stderr": ""
+        },
+        {
+          "returncode": 0,
+          "stdout": "{\"reserved\": 8388608, \"seconds\": 0.5884413495659828}",
+          "stderr": ""
+        },
+        {
+          "returncode": 0,
+          "stdout": "{\"reserved\": 8388608, \"seconds\": 0.5744269713759422}",
+          "stderr": ""
+        }
+      ],
+      "stable": true
+    }
+  ],
+  "selection_reason": "single physical GPU, deterministic one-device training contract, no concurrent fold duplication"
+}

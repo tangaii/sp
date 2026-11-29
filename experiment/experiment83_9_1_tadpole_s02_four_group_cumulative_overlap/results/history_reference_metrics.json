@@ -1,0 +1,27 @@
+{
+  "S02": {
+    "ACC_mean": 0.9347457627118644,
+    "ACC_std_population": 0.030326671112284254,
+    "AUC_original_mean": 0.9443400233823391,
+    "AUC_original_std_population": 0.03132587370646706,
+    "OOF_correct": 559
+  },
+  "E83.9": [
+    {
+      "reference": "G1",
+      "ACC_mean": 0.9448022598870056,
+      "ACC_std_population": 0.018386423873243,
+      "AUC_original_mean": 0.9559684194947684,
+      "AUC_original_std_population": 0.0191241158763432,
+      "OOF_correct": 565
+    },
+    {
+      "reference": "G2",
+      "ACC_mean": 0.9464406779661017,
+      "ACC_std_population": 0.019596132952634,
+      "AUC_original_mean": 0.9585721262675752,
+      "AUC_original_std_population": 0.020052617718497,
+      "OOF_correct": 566
+    }
+  ]
+}

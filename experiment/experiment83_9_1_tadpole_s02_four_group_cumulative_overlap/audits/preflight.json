@@ -1,0 +1,81 @@
+{
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "dpsl_scope_audit_sha256": "afd4a38c8db577b427c5e867e780d514fd2695a047ccdef8a615e94a3ff4f87c",
+  "experiment": "Experiment 83.9.1",
+  "formal_training_allowed": true,
+  "groups": {
+    "A1": {
+      "added_0based": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "formal_fold": 4,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    },
+    "A2": {
+      "added_0based": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "formal_fold": 4,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    },
+    "B1": {
+      "added_0based": [
+        323,
+        356,
+        557
+      ],
+      "formal_fold": 4,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    },
+    "B2": {
+      "added_0based": [
+        323,
+        356,
+        557
+      ],
+      "formal_fold": 4,
+      "formal_training_allowed": true,
+      "status": "PASS"
+    }
+  },
+  "historical_b0_best_sha256": {
+    "4": "5a3fadb65f2e95252945cdc1a4327d12ba6bb1944cb8a45816d59c759a21bd5f"
+  },
+  "historical_sources": {
+    "e839_g1_fold10_best": "70dc6f9fcfc1f733af27a3be6b2f9a6b96a65022168d7a8313b04f8cec547a4f",
+    "e839_g1_fold7_best": "712c661dd06586dea6cbbcbb3432fa4d17ae6b1d3204f23ef134351538e866f5",
+    "e839_g2_fold10_best": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+    "e839_g2_fold7_best": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+    "s02_fold4_best": "5a3fadb65f2e95252945cdc1a4327d12ba6bb1944cb8a45816d59c759a21bd5f",
+    "s02_fold4_latest": "20234aa6539888f7cc331be85421d23ffc910ee3ca5d434067724f14b31d1de0"
+  },
+  "membership_audit_sha256": "1b82af8c49555633c989cee16cf954ac733bfb71a1e219d521e6a4f0af740ea5",
+  "method_fidelity_sha256": "c5434bdacfc5d17fe4cab9c5802187bfbd8e9da5e884edddb664bd7ebc626377",
+  "parity_sha256": "420a1b0124367eb863132274a45ce1deace4939e695ef845c2f38d53c585e410",
+  "preflight_checks": [
+    "data_identity",
+    "fold4_target_identity",
+    "s02_source_identity",
+    "e839_inheritance_identity",
+    "configuration",
+    "abide_scope_logic",
+    "warmup_pairing",
+    "darg_membership",
+    "dpsl_scope",
+    "rng_optimizer",
+    "author_log_format",
+    "source_hashes"
+  ],
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "status": "PASS",
+  "warmup_pairing_sha256": "ca643b91d231235d3cc137c044e05a34b1381faf137d7c8511ddd539dd44471f"
+}

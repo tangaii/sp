@@ -1,0 +1,331 @@
+{
+  "experiment": "Experiment 83.9.1",
+  "status": "PASS",
+  "author_format": "result_Tadpole.txt exact epoch fields with /450 and four decimals",
+  "records": [
+    {
+      "group": "A1",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/logs/A1_result_Tadpole.txt",
+      "sha256": "88b83c54d98a76a22eb41f06d1653716814e2517f7b2f6d6380123356d4d4101",
+      "line_count": 3394,
+      "folds": [
+        {
+          "fold": 1,
+          "epoch_lines": 263,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 2,
+          "epoch_lines": 233,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 3,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 4,
+          "epoch_lines": 256,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 5,
+          "epoch_lines": 397,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 6,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 7,
+          "epoch_lines": 405,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 8,
+          "epoch_lines": 279,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 9,
+          "epoch_lines": 330,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 10,
+          "epoch_lines": 256,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        }
+      ],
+      "all_epoch_lines_match": true
+    },
+    {
+      "group": "A2",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/logs/A2_result_Tadpole.txt",
+      "sha256": "2087226993595cbdd773ab87370ff17d73e44240307f1972d9154c4e8b61d225",
+      "line_count": 3320,
+      "folds": [
+        {
+          "fold": 1,
+          "epoch_lines": 263,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 2,
+          "epoch_lines": 233,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 3,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 4,
+          "epoch_lines": 287,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 5,
+          "epoch_lines": 397,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 6,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 7,
+          "epoch_lines": 260,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 8,
+          "epoch_lines": 279,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 9,
+          "epoch_lines": 330,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 10,
+          "epoch_lines": 296,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        }
+      ],
+      "all_epoch_lines_match": true
+    },
+    {
+      "group": "B1",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/logs/B1_result_Tadpole.txt",
+      "sha256": "e4f0fb1e83a58ae920f01166dfee643a0c823832e1e57ed19c4a5b3b5ba9d730",
+      "line_count": 3518,
+      "folds": [
+        {
+          "fold": 1,
+          "epoch_lines": 263,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 2,
+          "epoch_lines": 233,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 3,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 4,
+          "epoch_lines": 380,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 5,
+          "epoch_lines": 397,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 6,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 7,
+          "epoch_lines": 405,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 8,
+          "epoch_lines": 279,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 9,
+          "epoch_lines": 330,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 10,
+          "epoch_lines": 256,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        }
+      ],
+      "all_epoch_lines_match": true
+    },
+    {
+      "group": "B2",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/logs/B2_result_Tadpole.txt",
+      "sha256": "457648a25d068badec5a45d8b22bea792741aa767d40491862a0b0fc5ea56ef3",
+      "line_count": 3329,
+      "folds": [
+        {
+          "fold": 1,
+          "epoch_lines": 263,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 2,
+          "epoch_lines": 233,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 3,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 4,
+          "epoch_lines": 296,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 5,
+          "epoch_lines": 397,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 6,
+          "epoch_lines": 450,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 7,
+          "epoch_lines": 260,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 8,
+          "epoch_lines": 279,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 9,
+          "epoch_lines": 330,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        },
+        {
+          "fold": 10,
+          "epoch_lines": 296,
+          "has_counter": true,
+          "has_time": true,
+          "has_tst": true
+        }
+      ],
+      "all_epoch_lines_match": true
+    },
+    {
+      "group": "R0",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/logs/R0_result_Tadpole.txt",
+      "sha256": "1446ed5ca4a91e6330c22c1a38f2b824ca35f7108cc33cde0a19f8766751f1b4",
+      "byte_identity_to_s02": true
+    }
+  ],
+  "inherited_segments": "S02 folds 1,2,3,5,6,8,9 and E83.9 G1/G2 folds 7,10",
+  "new_segment_source": "actual Fold 4 audit author_epoch_log"
+}

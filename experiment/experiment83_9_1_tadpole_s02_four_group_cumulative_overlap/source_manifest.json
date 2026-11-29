@@ -1,0 +1,33 @@
+{
+  "experiment": "Experiment 83.9.1",
+  "paper": "https://papers.miccai.org/miccai-2025/paper/5129_paper.pdf",
+  "author_repository": "https://github.com/wanxixi11/SPromptGL",
+  "saber_repository": "https://github.com/tangaii/SPromptGL",
+  "tadpole_repository": "https://github.com/tangaii/sp",
+  "local_base_reference": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial",
+  "local_e839_reference": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap",
+  "historical_checkpoint_policy": "real historical checkpoint files verified by SHA, no CSV reconstruction",
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "files": {
+    "runner": "code/run_e8385.py",
+    "fidelity_model": "code/common/fidelity_model.py",
+    "scmr_runtime": "code/common/scmr_runtime.py",
+    "scmr_optimization": "code/common/scmr_optimization.py",
+    "historical_runner": "code/common/run_e833.py",
+    "abide_history": "code/sources/history_darg",
+    "upstream_snapshots": "code/upstream",
+    "method_review": "audits/source_review.md"
+  },
+  "historical_sources": {
+    "S02_group": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial/groups/S02",
+    "E839_G1": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/groups/G1",
+    "E839_G2": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap/groups/G2",
+    "ABIDE_cumulative": "/model/spromptgl/experiment/DPSL/code/history_fold2_3/cumulative.py"
+  },
+  "source_sha256": {
+    "runner": "f230b81dfb7ceec6ccb5d39b72ab8d6f43dc6b1bf62206e5bffcea1663f90690",
+    "source_review": "ba9eaef45befb73855d0f77919c14fecfec1347eb16c4cdc002e85f8066a682f",
+    "protocol": "a5cd647f670176a27123c8bbac0cbf01ea6766c15827a59bb013f287c17a5d7f"
+  }
+}

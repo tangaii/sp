@@ -1,0 +1,33 @@
+{
+  "experiment": "Experiment 83.9.1",
+  "status": "SEALED",
+  "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+  "groups": [
+    {
+      "group": "A1",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/audits/training_seal_a1.json",
+      "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+      "file_count": 227
+    },
+    {
+      "group": "A2",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/audits/training_seal_a2.json",
+      "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+      "file_count": 227
+    },
+    {
+      "group": "B1",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/audits/training_seal_b1.json",
+      "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+      "file_count": 227
+    },
+    {
+      "group": "B2",
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/audits/training_seal_b2.json",
+      "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+      "file_count": 227
+    }
+  ],
+  "source_hash_file_count": 227,
+  "sealed_at_utc": "2026-11-29T02:25:52.498848+00:00"
+}

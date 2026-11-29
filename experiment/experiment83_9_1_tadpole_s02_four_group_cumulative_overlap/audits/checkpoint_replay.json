@@ -1,0 +1,1780 @@
+{
+  "experiment": "Experiment 83.9.1",
+  "status": "PASS",
+  "new_folds": [
+    {
+      "group": "A1",
+      "fold": 4,
+      "status": "PASS",
+      "best_sha256": "8cd7c95934d9143a66d8fb396a7162a159433bfb1b9bb513cddea9ac94302dec",
+      "latest_sha256": "2141b4abc332cc2ead8327b846f0a9ce81c03a8de266fbbcbb52dad4af2a5d76",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.975769042290466e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": true,
+      "added_native_full_equal": true,
+      "added_allowed": false,
+      "residual_finite": true,
+      "residual_ratio_max": 0.0004218617104925215,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "A1",
+          "fold": 4,
+          "sample_index": 269,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.04246170073747635,
+          "native_prob_MCI": 0.8932436108589172,
+          "native_prob_AD": 0.06429464370012283,
+          "full_prob_NC": 0.04246170073747635,
+          "full_prob_MCI": 0.8932436108589172,
+          "full_prob_AD": 0.06429464370012283,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "A1",
+          "fold": 4,
+          "sample_index": 323,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.13656069338321686,
+          "native_prob_MCI": 0.8175925612449646,
+          "native_prob_AD": 0.045846808701753616,
+          "full_prob_NC": 0.13656069338321686,
+          "full_prob_MCI": 0.8175925612449646,
+          "full_prob_AD": 0.045846808701753616,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "A1",
+          "fold": 4,
+          "sample_index": 356,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.026155399158596992,
+          "native_prob_MCI": 0.7812933921813965,
+          "native_prob_AD": 0.19255122542381287,
+          "full_prob_NC": 0.026155399158596992,
+          "full_prob_MCI": 0.7812933921813965,
+          "full_prob_AD": 0.19255122542381287,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "A1",
+          "fold": 4,
+          "sample_index": 557,
+          "is_added": true,
+          "native_pred": 2,
+          "full_pred": 2,
+          "residual_off_pred": 2,
+          "native_prob_NC": 0.01743881218135357,
+          "native_prob_MCI": 0.07993213832378387,
+          "native_prob_AD": 0.902629017829895,
+          "full_prob_NC": 0.01743881218135357,
+          "full_prob_MCI": 0.07993213832378387,
+          "full_prob_AD": 0.902629017829895,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 256,
+        "rng_sha256": "ea78a778efaaaac94554093c6ead4c3a6aba1cce0ff56d714d937d9f983b2b9f"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "d09662dfc376815b68f1411a485982b04d9db3beedf6dd0828966f2854d00abd",
+        "state_hash_2": "d09662dfc376815b68f1411a485982b04d9db3beedf6dd0828966f2854d00abd",
+        "optimizer_hash_1": "b20332c0a208bbeb5f8fb7330ab6a5baa90e7c8753700f3df49219ce85d942ec",
+        "optimizer_hash_2": "b20332c0a208bbeb5f8fb7330ab6a5baa90e7c8753700f3df49219ce85d942ec",
+        "rng_hash_1": "e599d373444b5bac21068a3c75eb702dbc4ce80a5dc63cd29d69a449dad26295",
+        "rng_hash_2": "e599d373444b5bac21068a3c75eb702dbc4ce80a5dc63cd29d69a449dad26295",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "registered_seal_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "matches_registered_seal": true
+      }
+    },
+    {
+      "group": "A2",
+      "fold": 4,
+      "status": "PASS",
+      "best_sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+      "latest_sha256": "1cf530cb11499bef0d8dd297f11722cfc516b6fd04459e3399b1e7e60e7fbfe4",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.904815676885164e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": false,
+      "added_native_full_equal": false,
+      "added_allowed": true,
+      "residual_finite": true,
+      "residual_ratio_max": 0.0029039180371910334,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "A2",
+          "fold": 4,
+          "sample_index": 269,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.043115273118019104,
+          "native_prob_MCI": 0.8951675295829773,
+          "native_prob_AD": 0.06171713396906853,
+          "full_prob_NC": 0.04310131445527077,
+          "full_prob_MCI": 0.8953112363815308,
+          "full_prob_AD": 0.06158740073442459,
+          "residual_ratio": 0.0007608414744026959,
+          "residual_l2": 0.002802683738991618,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "A2",
+          "fold": 4,
+          "sample_index": 323,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.4411866068840027,
+          "native_prob_MCI": 0.49895861744880676,
+          "native_prob_AD": 0.05985467508435249,
+          "full_prob_NC": 0.4424663484096527,
+          "full_prob_MCI": 0.49775582551956177,
+          "full_prob_AD": 0.05977783724665642,
+          "residual_ratio": 0.0013899212935939431,
+          "residual_l2": 0.005151018034666777,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "A2",
+          "fold": 4,
+          "sample_index": 356,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.04441845789551735,
+          "native_prob_MCI": 0.8562692999839783,
+          "native_prob_AD": 0.09931222349405289,
+          "full_prob_NC": 0.04441099986433983,
+          "full_prob_MCI": 0.8565691709518433,
+          "full_prob_AD": 0.09901980310678482,
+          "residual_ratio": 0.0010075109312310815,
+          "residual_l2": 0.0036441772244870663,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "A2",
+          "fold": 4,
+          "sample_index": 557,
+          "is_added": true,
+          "native_pred": 2,
+          "full_pred": 2,
+          "residual_off_pred": 2,
+          "native_prob_NC": 0.031195063143968582,
+          "native_prob_MCI": 0.08103211969137192,
+          "native_prob_AD": 0.887772798538208,
+          "full_prob_NC": 0.031227752566337585,
+          "full_prob_MCI": 0.081142358481884,
+          "full_prob_AD": 0.8876298666000366,
+          "residual_ratio": 0.0006390855996869504,
+          "residual_l2": 0.0022748021874576807,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 287,
+        "rng_sha256": "192198161561994b071f7d14ac84490e3a74395dc79e863ea3d106be6f6c21e7"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "3f9a368326e8cbaddda10a4b5cdd91185f70944500bac9377f768790208a70db",
+        "state_hash_2": "3f9a368326e8cbaddda10a4b5cdd91185f70944500bac9377f768790208a70db",
+        "optimizer_hash_1": "00ea0238714b700cddff3c06f90616a61096456fe3f938e959fc1bc6bff87b3b",
+        "optimizer_hash_2": "00ea0238714b700cddff3c06f90616a61096456fe3f938e959fc1bc6bff87b3b",
+        "rng_hash_1": "d893aa22f01f62588bcb05c47f21c19eeb514b607b7d1f569dc70acfed94cf9f",
+        "rng_hash_2": "d893aa22f01f62588bcb05c47f21c19eeb514b607b7d1f569dc70acfed94cf9f",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "registered_seal_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "matches_registered_seal": true
+      }
+    },
+    {
+      "group": "B1",
+      "fold": 4,
+      "status": "PASS",
+      "best_sha256": "deadfb0d17c04f0d898072b3a724df063666874b48adc8b6a094b770dae4d64d",
+      "latest_sha256": "ff7879d68a37065140611ce0c411b536e59efefc9d1fe628f6da97dee3c6d35f",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.8832244924892336e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": true,
+      "added_native_full_equal": true,
+      "added_allowed": false,
+      "residual_finite": true,
+      "residual_ratio_max": 0.028635552152991295,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "B1",
+          "fold": 4,
+          "sample_index": 269,
+          "is_added": false,
+          "native_pred": 2,
+          "full_pred": 2,
+          "residual_off_pred": 2,
+          "native_prob_NC": 0.014475956559181213,
+          "native_prob_MCI": 0.02721850387752056,
+          "native_prob_AD": 0.9583055377006531,
+          "full_prob_NC": 0.014485173858702183,
+          "full_prob_MCI": 0.027243362739682198,
+          "full_prob_AD": 0.9582713842391968,
+          "residual_ratio": 0.0008947558235377073,
+          "residual_l2": 0.0009646736434660852,
+          "dpsl_legal": false,
+          "residual_allowed": true
+        },
+        {
+          "group": "B1",
+          "fold": 4,
+          "sample_index": 323,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.045145392417907715,
+          "native_prob_MCI": 0.9413228631019592,
+          "native_prob_AD": 0.013531708158552647,
+          "full_prob_NC": 0.045145392417907715,
+          "full_prob_MCI": 0.9413228631019592,
+          "full_prob_AD": 0.013531708158552647,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "B1",
+          "fold": 4,
+          "sample_index": 356,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.006650429219007492,
+          "native_prob_MCI": 0.9855794906616211,
+          "native_prob_AD": 0.007770090829581022,
+          "full_prob_NC": 0.006650429219007492,
+          "full_prob_MCI": 0.9855794906616211,
+          "full_prob_AD": 0.007770090829581022,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        },
+        {
+          "group": "B1",
+          "fold": 4,
+          "sample_index": 557,
+          "is_added": true,
+          "native_pred": 2,
+          "full_pred": 2,
+          "residual_off_pred": 2,
+          "native_prob_NC": 0.02896360121667385,
+          "native_prob_MCI": 0.05777287483215332,
+          "native_prob_AD": 0.9132634401321411,
+          "full_prob_NC": 0.02896360121667385,
+          "full_prob_MCI": 0.05777287483215332,
+          "full_prob_AD": 0.9132634401321411,
+          "residual_ratio": 0.0,
+          "residual_l2": 0.0,
+          "dpsl_legal": false,
+          "residual_allowed": false
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 380,
+        "rng_sha256": "d9d00f59e43f0a9e5248fc8667be833f3fe10cc652ff392e861d7efc9e8deaa7"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "121604cb52b5bc2b1b36634e0fc72ff669e01e89015866d4f6a79884e048cbcb",
+        "state_hash_2": "121604cb52b5bc2b1b36634e0fc72ff669e01e89015866d4f6a79884e048cbcb",
+        "optimizer_hash_1": "4807b382ea5e1d4efe5e07373d1b18b3bc64454e7707601448a234a434ae8590",
+        "optimizer_hash_2": "4807b382ea5e1d4efe5e07373d1b18b3bc64454e7707601448a234a434ae8590",
+        "rng_hash_1": "8c76887d88ae0b640449e8b964fc11d411e481b88773b2990a402263f43615a7",
+        "rng_hash_2": "8c76887d88ae0b640449e8b964fc11d411e481b88773b2990a402263f43615a7",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "registered_seal_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "matches_registered_seal": true
+      }
+    },
+    {
+      "group": "B2",
+      "fold": 4,
+      "status": "PASS",
+      "best_sha256": "45e4a91cacebd2f62b4e0ce724e5f4e6030fd859e247eef5084a1d0a225466ac",
+      "latest_sha256": "14ef7d2cfa23a92eacd904461f6c17d58be7f56edbda8c6e458e405f9955bdf7",
+      "prediction_replay_exact": true,
+      "prediction_probability_max_abs": 2.937316889717323e-08,
+      "residual_off_exact_native": true,
+      "residual_off_native_logit_max_abs": 0.0,
+      "added_residual_zero": false,
+      "added_native_full_equal": false,
+      "added_allowed": true,
+      "residual_finite": true,
+      "residual_ratio_max": 0.005823241546750069,
+      "residual_cap_configured": 0.08,
+      "shared_gradient_cap_configured": 0.001,
+      "shared_gradient_cap_observed_max": 0.0,
+      "shared_gradient_ratio_observed_max": 0.0,
+      "target_rows": [
+        {
+          "group": "B2",
+          "fold": 4,
+          "sample_index": 269,
+          "is_added": false,
+          "native_pred": 2,
+          "full_pred": 2,
+          "residual_off_pred": 2,
+          "native_prob_NC": 0.02428608201444149,
+          "native_prob_MCI": 0.06296426057815552,
+          "native_prob_AD": 0.9127496480941772,
+          "full_prob_NC": 0.0243585966527462,
+          "full_prob_MCI": 0.06317129731178284,
+          "full_prob_AD": 0.9124701023101807,
+          "residual_ratio": 0.0014928338350728154,
+          "residual_l2": 0.005406296346336603,
+          "dpsl_legal": false,
+          "residual_allowed": true
+        },
+        {
+          "group": "B2",
+          "fold": 4,
+          "sample_index": 323,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.03978981822729111,
+          "native_prob_MCI": 0.9413431286811829,
+          "native_prob_AD": 0.018867069855332375,
+          "full_prob_NC": 0.03962872922420502,
+          "full_prob_MCI": 0.9415428638458252,
+          "full_prob_AD": 0.01882847398519516,
+          "residual_ratio": 0.001086399075575173,
+          "residual_l2": 0.00432708952575922,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "B2",
+          "fold": 4,
+          "sample_index": 356,
+          "is_added": true,
+          "native_pred": 1,
+          "full_pred": 1,
+          "residual_off_pred": 1,
+          "native_prob_NC": 0.028910458087921143,
+          "native_prob_MCI": 0.9148954749107361,
+          "native_prob_AD": 0.056194089353084564,
+          "full_prob_NC": 0.028912201523780823,
+          "full_prob_MCI": 0.9150546789169312,
+          "full_prob_AD": 0.056033119559288025,
+          "residual_ratio": 0.0013145457487553358,
+          "residual_l2": 0.004973490256816149,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        },
+        {
+          "group": "B2",
+          "fold": 4,
+          "sample_index": 557,
+          "is_added": true,
+          "native_pred": 2,
+          "full_pred": 2,
+          "residual_off_pred": 2,
+          "native_prob_NC": 0.02834773063659668,
+          "native_prob_MCI": 0.06868746131658554,
+          "native_prob_AD": 0.9029648900032043,
+          "full_prob_NC": 0.02843223698437214,
+          "full_prob_MCI": 0.0689154863357544,
+          "full_prob_AD": 0.9026522636413574,
+          "residual_ratio": 0.0017319661565124989,
+          "residual_l2": 0.007112429011613131,
+          "dpsl_legal": true,
+          "residual_allowed": true
+        }
+      ],
+      "latest_restore": {
+        "model_state_loaded": true,
+        "optimizer_state_loaded": true,
+        "epoch": 296,
+        "rng_sha256": "3444909eb5b14caa29b098cf7a022ddb6081200b954fd8c17820c10d5beff6ad"
+      },
+      "deterministic_next_step": {
+        "state_hash_1": "52ab7e13d6fb495646b3da2bcff2c55becc0a3178b4498d528b589e96b887506",
+        "state_hash_2": "52ab7e13d6fb495646b3da2bcff2c55becc0a3178b4498d528b589e96b887506",
+        "optimizer_hash_1": "9124c074ef16f9ea5c0c6c8b7a436f9334803d8e7dca07a29135694fcb023cf7",
+        "optimizer_hash_2": "9124c074ef16f9ea5c0c6c8b7a436f9334803d8e7dca07a29135694fcb023cf7",
+        "rng_hash_1": "6757bf5843b743e847081a9833a6d10f4cdf915078a475edc590b860fcf1cf7a",
+        "rng_hash_2": "6757bf5843b743e847081a9833a6d10f4cdf915078a475edc590b860fcf1cf7a",
+        "exact": true
+      },
+      "source_seal": {
+        "implementation_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "registered_seal_sha256": "196cbb2da55afba617152fab2b6202b8a39f952333fd4ef724d815400186ffcb",
+        "matches_registered_seal": true
+      }
+    }
+  ],
+  "inherited": {
+    "status": "PASS",
+    "record_count": 144,
+    "records": [
+      {
+        "group": "A1",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold01.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold01.json"
+      },
+      {
+        "group": "A1",
+        "fold": 2,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold02.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 2,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7e71c5d91f83ef986cda38ef231b577daa315ce50b6551eeb4a08337ad20f191",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold02.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 2,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "df619dcb45f373fa0e347408e2ccca3ef856262732e24efcb0faee2db260fe5e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold02.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 2,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1a2b28af5f0807bda6eb68df11768461595c3f3407d04c13217dae403679a281",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold02.json"
+      },
+      {
+        "group": "A1",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold03.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold03.json"
+      },
+      {
+        "group": "A1",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold05.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold05.json"
+      },
+      {
+        "group": "A1",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold06.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold06.json"
+      },
+      {
+        "group": "A1",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "712c661dd06586dea6cbbcbb3432fa4d17ae6b1d3204f23ef134351538e866f5",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "e854e5ece7d13c2fc39c213d973bfded5e64d73e6a8600445dc7c1dbec4ff946",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "caa0e4d426455513e724f67f667cf120f403b3217f4ef259186b2b39d84f3570",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold07.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "d7cead161cb8ffe57cbcf044490db169926e8ae984fc2dedc45e94b3422f97ba",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold07.json"
+      },
+      {
+        "group": "A1",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold08.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold08.json"
+      },
+      {
+        "group": "A1",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold09.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold09.json"
+      },
+      {
+        "group": "A1",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "70dc6f9fcfc1f733af27a3be6b2f9a6b96a65022168d7a8313b04f8cec547a4f",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "6080a1a890cbf6c7d15b920c469b99fdc1f35bd6e98965fe2d20cf2ed0cf4dec",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "A1",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "eac23e8f72c842a5191aa0339d19c3ff41799e2a4ad61f092049a413841bb3b2",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/predictions/fold10.csv"
+      },
+      {
+        "group": "A1",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "c60e1a8092a78873b5fc49136193e3ace3d892b96a3f18137c5eb8f905013e8b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A1/audits/fold10.json"
+      },
+      {
+        "group": "A2",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold01.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold01.json"
+      },
+      {
+        "group": "A2",
+        "fold": 2,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold02.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 2,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7e71c5d91f83ef986cda38ef231b577daa315ce50b6551eeb4a08337ad20f191",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold02.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 2,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "df619dcb45f373fa0e347408e2ccca3ef856262732e24efcb0faee2db260fe5e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold02.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 2,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1a2b28af5f0807bda6eb68df11768461595c3f3407d04c13217dae403679a281",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold02.json"
+      },
+      {
+        "group": "A2",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold03.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold03.json"
+      },
+      {
+        "group": "A2",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold05.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold05.json"
+      },
+      {
+        "group": "A2",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold06.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold06.json"
+      },
+      {
+        "group": "A2",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "9a938658b310508630c14b99754562112c834656acb3d620ad9e6578d8953e64",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "d550ca877c1df96fc948f1ec49324e249fc9b8f5eaaa782fce52b3d2e6997a49",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold07.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "fa36e74c85b0c999aabb9d1279f932590798cb52166dc25c7004e2fe3b6901f3",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold07.json"
+      },
+      {
+        "group": "A2",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold08.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold08.json"
+      },
+      {
+        "group": "A2",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold09.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold09.json"
+      },
+      {
+        "group": "A2",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "d0bb60a73fb00f460d2117faa0e8dbff09f3abc42bd96fefdfb69062c86041a3",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "A2",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "5aaa80952b147c423fae070f44e461d0c6f01a31e24b29b5edf903e33301e359",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/predictions/fold10.csv"
+      },
+      {
+        "group": "A2",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "e734e8722f034a3b10b83d8cff4627c395051dfdbdf19dbc7e431e08e342d1ef",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/audits/fold10.json"
+      },
+      {
+        "group": "B1",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold01.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold01.json"
+      },
+      {
+        "group": "B1",
+        "fold": 2,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold02.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 2,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7e71c5d91f83ef986cda38ef231b577daa315ce50b6551eeb4a08337ad20f191",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold02.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 2,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "df619dcb45f373fa0e347408e2ccca3ef856262732e24efcb0faee2db260fe5e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold02.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 2,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1a2b28af5f0807bda6eb68df11768461595c3f3407d04c13217dae403679a281",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold02.json"
+      },
+      {
+        "group": "B1",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold03.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold03.json"
+      },
+      {
+        "group": "B1",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold05.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold05.json"
+      },
+      {
+        "group": "B1",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold06.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold06.json"
+      },
+      {
+        "group": "B1",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "712c661dd06586dea6cbbcbb3432fa4d17ae6b1d3204f23ef134351538e866f5",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "e854e5ece7d13c2fc39c213d973bfded5e64d73e6a8600445dc7c1dbec4ff946",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "caa0e4d426455513e724f67f667cf120f403b3217f4ef259186b2b39d84f3570",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold07.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "d7cead161cb8ffe57cbcf044490db169926e8ae984fc2dedc45e94b3422f97ba",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold07.json"
+      },
+      {
+        "group": "B1",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold08.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold08.json"
+      },
+      {
+        "group": "B1",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold09.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold09.json"
+      },
+      {
+        "group": "B1",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "70dc6f9fcfc1f733af27a3be6b2f9a6b96a65022168d7a8313b04f8cec547a4f",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "6080a1a890cbf6c7d15b920c469b99fdc1f35bd6e98965fe2d20cf2ed0cf4dec",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "B1",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "eac23e8f72c842a5191aa0339d19c3ff41799e2a4ad61f092049a413841bb3b2",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/predictions/fold10.csv"
+      },
+      {
+        "group": "B1",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G1",
+        "sha256": "c60e1a8092a78873b5fc49136193e3ace3d892b96a3f18137c5eb8f905013e8b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B1/audits/fold10.json"
+      },
+      {
+        "group": "B2",
+        "fold": 1,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold01.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 1,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "20da92b8aa34600cef7cb02d4a35f0ee856b57c2c182a8f7319cdfc4efca802d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold01.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 1,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "068145c7befc2a352e5730921e71f27b423ea07bcac922dee3b812d241c0b23b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold01.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 1,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3a378859f4fa1cda14e62dd4716cf2020c7be3985e4711372f21f473c6a3b825",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold01.json"
+      },
+      {
+        "group": "B2",
+        "fold": 2,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold02.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 2,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7e71c5d91f83ef986cda38ef231b577daa315ce50b6551eeb4a08337ad20f191",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold02.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 2,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "df619dcb45f373fa0e347408e2ccca3ef856262732e24efcb0faee2db260fe5e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold02.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 2,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1a2b28af5f0807bda6eb68df11768461595c3f3407d04c13217dae403679a281",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold02.json"
+      },
+      {
+        "group": "B2",
+        "fold": 3,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold03.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 3,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "1b4003c747d8edf6337c38775b78c176f4686cccb46af1d96ead1f148f991398",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold03.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 3,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "16ac65cd9abfa68037e96d604d3e1d73331f6acab59e1148f517ea049177c958",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold03.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 3,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "545f5344700e52caea92b5cea0e9159e808f000f0ddd030697c499bef90ef474",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold03.json"
+      },
+      {
+        "group": "B2",
+        "fold": 5,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold05.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 5,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "3c07ac63d5947e2b6a63c5ea6f82780a22dd7425d4f4e3ea87c988726110dcc4",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold05.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 5,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ec229f704c41e3b020bb2372ea532f55ced7be4121d872b0cb66d51161f8925c",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold05.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 5,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f98ae2d01b889812892c84e7e8ed2f58e6c1eb2e48b7c7b2e305a2b5bc905ad",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold05.json"
+      },
+      {
+        "group": "B2",
+        "fold": 6,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold06.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 6,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7fe33a302c3507b8151d66e1738925dcf2f45ea86a886bfe8cb38bfccc46a306",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold06.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 6,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "e41b43d4fb1738d7597849eba33c113608338fdd9b3285f62ab21bbc62dd3e50",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold06.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 6,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7f4d1e116edc79aadc80bae64aaa03bc73ffeb9ce7910e4065568222ed71f49f",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold06.json"
+      },
+      {
+        "group": "B2",
+        "fold": 7,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold07.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 7,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "9a938658b310508630c14b99754562112c834656acb3d620ad9e6578d8953e64",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold07.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 7,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "d550ca877c1df96fc948f1ec49324e249fc9b8f5eaaa782fce52b3d2e6997a49",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold07.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 7,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "fa36e74c85b0c999aabb9d1279f932590798cb52166dc25c7004e2fe3b6901f3",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold07.json"
+      },
+      {
+        "group": "B2",
+        "fold": 8,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold08.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 8,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "db91ba382b958067d460852219cfdebd64a7b13252a5eb608d1c3b616736f25e",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold08.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 8,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "ac8605b1eb142914916fb5bf90cfc2c7d0450347ae678a261858f825a9ed93dd",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold08.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 8,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "4324771c7c332d1d15506537a837a8112c331bb2c2ec19b1b7ec778bea69864a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold08.json"
+      },
+      {
+        "group": "B2",
+        "fold": 9,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold09.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 9,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c1f8d47d09e4e99af0073f55df4714c18f04df8ecb896082adb6ca8a01b36b0a",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold09.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 9,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "2d4cfacf001aa7a166da3bd065dabb6f8a1adca8a1b019e69ab7116869176a2d",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold09.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 9,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "S02",
+        "sha256": "c55345e63a54dc900aacdce9098f8cf2f8ba94bb58c17700f3bca42d5ac142c0",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold09.json"
+      },
+      {
+        "group": "B2",
+        "fold": 10,
+        "kind": "best_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/best_checkpoints/fold10.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 10,
+        "kind": "latest_checkpoints",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "d0bb60a73fb00f460d2117faa0e8dbff09f3abc42bd96fefdfb69062c86041a3",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/latest_checkpoints/fold10.pt"
+      },
+      {
+        "group": "B2",
+        "fold": 10,
+        "kind": "predictions",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "5aaa80952b147c423fae070f44e461d0c6f01a31e24b29b5edf903e33301e359",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/predictions/fold10.csv"
+      },
+      {
+        "group": "B2",
+        "fold": 10,
+        "kind": "audits",
+        "status": "PASS",
+        "source_label": "E839_G2",
+        "sha256": "e734e8722f034a3b10b83d8cff4627c395051dfdbdf19dbc7e431e08e342d1ef",
+        "target_path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/B2/audits/fold10.json"
+      }
+    ]
+  }
+}

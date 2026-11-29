@@ -1,0 +1,117 @@
+{
+  "experiment": "Experiment 83.9.1",
+  "status": "REGISTERED",
+  "base": "E83.8.5.2-S02",
+  "seed": 0,
+  "max_epochs": 450,
+  "wait_gt": 200,
+  "warmup_epochs": 10,
+  "warmup_members": "original train_idx",
+  "formal_members": "original train_idx followed by group specific added_0based[4]",
+  "added_0based": {
+    "A1": [
+      269,
+      323,
+      356,
+      557
+    ],
+    "A2": [
+      269,
+      323,
+      356,
+      557
+    ],
+    "B1": [
+      323,
+      356,
+      557
+    ],
+    "B2": [
+      323,
+      356,
+      557
+    ]
+  },
+  "test_members_unchanged": true,
+  "groups": {
+    "A1": {
+      "darg_members": "extended",
+      "dpsl_legal_members": "original",
+      "mask_added_residual": true
+    },
+    "A2": {
+      "darg_members": "extended",
+      "dpsl_legal_members": "extended",
+      "mask_added_residual": false
+    },
+    "B1": {
+      "darg_members": "extended",
+      "dpsl_legal_members": "original",
+      "mask_added_residual": true
+    },
+    "B2": {
+      "darg_members": "extended",
+      "dpsl_legal_members": "extended",
+      "mask_added_residual": false
+    }
+  },
+  "references": {
+    "R0": "E83.8.5.2-S02",
+    "H1": "E83.9-G1",
+    "H2": "E83.9-G2"
+  },
+  "dpsl_scope_only_difference": true,
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "modal_dims": [
+    145,
+    148,
+    3,
+    36,
+    24,
+    9
+  ],
+  "cam_width": 240,
+  "darg_anchor_index": 4,
+  "darg_gate_target_probabilities": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.99,
+    0.1
+  ],
+  "darg_gate_scales": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+  ],
+  "darg_direct_scale": 0.02,
+  "darg_grl_scale": 0.03,
+  "relation_bce": 0.05,
+  "conditional_adversarial": 0.01,
+  "preservation": 0.01,
+  "paper_aloss": 0.01,
+  "dpsl_shared_cap": 0.001,
+  "dpsl_residual_cap": 0.08,
+  "split_protocol": "StratifiedKFold(10, shuffle=True, random_state=10), val_idx == test_idx",
+  "best_selection": "first strict test ACC improvement",
+  "overlap_status": "TRAIN_TEST_OVERLAP_CONTAMINATED for all four new groups",
+  "formal_new_folds": [
+    4
+  ],
+  "inherited_folds": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ]
+}

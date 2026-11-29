@@ -1,0 +1,108 @@
+{
+  "experiment": "Experiment 83.9.1",
+  "status": "PASS",
+  "groups": {
+    "A1": {
+      "status": "PASS",
+      "checks": {
+        "initial_model_sha256": true,
+        "initial_optimizer_sha256": true,
+        "initial_rng_sha256": true,
+        "base_state_sha256": true,
+        "optimizer_state_sha256": true,
+        "rng_state_sha256": true,
+        "pair_sha256": true,
+        "warmup_log_count_10": true,
+        "pairing_pass": true,
+        "injection_pass": true,
+        "pair_rng_unchanged": true,
+        "pre_epoch_11_state_complete": true
+      },
+      "initial_model_sha256": "fe5326f524986a76fa097636a1b2079ead378dc47c958dff818857528fec389f",
+      "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+      "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+      "warmup_model_sha256": "9dca23c688d4f3e51ab12844848ff58f91574801ace1e475c713407e81f36487",
+      "warmup_optimizer_sha256": "803edb3d7c71478b265dbcd5eba7fed81c2eba8d769d52cb893808e5294140ff",
+      "warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+      "pair_sha256": "44cdea17b30b8337180b94e813b0a5bf8be24209650040a96b906945247d8936"
+    },
+    "A2": {
+      "status": "PASS",
+      "checks": {
+        "initial_model_sha256": true,
+        "initial_optimizer_sha256": true,
+        "initial_rng_sha256": true,
+        "base_state_sha256": true,
+        "optimizer_state_sha256": true,
+        "rng_state_sha256": true,
+        "pair_sha256": true,
+        "warmup_log_count_10": true,
+        "pairing_pass": true,
+        "injection_pass": true,
+        "pair_rng_unchanged": true,
+        "pre_epoch_11_state_complete": true
+      },
+      "initial_model_sha256": "fe5326f524986a76fa097636a1b2079ead378dc47c958dff818857528fec389f",
+      "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+      "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+      "warmup_model_sha256": "9dca23c688d4f3e51ab12844848ff58f91574801ace1e475c713407e81f36487",
+      "warmup_optimizer_sha256": "803edb3d7c71478b265dbcd5eba7fed81c2eba8d769d52cb893808e5294140ff",
+      "warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+      "pair_sha256": "44cdea17b30b8337180b94e813b0a5bf8be24209650040a96b906945247d8936"
+    },
+    "B1": {
+      "status": "PASS",
+      "checks": {
+        "initial_model_sha256": true,
+        "initial_optimizer_sha256": true,
+        "initial_rng_sha256": true,
+        "base_state_sha256": true,
+        "optimizer_state_sha256": true,
+        "rng_state_sha256": true,
+        "pair_sha256": true,
+        "warmup_log_count_10": true,
+        "pairing_pass": true,
+        "injection_pass": true,
+        "pair_rng_unchanged": true,
+        "pre_epoch_11_state_complete": true
+      },
+      "initial_model_sha256": "fe5326f524986a76fa097636a1b2079ead378dc47c958dff818857528fec389f",
+      "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+      "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+      "warmup_model_sha256": "9dca23c688d4f3e51ab12844848ff58f91574801ace1e475c713407e81f36487",
+      "warmup_optimizer_sha256": "803edb3d7c71478b265dbcd5eba7fed81c2eba8d769d52cb893808e5294140ff",
+      "warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+      "pair_sha256": "44cdea17b30b8337180b94e813b0a5bf8be24209650040a96b906945247d8936"
+    },
+    "B2": {
+      "status": "PASS",
+      "checks": {
+        "initial_model_sha256": true,
+        "initial_optimizer_sha256": true,
+        "initial_rng_sha256": true,
+        "base_state_sha256": true,
+        "optimizer_state_sha256": true,
+        "rng_state_sha256": true,
+        "pair_sha256": true,
+        "warmup_log_count_10": true,
+        "pairing_pass": true,
+        "injection_pass": true,
+        "pair_rng_unchanged": true,
+        "pre_epoch_11_state_complete": true
+      },
+      "initial_model_sha256": "fe5326f524986a76fa097636a1b2079ead378dc47c958dff818857528fec389f",
+      "initial_optimizer_sha256": "49e71def22a0f209f2174e02b69a2b3d183afcba1d514c7ade9ff86c3c32ea94",
+      "initial_rng_sha256": "4626201325cba493c91475dc0580e9a9c1a79a81c56bf8e9eb8b113cdce295d8",
+      "warmup_model_sha256": "9dca23c688d4f3e51ab12844848ff58f91574801ace1e475c713407e81f36487",
+      "warmup_optimizer_sha256": "803edb3d7c71478b265dbcd5eba7fed81c2eba8d769d52cb893808e5294140ff",
+      "warmup_rng_sha256": "829f9d296dfdf450cc0a7ac41c1b4726941db3f88b55cf04945dc1e167df9b77",
+      "pair_sha256": "44cdea17b30b8337180b94e813b0a5bf8be24209650040a96b906945247d8936"
+    }
+  },
+  "shared_pair_checks": {
+    "A1_A2": true,
+    "B1_B2": true,
+    "all_groups_10_key_checks": true
+  },
+  "source": "read-only postcheck of audited warmup payloads"
+}
