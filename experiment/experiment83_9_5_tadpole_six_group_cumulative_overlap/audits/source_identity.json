@@ -1,0 +1,59 @@
+{
+  "status": "PASS_WITH_REMOTE_COMMIT_ACCESS_LIMITATION",
+  "requested_author_commit": "ba3b9446fa451fde6864d6555bdf324de0c4b64a",
+  "requested_saber_commit": "948b4c4b10842107363421f54dde87093df75354",
+  "historical_root": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation",
+  "author_paper": "https://papers.miccai.org/miccai-2025/paper/5129_paper.pdf",
+  "author_repository": "https://github.com/wanxixi11/SPromptGL",
+  "historical_source_hashes": {
+    "code/run_e8393.py": "b01dd2fddbc5659bed54c34144eb46ab22a6cbd30f8f1b2f42e72935f1f85dd1",
+    "code/jsl_tadpole.py": "5d07d27fb1961ed38c83e6fc5571b0fc9505601752e6561afd95a4df52f56fa5",
+    "code/historical_runner.py": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+    "code/common/fidelity_model.py": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "code/common/scmr_runtime.py": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+    "configs/common.json": "5aab2f566cb9efd7ccc159a269a19a99c1c73db6e71a4fe4f41429a194c2638a",
+    "configs/A1.json": "f353fc1ae10a11f405f1363426acba497f7f5ec1e219e87ddf4864066d23e1e0",
+    "configs/A2.json": "5e7b7e614839beb10c13bcf2c95f97288a58a53309e20fb760ee757ade4e9815",
+    "configs/A3.json": "03b5da25086c68ae1b49b2d443aa60b35bc1d67bbaae2e678986ef0498e1e6c5"
+  },
+  "current_adapted_source_hashes": {
+    "code/run_e8395.py": "2c43f860694bd523acb54aec3673bc6d8f3124038640ebeb84ecc5b3f53c5fc6",
+    "code/jsl_tadpole.py": "5d07d27fb1961ed38c83e6fc5571b0fc9505601752e6561afd95a4df52f56fa5",
+    "code/historical_runner.py": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+    "code/common/fidelity_model.py": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "code/common/scmr_runtime.py": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+    "configs/common.json": "312f0b950c66672baadc9d6f18745ff4c5138a45768e2cbf9b31fa4d378c0fb7",
+    "configs/G1.json": "fab198d255d348f58ce81f8ceffaf64417ca1a216842a21e3a328394ba1511b1",
+    "configs/G2.json": "d9b05d6e3fcd2f0ff581ef78ee38d90112e3cf8c7dbc4e7d5dbe825b66c638cb",
+    "configs/G3.json": "a5b9058f3f19cc8bbbf77c4f0ca15c15f26324591af7ade4fe21491a79061e56",
+    "configs/G4.json": "7d31f69c079b4a8fa2154093d99175f6aebdb774c21f704a19b703d8227acf7f",
+    "configs/G5.json": "0774d439ee4048ff3eba77d9494d726ba9674806b9d9def1ec81a737ae6ba6b3",
+    "configs/G6.json": "96f638cec329ed2720820c6d9defccaf758528e7abec88b1723db72ba9880980",
+    "inputs/processed_standard_data.csv": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "inputs/split_indices.json": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+    "inputs/sample_ids.csv": "3c354e2623128209544b23d84fbac0e436f55b4c898c74af83d2e99e7f61d8e0"
+  },
+  "jsl_source_matches_e8393": true,
+  "e8394_source_used": false,
+  "e8394_true_class_margin_fix_used": false,
+  "formal_training_call_chain": [
+    "load_data -> fold_indices -> added_indices -> legal_rows/allowed_mask",
+    "prepare_fold -> original 10-epoch warmup -> epoch-10 gate reparameterization",
+    "prepare_fold -> extended 4096 relation pairs -> independent JSL initialization",
+    "train_fold -> historical DARG forward/loss + E83.9.3 jsl_loss -> evaluation",
+    "checkpoint_state -> Best/Latest with optimizer, RNG, relation pairs and JSL scope"
+  ],
+  "checked_functions": [
+    "load_data",
+    "fold_indices",
+    "added_indices",
+    "legal_rows",
+    "allowed_mask",
+    "prepare_fold",
+    "initialise_jsl",
+    "train_fold",
+    "checkpoint_state",
+    "evaluation",
+    "jsl_loss"
+  ]
+}

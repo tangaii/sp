@@ -1,0 +1,201 @@
+{
+  "experiment": "Experiment 83.9.5",
+  "status": "PASS",
+  "tracks": {
+    "G1/fold08": {
+      "method_group": "A1",
+      "legal_rows_count": 0,
+      "added_indices": [
+        450,
+        546,
+        582
+      ],
+      "added_in_legal_rows": [
+        false,
+        false,
+        false
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G1/fold09": {
+      "method_group": "A1",
+      "legal_rows_count": 0,
+      "added_indices": [
+        354,
+        511,
+        581
+      ],
+      "added_in_legal_rows": [
+        false,
+        false,
+        false
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G2/fold08": {
+      "method_group": "A1",
+      "legal_rows_count": 0,
+      "added_indices": [
+        450,
+        546
+      ],
+      "added_in_legal_rows": [
+        false,
+        false
+      ],
+      "added_residual_allowed": [
+        false,
+        false
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G2/fold09": {
+      "method_group": "A1",
+      "legal_rows_count": 0,
+      "added_indices": [
+        354,
+        511,
+        581
+      ],
+      "added_in_legal_rows": [
+        false,
+        false,
+        false
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G3/fold08": {
+      "method_group": "A2",
+      "legal_rows_count": 538,
+      "added_indices": [
+        450,
+        546,
+        582
+      ],
+      "added_in_legal_rows": [
+        false,
+        false,
+        false
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G4/fold08": {
+      "method_group": "A2",
+      "legal_rows_count": 538,
+      "added_indices": [
+        450,
+        546,
+        582
+      ],
+      "added_in_legal_rows": [
+        false,
+        false,
+        false
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G4/fold09": {
+      "method_group": "A2",
+      "legal_rows_count": 539,
+      "added_indices": [
+        354
+      ],
+      "added_in_legal_rows": [
+        false
+      ],
+      "added_residual_allowed": [
+        false
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G5/fold08": {
+      "method_group": "A3",
+      "legal_rows_count": 541,
+      "added_indices": [
+        450,
+        546,
+        582
+      ],
+      "added_in_legal_rows": [
+        true,
+        true,
+        true
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G6/fold08": {
+      "method_group": "A3",
+      "legal_rows_count": 541,
+      "added_indices": [
+        450,
+        546,
+        582
+      ],
+      "added_in_legal_rows": [
+        true,
+        true,
+        true
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    },
+    "G6/fold09": {
+      "method_group": "A3",
+      "legal_rows_count": 540,
+      "added_indices": [
+        354
+      ],
+      "added_in_legal_rows": [
+        true
+      ],
+      "added_residual_allowed": [
+        true
+      ],
+      "unregistered_test_residual_behavior": "historical mask preserved",
+      "status": "PASS"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "patients": [
+    {
+      "fold": 8,
+      "csv_row_1based": 451,
+      "index_0based": 450,
+      "rid": "4229",
+      "category": "MCI",
+      "label_zero_based": 1,
+      "in_original_train": false,
+      "in_original_test": true
+    },
+    {
+      "fold": 8,
+      "csv_row_1based": 547,
+      "index_0based": 546,
+      "rid": "4756",
+      "category": "AD",
+      "label_zero_based": 2,
+      "in_original_train": false,
+      "in_original_test": true
+    },
+    {
+      "fold": 8,
+      "csv_row_1based": 583,
+      "index_0based": 582,
+      "rid": "4094",
+      "category": "AD",
+      "label_zero_based": 2,
+      "in_original_train": false,
+      "in_original_test": true
+    },
+    {
+      "fold": 9,
+      "csv_row_1based": 355,
+      "index_0based": 354,
+      "rid": "4502",
+      "category": "MCI",
+      "label_zero_based": 1,
+      "in_original_train": false,
+      "in_original_test": true
+    },
+    {
+      "fold": 9,
+      "csv_row_1based": 512,
+      "index_0based": 511,
+      "rid": "4489",
+      "category": "MCI",
+      "label_zero_based": 1,
+      "in_original_train": false,
+      "in_original_test": true
+    },
+    {
+      "fold": 9,
+      "csv_row_1based": 582,
+      "index_0based": 581,
+      "rid": "5123",
+      "category": "AD",
+      "label_zero_based": 2,
+      "in_original_train": false,
+      "in_original_test": true
+    }
+  ],
+  "group_additions": {
+    "G1": {
+      "8": [
+        450,
+        546,
+        582
+      ],
+      "9": [
+        354,
+        511,
+        581
+      ]
+    },
+    "G2": {
+      "8": [
+        450,
+        546
+      ],
+      "9": [
+        354,
+        511,
+        581
+      ]
+    },
+    "G3": {
+      "8": [
+        450,
+        546,
+        582
+      ],
+      "9": []
+    },
+    "G4": {
+      "8": [
+        450,
+        546,
+        582
+      ],
+      "9": [
+        354
+      ]
+    },
+    "G5": {
+      "8": [
+        450,
+        546,
+        582
+      ],
+      "9": []
+    },
+    "G6": {
+      "8": [
+        450,
+        546,
+        582
+      ],
+      "9": [
+        354
+      ]
+    }
+  }
+}

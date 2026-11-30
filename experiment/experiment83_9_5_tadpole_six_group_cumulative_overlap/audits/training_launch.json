@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "started_unix": 1796044237.812949,
+  "finished_unix": 1796044357.814743,
+  "elapsed_seconds": 120.00179433822632,
+  "workers": 7,
+  "tracks": [
+    {
+      "group": "G1",
+      "fold": 8,
+      "returncode": 0,
+      "log": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/train/G1_fold08.stdout.log"
+    },
+    {
+      "group": "G1",
+      "fold": 9,
+      "returncode": 0,
+      "log": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/train/G1_fold09.stdout.log"
+    },
+    {
+      "group": "G2",
+      "fold": 8,
+      "returncode": 0,
+      "log": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/train/G2_fold08.stdout.log"
+    },
+    {
+      "group": "G3",
+      "fold": 8,
+      "returncode": 0,
+      "log": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/train/G3_fold08.stdout.log"
+    },
+    {
+      "group": "G4",
+      "fold": 9,
+      "returncode": 0,
+      "log": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/train/G4_fold09.stdout.log"
+    },
+    {
+      "group": "G5",
+      "fold": 8,
+      "returncode": 0,
+      "log": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/train/G5_fold08.stdout.log"
+    },
+    {
+      "group": "G6",
+      "fold": 9,
+      "returncode": 0,
+      "log": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/train/G6_fold09.stdout.log"
+    }
+  ]
+}

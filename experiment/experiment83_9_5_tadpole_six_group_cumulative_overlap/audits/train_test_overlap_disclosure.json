@@ -1,0 +1,12 @@
+{
+  "status": "PASS_DISCLOSED",
+  "label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+  "affected_positions": 10,
+  "historical_inheritance_positions": 50,
+  "added_patients_are_original_test_members": true,
+  "interpretation": "Overlap sensitivity under the E83.9.3 historical protocol. Not clean independent generalization and not a strict paper reproduction.",
+  "val_idx_equals_test_idx": true,
+  "full_data_rfe": true,
+  "pre_cv_standardization": true,
+  "transductive_graph": true
+}

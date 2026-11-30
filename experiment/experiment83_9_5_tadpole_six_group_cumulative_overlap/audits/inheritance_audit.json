@@ -1,0 +1,1885 @@
+{
+  "status": "PASS",
+  "changed_positions": 10,
+  "historical_inheritance_positions": 50,
+  "independent_training_tracks": 7,
+  "shared_track_aliases": 3,
+  "positions": {
+    "G1/fold01": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "8002125116076962c58fddf9481c1d1a0ffc438bb53efd32f806d400658039e6",
+      "latest_sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+      "best_epoch": 61,
+      "latest_epoch": 262,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold01.pt",
+          "sha256": "8002125116076962c58fddf9481c1d1a0ffc438bb53efd32f806d400658039e6",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt",
+          "sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold01.pt",
+          "sha256": "b9302fdf96fd960e125d95283008b091eeca65c249d10a698d8cf3d2ad0432aa",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold01.pt"
+        }
+      ]
+    },
+    "G1/fold02": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "0953f6ad60777e0cb1598452871a8ef98d22ec22e4a2118a9afc2d636487ebb0",
+      "latest_sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+      "best_epoch": 34,
+      "latest_epoch": 235,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold02.pt",
+          "sha256": "0953f6ad60777e0cb1598452871a8ef98d22ec22e4a2118a9afc2d636487ebb0",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt",
+          "sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold02.pt",
+          "sha256": "b764007e2ad45c595e92067bc43825331181da8b2efb5d340ea4970aa8a8c1b1",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold02.pt"
+        }
+      ]
+    },
+    "G1/fold03": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "ef2f69bbe9c83112484fd0f74b9ea849c6fbcf158164c989932aacbcfabe9002",
+      "latest_sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+      "best_epoch": 184,
+      "latest_epoch": 385,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold03.pt",
+          "sha256": "ef2f69bbe9c83112484fd0f74b9ea849c6fbcf158164c989932aacbcfabe9002",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt",
+          "sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold03.pt",
+          "sha256": "8c1703f7ac45abfd0fe4d09a9b30762fca02283e03fe97d91db5f05b1d67b14f",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold03.pt"
+        }
+      ]
+    },
+    "G1/fold04": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "17ffa20fc2d6c49100e0f1fd9e18ad5f200f3fbab44a0b0de453912a17f3b222",
+      "latest_sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+      "best_epoch": 55,
+      "latest_epoch": 256,
+      "train_count": 542,
+      "test_count": 60,
+      "test_idx_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold04.pt",
+          "sha256": "17ffa20fc2d6c49100e0f1fd9e18ad5f200f3fbab44a0b0de453912a17f3b222",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt",
+          "sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold04.pt",
+          "sha256": "c38b8212cd123c05a90a8b2fd90da7757fd82713a45fdc47e71967b09c8b56e8",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold04.pt"
+        }
+      ]
+    },
+    "G1/fold05": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "4401b0fcf2781c98bcefc8b427592adb3d7d1c8a50f4ce5b0235db193ec0f78b",
+      "latest_sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+      "best_epoch": 196,
+      "latest_epoch": 397,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold05.pt",
+          "sha256": "4401b0fcf2781c98bcefc8b427592adb3d7d1c8a50f4ce5b0235db193ec0f78b",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt",
+          "sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold05.pt",
+          "sha256": "209befedef55a992b6e9e4158d1f4b563db710e297b04c9de57a215eec050515",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold05.pt"
+        }
+      ]
+    },
+    "G1/fold06": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "026f21d850d04a9827beebd9fc347c883fc54914d1585b20fe06bbcde12e0d13",
+      "latest_sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+      "best_epoch": 52,
+      "latest_epoch": 253,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold06.pt",
+          "sha256": "026f21d850d04a9827beebd9fc347c883fc54914d1585b20fe06bbcde12e0d13",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt",
+          "sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold06.pt",
+          "sha256": "f83880264a44192baba8fbea568b1ab61a11191a4b7f9587d9f11e665979333c",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold06.pt"
+        }
+      ]
+    },
+    "G1/fold07": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "0764fb924df01f26202bc3bad46c966f8c5afdef65b914eb0ebd203d86fe03df",
+      "latest_sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+      "best_epoch": 229,
+      "latest_epoch": 430,
+      "train_count": 544,
+      "test_count": 60,
+      "test_idx_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold07.pt",
+          "sha256": "0764fb924df01f26202bc3bad46c966f8c5afdef65b914eb0ebd203d86fe03df",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt",
+          "sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold07.pt",
+          "sha256": "deb107cec318cc082c17f6bb06b443390195865d89c89c9ad46afb241c91fe36",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold07.pt"
+        }
+      ]
+    },
+    "G1/fold08": {
+      "status": "NEW_FORMAL_TRAINING",
+      "method_group": "A1",
+      "source_track": [
+        "G1",
+        8
+      ],
+      "best_sha256": "2037a67b388062f069ede89add70206eff57ccd0b00dd0108c287772595bd4c2",
+      "latest_sha256": "5805f5802f44f046955177d362bdfc8cbfdef77a06fe2889ef11646c769a3e2d",
+      "best_epoch": 189,
+      "latest_epoch": 390,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold08.pt",
+          "sha256": "2037a67b388062f069ede89add70206eff57ccd0b00dd0108c287772595bd4c2"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold08.pt",
+          "sha256": "5805f5802f44f046955177d362bdfc8cbfdef77a06fe2889ef11646c769a3e2d"
+        }
+      ]
+    },
+    "G1/fold09": {
+      "status": "NEW_FORMAL_TRAINING",
+      "method_group": "A1",
+      "source_track": [
+        "G1",
+        9
+      ],
+      "best_sha256": "7f5df91970c6a1150916708196e70cca76ca83cab7926e47eb9e14d12bd7a5a6",
+      "latest_sha256": "f1240bd230192e5fb38b3b5fb72dc1e7c743580293bfb9a01d0f2e558ac62f0b",
+      "best_epoch": 46,
+      "latest_epoch": 247,
+      "train_count": 542,
+      "test_count": 59,
+      "test_idx_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold09.pt",
+          "sha256": "7f5df91970c6a1150916708196e70cca76ca83cab7926e47eb9e14d12bd7a5a6"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold09.pt",
+          "sha256": "f1240bd230192e5fb38b3b5fb72dc1e7c743580293bfb9a01d0f2e558ac62f0b"
+        }
+      ]
+    },
+    "G1/fold10": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "53070e1f02bc812f8e8c45491eab95985aee97985e210280aaf7529ab028c988",
+      "latest_sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+      "best_epoch": 252,
+      "latest_epoch": 450,
+      "train_count": 543,
+      "test_count": 59,
+      "test_idx_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold10.pt",
+          "sha256": "53070e1f02bc812f8e8c45491eab95985aee97985e210280aaf7529ab028c988",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt",
+          "sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/prepared/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold10.pt",
+          "sha256": "75eb5663750ec5d1ef43e6d9a1a47cf416c1909630c74c79411a27c8cc9a5eb5",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold10.pt"
+        }
+      ]
+    },
+    "G2/fold01": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "8002125116076962c58fddf9481c1d1a0ffc438bb53efd32f806d400658039e6",
+      "latest_sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+      "best_epoch": 61,
+      "latest_epoch": 262,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold01.pt",
+          "sha256": "8002125116076962c58fddf9481c1d1a0ffc438bb53efd32f806d400658039e6",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt",
+          "sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold01.pt",
+          "sha256": "b9302fdf96fd960e125d95283008b091eeca65c249d10a698d8cf3d2ad0432aa",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold01.pt"
+        }
+      ]
+    },
+    "G2/fold02": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "0953f6ad60777e0cb1598452871a8ef98d22ec22e4a2118a9afc2d636487ebb0",
+      "latest_sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+      "best_epoch": 34,
+      "latest_epoch": 235,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold02.pt",
+          "sha256": "0953f6ad60777e0cb1598452871a8ef98d22ec22e4a2118a9afc2d636487ebb0",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt",
+          "sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold02.pt",
+          "sha256": "b764007e2ad45c595e92067bc43825331181da8b2efb5d340ea4970aa8a8c1b1",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold02.pt"
+        }
+      ]
+    },
+    "G2/fold03": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "ef2f69bbe9c83112484fd0f74b9ea849c6fbcf158164c989932aacbcfabe9002",
+      "latest_sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+      "best_epoch": 184,
+      "latest_epoch": 385,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold03.pt",
+          "sha256": "ef2f69bbe9c83112484fd0f74b9ea849c6fbcf158164c989932aacbcfabe9002",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt",
+          "sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold03.pt",
+          "sha256": "8c1703f7ac45abfd0fe4d09a9b30762fca02283e03fe97d91db5f05b1d67b14f",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold03.pt"
+        }
+      ]
+    },
+    "G2/fold04": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "17ffa20fc2d6c49100e0f1fd9e18ad5f200f3fbab44a0b0de453912a17f3b222",
+      "latest_sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+      "best_epoch": 55,
+      "latest_epoch": 256,
+      "train_count": 542,
+      "test_count": 60,
+      "test_idx_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold04.pt",
+          "sha256": "17ffa20fc2d6c49100e0f1fd9e18ad5f200f3fbab44a0b0de453912a17f3b222",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt",
+          "sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold04.pt",
+          "sha256": "c38b8212cd123c05a90a8b2fd90da7757fd82713a45fdc47e71967b09c8b56e8",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold04.pt"
+        }
+      ]
+    },
+    "G2/fold05": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "4401b0fcf2781c98bcefc8b427592adb3d7d1c8a50f4ce5b0235db193ec0f78b",
+      "latest_sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+      "best_epoch": 196,
+      "latest_epoch": 397,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold05.pt",
+          "sha256": "4401b0fcf2781c98bcefc8b427592adb3d7d1c8a50f4ce5b0235db193ec0f78b",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt",
+          "sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold05.pt",
+          "sha256": "209befedef55a992b6e9e4158d1f4b563db710e297b04c9de57a215eec050515",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold05.pt"
+        }
+      ]
+    },
+    "G2/fold06": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "026f21d850d04a9827beebd9fc347c883fc54914d1585b20fe06bbcde12e0d13",
+      "latest_sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+      "best_epoch": 52,
+      "latest_epoch": 253,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold06.pt",
+          "sha256": "026f21d850d04a9827beebd9fc347c883fc54914d1585b20fe06bbcde12e0d13",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt",
+          "sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold06.pt",
+          "sha256": "f83880264a44192baba8fbea568b1ab61a11191a4b7f9587d9f11e665979333c",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold06.pt"
+        }
+      ]
+    },
+    "G2/fold07": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "0764fb924df01f26202bc3bad46c966f8c5afdef65b914eb0ebd203d86fe03df",
+      "latest_sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+      "best_epoch": 229,
+      "latest_epoch": 430,
+      "train_count": 544,
+      "test_count": 60,
+      "test_idx_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold07.pt",
+          "sha256": "0764fb924df01f26202bc3bad46c966f8c5afdef65b914eb0ebd203d86fe03df",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt",
+          "sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold07.pt",
+          "sha256": "deb107cec318cc082c17f6bb06b443390195865d89c89c9ad46afb241c91fe36",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold07.pt"
+        }
+      ]
+    },
+    "G2/fold08": {
+      "status": "NEW_FORMAL_TRAINING",
+      "method_group": "A1",
+      "source_track": [
+        "G2",
+        8
+      ],
+      "best_sha256": "03c08bba769914355ae3eaff7685832969273d4a8f31dad506dac375d496a731",
+      "latest_sha256": "886b9aba9438c82adb5d410c68644261bbc923482badd9b962785d95a536565f",
+      "best_epoch": 94,
+      "latest_epoch": 295,
+      "train_count": 540,
+      "test_count": 60,
+      "test_idx_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold08.pt",
+          "sha256": "03c08bba769914355ae3eaff7685832969273d4a8f31dad506dac375d496a731"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold08.pt",
+          "sha256": "886b9aba9438c82adb5d410c68644261bbc923482badd9b962785d95a536565f"
+        }
+      ]
+    },
+    "G2/fold09": {
+      "status": "VERIFIED_SHARED_TRAINING_TRACK",
+      "method_group": "A1",
+      "source_track": [
+        "G1",
+        9
+      ],
+      "best_sha256": "7f5df91970c6a1150916708196e70cca76ca83cab7926e47eb9e14d12bd7a5a6",
+      "latest_sha256": "f1240bd230192e5fb38b3b5fb72dc1e7c743580293bfb9a01d0f2e558ac62f0b",
+      "best_epoch": 46,
+      "latest_epoch": 247,
+      "train_count": 542,
+      "test_count": 59,
+      "test_idx_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/best_checkpoints/fold09.pt",
+          "sha256": "7f5df91970c6a1150916708196e70cca76ca83cab7926e47eb9e14d12bd7a5a6",
+          "symlink_target": "../../G1/best_checkpoints/fold09.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G1/latest_checkpoints/fold09.pt",
+          "sha256": "f1240bd230192e5fb38b3b5fb72dc1e7c743580293bfb9a01d0f2e558ac62f0b",
+          "symlink_target": "../../G1/latest_checkpoints/fold09.pt"
+        }
+      ]
+    },
+    "G2/fold10": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A1",
+      "source_track": "A1",
+      "best_sha256": "53070e1f02bc812f8e8c45491eab95985aee97985e210280aaf7529ab028c988",
+      "latest_sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+      "best_epoch": 252,
+      "latest_epoch": 450,
+      "train_count": 543,
+      "test_count": 59,
+      "test_idx_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/best_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold10.pt",
+          "sha256": "53070e1f02bc812f8e8c45491eab95985aee97985e210280aaf7529ab028c988",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/best_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/latest_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt",
+          "sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G2/prepared/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold10.pt",
+          "sha256": "75eb5663750ec5d1ef43e6d9a1a47cf416c1909630c74c79411a27c8cc9a5eb5",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold10.pt"
+        }
+      ]
+    },
+    "G3/fold01": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "121665c7b1e7da85de6516f5936e934ffc36712cbc120cf042ffa4b0ad722981",
+      "latest_sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+      "best_epoch": 48,
+      "latest_epoch": 249,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold01.pt",
+          "sha256": "121665c7b1e7da85de6516f5936e934ffc36712cbc120cf042ffa4b0ad722981",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt",
+          "sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold01.pt",
+          "sha256": "66df399bc84c1adae5b1d0caf275f62d69391212b39955efa9db07317754d114",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold01.pt"
+        }
+      ]
+    },
+    "G3/fold02": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "f9914a3fa0ff38e4aff986fc33ae8a203a845af217bf31f559c6c1ed79fbb12c",
+      "latest_sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+      "best_epoch": 44,
+      "latest_epoch": 245,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold02.pt",
+          "sha256": "f9914a3fa0ff38e4aff986fc33ae8a203a845af217bf31f559c6c1ed79fbb12c",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt",
+          "sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold02.pt",
+          "sha256": "4f6294d64847f21e5018f16ee1775fb29d0662bcd8e715ead29c30754a6183f8",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold02.pt"
+        }
+      ]
+    },
+    "G3/fold03": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "3240e6c05d28038ef2212f08522b076e1aed08f463627c5fc8b99f86e14bc71d",
+      "latest_sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+      "best_epoch": 99,
+      "latest_epoch": 300,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold03.pt",
+          "sha256": "3240e6c05d28038ef2212f08522b076e1aed08f463627c5fc8b99f86e14bc71d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt",
+          "sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold03.pt",
+          "sha256": "f043636cd6edc7bf2243e97593fba77f4ba362dc435d2979a4c6d5a3b74da8a7",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold03.pt"
+        }
+      ]
+    },
+    "G3/fold04": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "343f69ab7e04fe540468f5f908517444c385c3c50237ef46ee423f4f8b4ea7ee",
+      "latest_sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+      "best_epoch": 66,
+      "latest_epoch": 267,
+      "train_count": 542,
+      "test_count": 60,
+      "test_idx_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold04.pt",
+          "sha256": "343f69ab7e04fe540468f5f908517444c385c3c50237ef46ee423f4f8b4ea7ee",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt",
+          "sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold04.pt",
+          "sha256": "c8f5a7a714ebd68a1eb8a6d16f02ecd18bfcb368798eeae098e2ebb50c9e5254",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold04.pt"
+        }
+      ]
+    },
+    "G3/fold05": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "e1799740ac00fce5a632ad55c55c5cb64bf0ddbff3d6cfc904a7e2e165e40b25",
+      "latest_sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+      "best_epoch": 229,
+      "latest_epoch": 430,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold05.pt",
+          "sha256": "e1799740ac00fce5a632ad55c55c5cb64bf0ddbff3d6cfc904a7e2e165e40b25",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt",
+          "sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold05.pt",
+          "sha256": "95e0f7211659ce2ee9f965922de603b3e27dead84428959f512d58a85bf4ab61",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold05.pt"
+        }
+      ]
+    },
+    "G3/fold06": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "e114d4a6942300b33e15fcbb28911a9f5488e974c7a625dae2e5d3472f2cbc38",
+      "latest_sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+      "best_epoch": 317,
+      "latest_epoch": 450,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold06.pt",
+          "sha256": "e114d4a6942300b33e15fcbb28911a9f5488e974c7a625dae2e5d3472f2cbc38",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt",
+          "sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold06.pt",
+          "sha256": "e318a926275e68d24f284d0f543498669a9b275c4dd3b61d116b6791e9483fc5",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold06.pt"
+        }
+      ]
+    },
+    "G3/fold07": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "20faf065b0bd35701371a551c63fdf8cd8df91790ac2f8b449b24533e2eee272",
+      "latest_sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+      "best_epoch": 76,
+      "latest_epoch": 277,
+      "train_count": 544,
+      "test_count": 60,
+      "test_idx_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold07.pt",
+          "sha256": "20faf065b0bd35701371a551c63fdf8cd8df91790ac2f8b449b24533e2eee272",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt",
+          "sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold07.pt",
+          "sha256": "b7e1eb1ae9f5433d9d662fd6cf1c05157d6f3b2a637235bf7425223582c4ec6c",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold07.pt"
+        }
+      ]
+    },
+    "G3/fold08": {
+      "status": "NEW_FORMAL_TRAINING",
+      "method_group": "A2",
+      "source_track": [
+        "G3",
+        8
+      ],
+      "best_sha256": "3501176b99d17a6ea665703c119e9e1b6e6bf762a5812780cbf467753df576ff",
+      "latest_sha256": "694b964470782260b75d4beef34928c00b8e7a93f92a16c71f7e79aada099ba7",
+      "best_epoch": 114,
+      "latest_epoch": 315,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold08.pt",
+          "sha256": "3501176b99d17a6ea665703c119e9e1b6e6bf762a5812780cbf467753df576ff"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold08.pt",
+          "sha256": "694b964470782260b75d4beef34928c00b8e7a93f92a16c71f7e79aada099ba7"
+        }
+      ]
+    },
+    "G3/fold09": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "74d93445c73294b6efadeeac10bfed4d3927517337f1425ee46c953f4d76fb70",
+      "latest_sha256": "888ec06e672b218fe78b09511a8a58966084173be7ad6144efdd368980ce9db8",
+      "best_epoch": 32,
+      "latest_epoch": 233,
+      "train_count": 539,
+      "test_count": 59,
+      "test_idx_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold09.pt",
+          "sha256": "74d93445c73294b6efadeeac10bfed4d3927517337f1425ee46c953f4d76fb70",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold09.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold09.pt",
+          "sha256": "888ec06e672b218fe78b09511a8a58966084173be7ad6144efdd368980ce9db8",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold09.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold09.pt",
+          "sha256": "fdb5cafb701cb11d3f12a2760180f5f227725cb478d679876270e9e434141e58",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold09.pt"
+        }
+      ]
+    },
+    "G3/fold10": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "ce18fc13e69ace4ac25717715db86a547c3b3f572820d16659a3003e366f6e1a",
+      "latest_sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+      "best_epoch": 180,
+      "latest_epoch": 381,
+      "train_count": 543,
+      "test_count": 59,
+      "test_idx_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold10.pt",
+          "sha256": "ce18fc13e69ace4ac25717715db86a547c3b3f572820d16659a3003e366f6e1a",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt",
+          "sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/prepared/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold10.pt",
+          "sha256": "67caa04bde189af3ecafa0891c09140d59fd1833cd58a0381df768ce481c2291",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold10.pt"
+        }
+      ]
+    },
+    "G4/fold01": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "121665c7b1e7da85de6516f5936e934ffc36712cbc120cf042ffa4b0ad722981",
+      "latest_sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+      "best_epoch": 48,
+      "latest_epoch": 249,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold01.pt",
+          "sha256": "121665c7b1e7da85de6516f5936e934ffc36712cbc120cf042ffa4b0ad722981",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt",
+          "sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold01.pt",
+          "sha256": "66df399bc84c1adae5b1d0caf275f62d69391212b39955efa9db07317754d114",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold01.pt"
+        }
+      ]
+    },
+    "G4/fold02": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "f9914a3fa0ff38e4aff986fc33ae8a203a845af217bf31f559c6c1ed79fbb12c",
+      "latest_sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+      "best_epoch": 44,
+      "latest_epoch": 245,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold02.pt",
+          "sha256": "f9914a3fa0ff38e4aff986fc33ae8a203a845af217bf31f559c6c1ed79fbb12c",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt",
+          "sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold02.pt",
+          "sha256": "4f6294d64847f21e5018f16ee1775fb29d0662bcd8e715ead29c30754a6183f8",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold02.pt"
+        }
+      ]
+    },
+    "G4/fold03": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "3240e6c05d28038ef2212f08522b076e1aed08f463627c5fc8b99f86e14bc71d",
+      "latest_sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+      "best_epoch": 99,
+      "latest_epoch": 300,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold03.pt",
+          "sha256": "3240e6c05d28038ef2212f08522b076e1aed08f463627c5fc8b99f86e14bc71d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt",
+          "sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold03.pt",
+          "sha256": "f043636cd6edc7bf2243e97593fba77f4ba362dc435d2979a4c6d5a3b74da8a7",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold03.pt"
+        }
+      ]
+    },
+    "G4/fold04": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "343f69ab7e04fe540468f5f908517444c385c3c50237ef46ee423f4f8b4ea7ee",
+      "latest_sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+      "best_epoch": 66,
+      "latest_epoch": 267,
+      "train_count": 542,
+      "test_count": 60,
+      "test_idx_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold04.pt",
+          "sha256": "343f69ab7e04fe540468f5f908517444c385c3c50237ef46ee423f4f8b4ea7ee",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt",
+          "sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold04.pt",
+          "sha256": "c8f5a7a714ebd68a1eb8a6d16f02ecd18bfcb368798eeae098e2ebb50c9e5254",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold04.pt"
+        }
+      ]
+    },
+    "G4/fold05": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "e1799740ac00fce5a632ad55c55c5cb64bf0ddbff3d6cfc904a7e2e165e40b25",
+      "latest_sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+      "best_epoch": 229,
+      "latest_epoch": 430,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold05.pt",
+          "sha256": "e1799740ac00fce5a632ad55c55c5cb64bf0ddbff3d6cfc904a7e2e165e40b25",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt",
+          "sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold05.pt",
+          "sha256": "95e0f7211659ce2ee9f965922de603b3e27dead84428959f512d58a85bf4ab61",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold05.pt"
+        }
+      ]
+    },
+    "G4/fold06": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "e114d4a6942300b33e15fcbb28911a9f5488e974c7a625dae2e5d3472f2cbc38",
+      "latest_sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+      "best_epoch": 317,
+      "latest_epoch": 450,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold06.pt",
+          "sha256": "e114d4a6942300b33e15fcbb28911a9f5488e974c7a625dae2e5d3472f2cbc38",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt",
+          "sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold06.pt",
+          "sha256": "e318a926275e68d24f284d0f543498669a9b275c4dd3b61d116b6791e9483fc5",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold06.pt"
+        }
+      ]
+    },
+    "G4/fold07": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "20faf065b0bd35701371a551c63fdf8cd8df91790ac2f8b449b24533e2eee272",
+      "latest_sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+      "best_epoch": 76,
+      "latest_epoch": 277,
+      "train_count": 544,
+      "test_count": 60,
+      "test_idx_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold07.pt",
+          "sha256": "20faf065b0bd35701371a551c63fdf8cd8df91790ac2f8b449b24533e2eee272",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt",
+          "sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold07.pt",
+          "sha256": "b7e1eb1ae9f5433d9d662fd6cf1c05157d6f3b2a637235bf7425223582c4ec6c",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold07.pt"
+        }
+      ]
+    },
+    "G4/fold08": {
+      "status": "VERIFIED_SHARED_TRAINING_TRACK",
+      "method_group": "A2",
+      "source_track": [
+        "G3",
+        8
+      ],
+      "best_sha256": "3501176b99d17a6ea665703c119e9e1b6e6bf762a5812780cbf467753df576ff",
+      "latest_sha256": "694b964470782260b75d4beef34928c00b8e7a93f92a16c71f7e79aada099ba7",
+      "best_epoch": 114,
+      "latest_epoch": 315,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/best_checkpoints/fold08.pt",
+          "sha256": "3501176b99d17a6ea665703c119e9e1b6e6bf762a5812780cbf467753df576ff",
+          "symlink_target": "../../G3/best_checkpoints/fold08.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G3/latest_checkpoints/fold08.pt",
+          "sha256": "694b964470782260b75d4beef34928c00b8e7a93f92a16c71f7e79aada099ba7",
+          "symlink_target": "../../G3/latest_checkpoints/fold08.pt"
+        }
+      ]
+    },
+    "G4/fold09": {
+      "status": "NEW_FORMAL_TRAINING",
+      "method_group": "A2",
+      "source_track": [
+        "G4",
+        9
+      ],
+      "best_sha256": "09d12c9d86d0228e75ea94c896699556745ec3294bc64d594eb8cbfe38c25bbd",
+      "latest_sha256": "ca56d6f56013fd9bc7ff64e63f135b80e9f48786f8f43799ef7463bbabec0c7d",
+      "best_epoch": 53,
+      "latest_epoch": 254,
+      "train_count": 540,
+      "test_count": 59,
+      "test_idx_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold09.pt",
+          "sha256": "09d12c9d86d0228e75ea94c896699556745ec3294bc64d594eb8cbfe38c25bbd"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold09.pt",
+          "sha256": "ca56d6f56013fd9bc7ff64e63f135b80e9f48786f8f43799ef7463bbabec0c7d"
+        }
+      ]
+    },
+    "G4/fold10": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A2",
+      "source_track": "A2",
+      "best_sha256": "ce18fc13e69ace4ac25717715db86a547c3b3f572820d16659a3003e366f6e1a",
+      "latest_sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+      "best_epoch": 180,
+      "latest_epoch": 381,
+      "train_count": 543,
+      "test_count": 59,
+      "test_idx_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/best_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold10.pt",
+          "sha256": "ce18fc13e69ace4ac25717715db86a547c3b3f572820d16659a3003e366f6e1a",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/best_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/latest_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt",
+          "sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G4/prepared/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold10.pt",
+          "sha256": "67caa04bde189af3ecafa0891c09140d59fd1833cd58a0381df768ce481c2291",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold10.pt"
+        }
+      ]
+    },
+    "G5/fold01": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "997533c9022fb9a500bfd462ed77e41174bb65b2165021f016df290126571693",
+      "latest_sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+      "best_epoch": 48,
+      "latest_epoch": 249,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold01.pt",
+          "sha256": "997533c9022fb9a500bfd462ed77e41174bb65b2165021f016df290126571693",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt",
+          "sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold01.pt",
+          "sha256": "c331c708b4f2d14c2d37312b0b319a20132ed126f4e7704504b4844967372995",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold01.pt"
+        }
+      ]
+    },
+    "G5/fold02": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "dc96f680dfa714f408cf8fc926e8417ac98ec8a53f41c69d43428a2a88b86723",
+      "latest_sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+      "best_epoch": 44,
+      "latest_epoch": 245,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold02.pt",
+          "sha256": "dc96f680dfa714f408cf8fc926e8417ac98ec8a53f41c69d43428a2a88b86723",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt",
+          "sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold02.pt",
+          "sha256": "3e52c658197244a6ac3c6356201f83f2fe8c741f8ab7704bc416dc2c9d17c0c6",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold02.pt"
+        }
+      ]
+    },
+    "G5/fold03": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "8d35ee8a5193b8690c7870f4ea8eb1dc4e711c9c23949c969724edb4b27586b9",
+      "latest_sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+      "best_epoch": 99,
+      "latest_epoch": 300,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold03.pt",
+          "sha256": "8d35ee8a5193b8690c7870f4ea8eb1dc4e711c9c23949c969724edb4b27586b9",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt",
+          "sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold03.pt",
+          "sha256": "7e09fbb977665041a7c9e36a9d2e4ddc8bec9f77426df57cfd316a099ce309cf",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold03.pt"
+        }
+      ]
+    },
+    "G5/fold04": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "d25d4cf56b5dfb395b8b7c596e03e76ec7780f7249b0bfc0eb459d3acb6586f0",
+      "latest_sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+      "best_epoch": 67,
+      "latest_epoch": 268,
+      "train_count": 542,
+      "test_count": 60,
+      "test_idx_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold04.pt",
+          "sha256": "d25d4cf56b5dfb395b8b7c596e03e76ec7780f7249b0bfc0eb459d3acb6586f0",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt",
+          "sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold04.pt",
+          "sha256": "194960fecfbe8847bfbfa62186527fb4d658d45ae919f6301080d2e58a05e841",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold04.pt"
+        }
+      ]
+    },
+    "G5/fold05": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "7f96ea91104979aacc07cd2713a7f721041b071d15706effd411c7d08fd83279",
+      "latest_sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+      "best_epoch": 229,
+      "latest_epoch": 430,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold05.pt",
+          "sha256": "7f96ea91104979aacc07cd2713a7f721041b071d15706effd411c7d08fd83279",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt",
+          "sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold05.pt",
+          "sha256": "900ffd871c52e74afbedd4fd5aa5454f1bda1ef1a3380f5ef3f38fa751f2c32d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold05.pt"
+        }
+      ]
+    },
+    "G5/fold06": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "8aa1f860c85bb8934f895c1b80f46b5109867f15f60a0f72047cc6b0ce1029fc",
+      "latest_sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+      "best_epoch": 317,
+      "latest_epoch": 450,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold06.pt",
+          "sha256": "8aa1f860c85bb8934f895c1b80f46b5109867f15f60a0f72047cc6b0ce1029fc",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt",
+          "sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold06.pt",
+          "sha256": "0dc1567da10f7375d40f2736b1aa40704dfd11ab33cf19d7ceac75eaeda06e14",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold06.pt"
+        }
+      ]
+    },
+    "G5/fold07": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "c5227a050114b1792db9cecff1e047e8be0e32252c880131c5a2e95fdeb70b54",
+      "latest_sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+      "best_epoch": 76,
+      "latest_epoch": 277,
+      "train_count": 544,
+      "test_count": 60,
+      "test_idx_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold07.pt",
+          "sha256": "c5227a050114b1792db9cecff1e047e8be0e32252c880131c5a2e95fdeb70b54",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt",
+          "sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold07.pt",
+          "sha256": "96b74ab6fb6911d64115c36d51f972b2a4de62926400f454e63c0ed0fd5dc880",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold07.pt"
+        }
+      ]
+    },
+    "G5/fold08": {
+      "status": "NEW_FORMAL_TRAINING",
+      "method_group": "A3",
+      "source_track": [
+        "G5",
+        8
+      ],
+      "best_sha256": "665ac9bf7f67d19cd052b882d52ae66e18963281392d6dba137d3f9b8705cdf6",
+      "latest_sha256": "957c1c2384f035ef722097578ea8ff1f15fcf7aa9f92ac94588da0de46e6d0fc",
+      "best_epoch": 102,
+      "latest_epoch": 303,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold08.pt",
+          "sha256": "665ac9bf7f67d19cd052b882d52ae66e18963281392d6dba137d3f9b8705cdf6"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold08.pt",
+          "sha256": "957c1c2384f035ef722097578ea8ff1f15fcf7aa9f92ac94588da0de46e6d0fc"
+        }
+      ]
+    },
+    "G5/fold09": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "c130864195370dc567e07c2dac128a3d7aef4164c111fd7d66f754eb7143d435",
+      "latest_sha256": "bd1e667f0a7b30f0efb53427f90ac22c62f98da1dd458cd4e9371288bf44434f",
+      "best_epoch": 32,
+      "latest_epoch": 233,
+      "train_count": 539,
+      "test_count": 59,
+      "test_idx_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold09.pt",
+          "sha256": "c130864195370dc567e07c2dac128a3d7aef4164c111fd7d66f754eb7143d435",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold09.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold09.pt",
+          "sha256": "bd1e667f0a7b30f0efb53427f90ac22c62f98da1dd458cd4e9371288bf44434f",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold09.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold09.pt",
+          "sha256": "f3d8d51cadfdfddb4ea647e3f7683b5745f751da417d19aeae59be462215088e",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold09.pt"
+        }
+      ]
+    },
+    "G5/fold10": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "99a168e0699f7c1c9805b24dd0f75e13a63f6a0124d19277d53632e31e1a5103",
+      "latest_sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+      "best_epoch": 423,
+      "latest_epoch": 450,
+      "train_count": 543,
+      "test_count": 59,
+      "test_idx_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold10.pt",
+          "sha256": "99a168e0699f7c1c9805b24dd0f75e13a63f6a0124d19277d53632e31e1a5103",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt",
+          "sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/prepared/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold10.pt",
+          "sha256": "414aa1caecdc1648179368520dd25a512f8eddee811aeaf491a82b28bce6ab35",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold10.pt"
+        }
+      ]
+    },
+    "G6/fold01": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "997533c9022fb9a500bfd462ed77e41174bb65b2165021f016df290126571693",
+      "latest_sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+      "best_epoch": 48,
+      "latest_epoch": 249,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold01.pt",
+          "sha256": "997533c9022fb9a500bfd462ed77e41174bb65b2165021f016df290126571693",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt",
+          "sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold01.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold01.pt",
+          "sha256": "c331c708b4f2d14c2d37312b0b319a20132ed126f4e7704504b4844967372995",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold01.pt"
+        }
+      ]
+    },
+    "G6/fold02": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "dc96f680dfa714f408cf8fc926e8417ac98ec8a53f41c69d43428a2a88b86723",
+      "latest_sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+      "best_epoch": 44,
+      "latest_epoch": 245,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold02.pt",
+          "sha256": "dc96f680dfa714f408cf8fc926e8417ac98ec8a53f41c69d43428a2a88b86723",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt",
+          "sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold02.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold02.pt",
+          "sha256": "3e52c658197244a6ac3c6356201f83f2fe8c741f8ab7704bc416dc2c9d17c0c6",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold02.pt"
+        }
+      ]
+    },
+    "G6/fold03": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "8d35ee8a5193b8690c7870f4ea8eb1dc4e711c9c23949c969724edb4b27586b9",
+      "latest_sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+      "best_epoch": 99,
+      "latest_epoch": 300,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold03.pt",
+          "sha256": "8d35ee8a5193b8690c7870f4ea8eb1dc4e711c9c23949c969724edb4b27586b9",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt",
+          "sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold03.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold03.pt",
+          "sha256": "7e09fbb977665041a7c9e36a9d2e4ddc8bec9f77426df57cfd316a099ce309cf",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold03.pt"
+        }
+      ]
+    },
+    "G6/fold04": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "d25d4cf56b5dfb395b8b7c596e03e76ec7780f7249b0bfc0eb459d3acb6586f0",
+      "latest_sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+      "best_epoch": 67,
+      "latest_epoch": 268,
+      "train_count": 542,
+      "test_count": 60,
+      "test_idx_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold04.pt",
+          "sha256": "d25d4cf56b5dfb395b8b7c596e03e76ec7780f7249b0bfc0eb459d3acb6586f0",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt",
+          "sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold04.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold04.pt",
+          "sha256": "194960fecfbe8847bfbfa62186527fb4d658d45ae919f6301080d2e58a05e841",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold04.pt"
+        }
+      ]
+    },
+    "G6/fold05": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "7f96ea91104979aacc07cd2713a7f721041b071d15706effd411c7d08fd83279",
+      "latest_sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+      "best_epoch": 229,
+      "latest_epoch": 430,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold05.pt",
+          "sha256": "7f96ea91104979aacc07cd2713a7f721041b071d15706effd411c7d08fd83279",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt",
+          "sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold05.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold05.pt",
+          "sha256": "900ffd871c52e74afbedd4fd5aa5454f1bda1ef1a3380f5ef3f38fa751f2c32d",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold05.pt"
+        }
+      ]
+    },
+    "G6/fold06": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "8aa1f860c85bb8934f895c1b80f46b5109867f15f60a0f72047cc6b0ce1029fc",
+      "latest_sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+      "best_epoch": 317,
+      "latest_epoch": 450,
+      "train_count": 538,
+      "test_count": 60,
+      "test_idx_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold06.pt",
+          "sha256": "8aa1f860c85bb8934f895c1b80f46b5109867f15f60a0f72047cc6b0ce1029fc",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt",
+          "sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold06.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold06.pt",
+          "sha256": "0dc1567da10f7375d40f2736b1aa40704dfd11ab33cf19d7ceac75eaeda06e14",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold06.pt"
+        }
+      ]
+    },
+    "G6/fold07": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "c5227a050114b1792db9cecff1e047e8be0e32252c880131c5a2e95fdeb70b54",
+      "latest_sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+      "best_epoch": 76,
+      "latest_epoch": 277,
+      "train_count": 544,
+      "test_count": 60,
+      "test_idx_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold07.pt",
+          "sha256": "c5227a050114b1792db9cecff1e047e8be0e32252c880131c5a2e95fdeb70b54",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt",
+          "sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold07.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold07.pt",
+          "sha256": "96b74ab6fb6911d64115c36d51f972b2a4de62926400f454e63c0ed0fd5dc880",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold07.pt"
+        }
+      ]
+    },
+    "G6/fold08": {
+      "status": "VERIFIED_SHARED_TRAINING_TRACK",
+      "method_group": "A3",
+      "source_track": [
+        "G5",
+        8
+      ],
+      "best_sha256": "665ac9bf7f67d19cd052b882d52ae66e18963281392d6dba137d3f9b8705cdf6",
+      "latest_sha256": "957c1c2384f035ef722097578ea8ff1f15fcf7aa9f92ac94588da0de46e6d0fc",
+      "best_epoch": 102,
+      "latest_epoch": 303,
+      "train_count": 541,
+      "test_count": 60,
+      "test_idx_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/best_checkpoints/fold08.pt",
+          "sha256": "665ac9bf7f67d19cd052b882d52ae66e18963281392d6dba137d3f9b8705cdf6",
+          "symlink_target": "../../G5/best_checkpoints/fold08.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold08.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G5/latest_checkpoints/fold08.pt",
+          "sha256": "957c1c2384f035ef722097578ea8ff1f15fcf7aa9f92ac94588da0de46e6d0fc",
+          "symlink_target": "../../G5/latest_checkpoints/fold08.pt"
+        }
+      ]
+    },
+    "G6/fold09": {
+      "status": "NEW_FORMAL_TRAINING",
+      "method_group": "A3",
+      "source_track": [
+        "G6",
+        9
+      ],
+      "best_sha256": "08628c159ec2a60b50e2270fefbcc077463bd7cadff8ccace0fa8281689c6b8c",
+      "latest_sha256": "1705706e323a8c6a1dcde8e341938f52daeea84cb4bfd4cf55bee0925e66a340",
+      "best_epoch": 46,
+      "latest_epoch": 247,
+      "train_count": 540,
+      "test_count": 59,
+      "test_idx_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold09.pt",
+          "sha256": "08628c159ec2a60b50e2270fefbcc077463bd7cadff8ccace0fa8281689c6b8c"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold09.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold09.pt",
+          "sha256": "1705706e323a8c6a1dcde8e341938f52daeea84cb4bfd4cf55bee0925e66a340"
+        }
+      ]
+    },
+    "G6/fold10": {
+      "status": "VERIFIED_E8393_INHERITANCE",
+      "method_group": "A3",
+      "source_track": "A3",
+      "best_sha256": "99a168e0699f7c1c9805b24dd0f75e13a63f6a0124d19277d53632e31e1a5103",
+      "latest_sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+      "best_epoch": 423,
+      "latest_epoch": 450,
+      "train_count": 543,
+      "test_count": 59,
+      "test_idx_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "links": [
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/best_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold10.pt",
+          "sha256": "99a168e0699f7c1c9805b24dd0f75e13a63f6a0124d19277d53632e31e1a5103",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/best_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/latest_checkpoints/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt",
+          "sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt"
+        },
+        {
+          "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/groups/G6/prepared/fold10.pt",
+          "source": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold10.pt",
+          "sha256": "414aa1caecdc1648179368520dd25a512f8eddee811aeaf491a82b28bce6ab35",
+          "symlink_target": "../../../../experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold10.pt"
+        }
+      ]
+    }
+  }
+}

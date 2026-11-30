@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "group": "E83.9.2-G2",
+  "retrained": false,
+  "folds_replayed": 10,
+  "checkpoint_replays": {
+    "1": {
+      "checkpoint_sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+      "train_idx_sha256": "a6c4e5ffaeaca36357dc8a5a1ef1b3311af8ca3b09ebe291a99a91d946079efd",
+      "test_idx_sha256": "2fd4d1a9520f581a2dbcaee10e1d08dd0228d98e988e2c98ef160ac33cad6f64",
+      "metrics": {
+        "ACC": 0.9666666666666667,
+        "AUC_original": 0.9821651749717787,
+        "AUC_probability": 0.9859194897520368,
+        "correct": 58,
+        "NC_correct": 21,
+        "MCI_correct": 30,
+        "AD_correct": 7
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "2": {
+      "checkpoint_sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+      "train_idx_sha256": "9f796718f8588c7808e190b8fda307934a2f7f2e42e43ae4aad3cd9a8b0bc33e",
+      "test_idx_sha256": "ac2abc62cc96619244f41790a7dd486e9e15a09bd72e841724ee9790e2e0e20d",
+      "metrics": {
+        "ACC": 0.9833333333333333,
+        "AUC_original": 0.9861111111111112,
+        "AUC_probability": 0.9992209757834759,
+        "correct": 59,
+        "NC_correct": 20,
+        "MCI_correct": 32,
+        "AD_correct": 7
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "3": {
+      "checkpoint_sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+      "train_idx_sha256": "8eb95693f30d10cb382a2413f96600c18c588f7d84e8c13670a3c22489668d2d",
+      "test_idx_sha256": "d84d76344764590d4d735d4b6c8deeb2ea0dcfe56fec03eec62c3dcf91376c76",
+      "metrics": {
+        "ACC": 0.95,
+        "AUC_original": 0.9671474358974358,
+        "AUC_probability": 0.9722571988196987,
+        "correct": 57,
+        "NC_correct": 20,
+        "MCI_correct": 30,
+        "AD_correct": 7
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "4": {
+      "checkpoint_sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+      "train_idx_sha256": "3df000d0220c65474b8c4af50775a55f1166b76a7b02a20cbe2cd9043735932a",
+      "test_idx_sha256": "6876b973d282d2fa3f504f24c90c178d18c3ca4025911146a6802cb684787554",
+      "metrics": {
+        "ACC": 0.9333333333333333,
+        "AUC_original": 0.955516247379455,
+        "AUC_probability": 0.9558660133542208,
+        "correct": 56,
+        "NC_correct": 19,
+        "MCI_correct": 30,
+        "AD_correct": 7
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "5": {
+      "checkpoint_sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+      "train_idx_sha256": "4f50f5ea38a27bbf0bbdfd41b7ca8a94b2bf39ad1a4d6b4a0e6cbc5b88b211dd",
+      "test_idx_sha256": "4da856b2cf48482705ce98c0dfc246aa635820480674ee456b75529963f72657",
+      "metrics": {
+        "ACC": 0.95,
+        "AUC_original": 0.9551882195792096,
+        "AUC_probability": 0.972451032622056,
+        "correct": 57,
+        "NC_correct": 21,
+        "MCI_correct": 29,
+        "AD_correct": 7
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "6": {
+      "checkpoint_sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+      "train_idx_sha256": "7c7da835ea609e4d311a721a6d08f08d81ee7c54137ca609239f1db61f61afc6",
+      "test_idx_sha256": "5397798f805bae4256f4311dbb291cca5f83626eb558ef1059359ea36f61930e",
+      "metrics": {
+        "ACC": 0.9833333333333333,
+        "AUC_original": 0.9863163656267105,
+        "AUC_probability": 0.99962921764924,
+        "correct": 59,
+        "NC_correct": 20,
+        "MCI_correct": 31,
+        "AD_correct": 8
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "7": {
+      "checkpoint_sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+      "train_idx_sha256": "627d7228653effc710d3bcb7f34b8d31af1546692f15a287330327376277d435",
+      "test_idx_sha256": "726373e14a143f09509c8b1d53ed057eb8d2b7ef91522fb52d5f05f3d77d128b",
+      "metrics": {
+        "ACC": 0.9666666666666667,
+        "AUC_original": 0.9766665172671846,
+        "AUC_probability": 0.9854394359399921,
+        "correct": 58,
+        "NC_correct": 20,
+        "MCI_correct": 30,
+        "AD_correct": 8
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "8": {
+      "checkpoint_sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+      "train_idx_sha256": "db5127419615bc285da7a0a7249c0e8fc4cdfb23e4434a0e670f3a24980aea8b",
+      "test_idx_sha256": "31cfe861e8e64d01112098261a7af478fcf779e8b3bfca356e48c6a575ae16e1",
+      "metrics": {
+        "ACC": 0.9333333333333333,
+        "AUC_original": 0.9235055977269547,
+        "AUC_probability": 0.9159616737133423,
+        "correct": 56,
+        "NC_correct": 20,
+        "MCI_correct": 30,
+        "AD_correct": 6
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "9": {
+      "checkpoint_sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+      "train_idx_sha256": "f6ad1a32f2b66a876a407e256ece110088fbdd625aee773d539b13fcbb772ed9",
+      "test_idx_sha256": "b469d0187d7416fd087b255f24dee80c402fb5de5982ba3fd5a5da733cd91c5b",
+      "metrics": {
+        "ACC": 0.9322033898305084,
+        "AUC_original": 0.9433128416574936,
+        "AUC_probability": 0.9671174420749974,
+        "correct": 55,
+        "NC_correct": 21,
+        "MCI_correct": 28,
+        "AD_correct": 6
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    },
+    "10": {
+      "checkpoint_sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+      "train_idx_sha256": "18b55cb9d8177d4ab0b4e00dad06226ef519ec3e2a9828cedddb2236fb7c4066",
+      "test_idx_sha256": "08e64a92e6dc607115146cc1dad0c5eae6acb014241c59c757bbba41b83baff9",
+      "metrics": {
+        "ACC": 0.9322033898305084,
+        "AUC_original": 0.9591850664767332,
+        "AUC_probability": 0.9662876475376475,
+        "correct": 55,
+        "NC_correct": 19,
+        "MCI_correct": 29,
+        "AD_correct": 7
+      },
+      "status": "PASS_READ_ONLY_REPLAY"
+    }
+  },
+  "oof_rows": 598,
+  "oof_sha256": "3804b3e599af0955c2d6570096b0183ad421f784262da90c4278956c93bebe8b"
+}

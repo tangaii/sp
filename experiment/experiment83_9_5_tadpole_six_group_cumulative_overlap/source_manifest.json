@@ -1,0 +1,45 @@
+{
+  "experiment": "Experiment 83.9.5",
+  "source_authoritative": "E83.9.3 copied read-only before adaptation",
+  "requested_commits": {
+    "spromptgl_author": "ba3b9446fa451fde6864d6555bdf324de0c4b64a",
+    "saber_e8393": "948b4c4b10842107363421f54dde87093df75354"
+  },
+  "files": {
+    "code/run_e8393.py": "b01dd2fddbc5659bed54c34144eb46ab22a6cbd30f8f1b2f42e72935f1f85dd1",
+    "code/jsl_tadpole.py": "5d07d27fb1961ed38c83e6fc5571b0fc9505601752e6561afd95a4df52f56fa5",
+    "code/historical_runner.py": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+    "code/common/fidelity_model.py": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "code/common/scmr_runtime.py": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+    "configs/common.json": "312f0b950c66672baadc9d6f18745ff4c5138a45768e2cbf9b31fa4d378c0fb7",
+    "configs/A1.json": "f353fc1ae10a11f405f1363426acba497f7f5ec1e219e87ddf4864066d23e1e0",
+    "configs/A2.json": "5e7b7e614839beb10c13bcf2c95f97288a58a53309e20fb760ee757ade4e9815",
+    "configs/A3.json": "03b5da25086c68ae1b49b2d443aa60b35bc1d67bbaae2e678986ef0498e1e6c5",
+    "inputs/processed_standard_data.csv": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "inputs/split_indices.json": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+    "inputs/sample_ids.csv": "3c354e2623128209544b23d84fbac0e436f55b4c898c74af83d2e99e7f61d8e0"
+  },
+  "historical_root": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation",
+  "historical_code_sha256": {
+    "code/run_e8393.py": "b01dd2fddbc5659bed54c34144eb46ab22a6cbd30f8f1b2f42e72935f1f85dd1",
+    "code/jsl_tadpole.py": "5d07d27fb1961ed38c83e6fc5571b0fc9505601752e6561afd95a4df52f56fa5",
+    "code/historical_runner.py": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+    "code/common/fidelity_model.py": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "code/common/scmr_runtime.py": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+    "configs/common.json": "5aab2f566cb9efd7ccc159a269a19a99c1c73db6e71a4fe4f41429a194c2638a",
+    "configs/A1.json": "f353fc1ae10a11f405f1363426acba497f7f5ec1e219e87ddf4864066d23e1e0",
+    "configs/A2.json": "5e7b7e614839beb10c13bcf2c95f97288a58a53309e20fb760ee757ade4e9815",
+    "configs/A3.json": "03b5da25086c68ae1b49b2d443aa60b35bc1d67bbaae2e678986ef0498e1e6c5"
+  },
+  "current_formal_code_sha256": {
+    "code/run_e8395.py": "2c43f860694bd523acb54aec3673bc6d8f3124038640ebeb84ecc5b3f53c5fc6",
+    "code/replay_e8395.py": "7d72804a8c4b74d6799342d4ecd5cc797cd0523a48914ff63e01123b014977bd",
+    "code/audit_preflight_e8395.py": "8ba5eed0099305e75c411686e4c2cd88ffc727d63bff6674583150e2f3612cea",
+    "code/finalize_checkpoints_and_logs.py": "4be770d58743f218b7751d35e90fce7bb353d6484bec138132299409174b3712",
+    "code/audit_latest_next_step_e8395.py": "6ab76ef422eca5735583a0dfc9c2d9708b989ef6a56539e2ca5744975e3a8f53",
+    "code/audit_results_e8395.py": "9b6afd6fa005b2b2743f0419b68c45548dec62b5142bcba9050bb088810aeaea"
+  },
+  "formal_entrypoint": "code/run_e8395.py",
+  "formal_replay": "code/replay_e8395.py",
+  "source_review": "audits/source_review.md"
+}

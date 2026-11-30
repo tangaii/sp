@@ -1,0 +1,156 @@
+{
+  "experiment": "Experiment 83.9.5",
+  "status": "PASS",
+  "historical_epoch10_boundaries": {
+    "G1/fold08": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A1/fold08",
+      "status": "PASS"
+    },
+    "G1/fold09": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A1/fold09",
+      "status": "PASS"
+    },
+    "G2/fold08": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A1/fold08",
+      "status": "PASS"
+    },
+    "G2/fold09": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A1/fold09",
+      "status": "PASS"
+    },
+    "G3/fold08": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A2/fold08",
+      "status": "PASS"
+    },
+    "G4/fold08": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A2/fold08",
+      "status": "PASS"
+    },
+    "G4/fold09": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A2/fold09",
+      "status": "PASS"
+    },
+    "G5/fold08": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A3/fold08",
+      "status": "PASS"
+    },
+    "G6/fold08": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A3/fold08",
+      "status": "PASS"
+    },
+    "G6/fold09": {
+      "checks": {
+        "model": true,
+        "optimizers": true,
+        "rng": true,
+        "spectrum": true
+      },
+      "source": "E83.9.3-A3/fold09",
+      "status": "PASS"
+    }
+  },
+  "shared_tracks": {
+    "G1/fold09=G2/fold09": {
+      "checks": {
+        "model_initialization": true,
+        "optimizer_initialization": true,
+        "python_numpy_cpu_cuda_rng": true,
+        "warmup_history_and_state": true,
+        "relation_pairs_and_targets": true,
+        "training_membership": true,
+        "jsl_legal_membership": true,
+        "residual_mask": true,
+        "spectrum": true,
+        "jsl_initialization_and_optimizer": true
+      },
+      "status": "PASS_REUSE_ALLOWED"
+    },
+    "G3/fold08=G4/fold08": {
+      "checks": {
+        "model_initialization": true,
+        "optimizer_initialization": true,
+        "python_numpy_cpu_cuda_rng": true,
+        "warmup_history_and_state": true,
+        "relation_pairs_and_targets": true,
+        "training_membership": true,
+        "jsl_legal_membership": true,
+        "residual_mask": true,
+        "spectrum": true,
+        "jsl_initialization_and_optimizer": true
+      },
+      "status": "PASS_REUSE_ALLOWED"
+    },
+    "G5/fold08=G6/fold08": {
+      "checks": {
+        "model_initialization": true,
+        "optimizer_initialization": true,
+        "python_numpy_cpu_cuda_rng": true,
+        "warmup_history_and_state": true,
+        "relation_pairs_and_targets": true,
+        "training_membership": true,
+        "jsl_legal_membership": true,
+        "residual_mask": true,
+        "spectrum": true,
+        "jsl_initialization_and_optimizer": true
+      },
+      "status": "PASS_REUSE_ALLOWED"
+    }
+  },
+  "non_identity_diagnostics": [
+    "The gate reparameterization helper emits an optimizer-state digest keyed by runtime parameter identities. The digest can differ across fresh allocations even when every optimizer tensor, model tensor, RNG state, warmup history, and relation pair is identical. Alias eligibility compares the actual states and excludes only that derived diagnostic digest."
+  ]
+}

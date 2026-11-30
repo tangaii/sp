@@ -1,0 +1,435 @@
+{
+  "status": "PASS_PREDICTION_REPLAY",
+  "audit_scope": "restore Latest, run the actual registered optimizer once, replay all patient probabilities",
+  "optimizer_implementation": "checkpoint-configured PyTorch optimizer.step()",
+  "runtime_note": "Prediction equality and RNG restoration are the deterministic criterion. PyTorch Adam/AdamW low bits can vary across restored allocations, so probability, parameter, optimizer, and JSL state equality are reported separately.",
+  "tracks": {
+    "G1/fold08": {
+      "checkpoint_sha256": "5805f5802f44f046955177d362bdfc8cbfdef77a06fe2889ef11646c769a3e2d",
+      "rng_equal": true,
+      "prediction_equal": true,
+      "probability_equal_bitwise": false,
+      "probability_allclose_atol_1e-6_rtol_1e-6": false,
+      "probability_max_abs_difference": 0.0005964040756225586,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "jsl_optimizer_bitwise_equal": true,
+      "left": {
+        "rng_sha256": "39e94bf142f95f1b362deb663659a031d63e6f6a1faf741e9c40dcc3fd284766",
+        "parameter_sha256": "15813050c6967273ac81b3647e4c5009fd2b44363c35becb94b9ced56afd7fbe",
+        "optimizer_sha256": "f2f9b8c912628aa99fbcae4ada937c42b98af87dd9919f025db46e0ab029b6fe",
+        "jsl_sha256": null,
+        "jsl_optimizer_sha256": null,
+        "prediction_sha256": "1eff2cc706d336d18e193805108696aae62774356fcd18e3d5d4027e1798609b",
+        "probability_sha256": "97f015bcab9d65aecc2dd70edec1b6787c12a63abd0909b4909db04de612d227",
+        "probability_mean": [
+          0.4435969293117523,
+          0.3277733325958252,
+          0.22862942516803741
+        ],
+        "probability_std": [
+          0.368625670671463,
+          0.2656281292438507,
+          0.28926533460617065
+        ],
+        "prediction_counts": [
+          224,
+          291,
+          83
+        ]
+      },
+      "right": {
+        "rng_sha256": "39e94bf142f95f1b362deb663659a031d63e6f6a1faf741e9c40dcc3fd284766",
+        "parameter_sha256": "4abed1a6571de5b047edf62a54f2c66f86a71acb9435cea4a6a4a762e40cba94",
+        "optimizer_sha256": "ce563ea9b10fa8e90e6eb79b80faed3d9241506ba1ee7aa1aca8375a2626edb8",
+        "jsl_sha256": null,
+        "jsl_optimizer_sha256": null,
+        "prediction_sha256": "1eff2cc706d336d18e193805108696aae62774356fcd18e3d5d4027e1798609b",
+        "probability_sha256": "abe62b5580bb8e5dc5c66902e95334dc4567f9c3d500ab0f6df1bd6ab7b27445",
+        "probability_mean": [
+          0.44360020756721497,
+          0.3277740776538849,
+          0.2286255955696106
+        ],
+        "probability_std": [
+          0.36862367391586304,
+          0.2656247615814209,
+          0.2892582416534424
+        ],
+        "prediction_counts": [
+          224,
+          291,
+          83
+        ]
+      },
+      "status": "PASS_PREDICTION_REPLAY"
+    },
+    "G1/fold09": {
+      "checkpoint_sha256": "f1240bd230192e5fb38b3b5fb72dc1e7c743580293bfb9a01d0f2e558ac62f0b",
+      "rng_equal": true,
+      "prediction_equal": true,
+      "probability_equal_bitwise": false,
+      "probability_allclose_atol_1e-6_rtol_1e-6": false,
+      "probability_max_abs_difference": 0.004872322082519531,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "jsl_optimizer_bitwise_equal": true,
+      "left": {
+        "rng_sha256": "988996414b4a64bf7832e331555cd87cfaddcddbf29c33f6083f67e642c6f7a8",
+        "parameter_sha256": "c95a8d86a3af69cd4f89a6f6a09bd2b9cb92a8e2f0ef372f99a685aeb1728daf",
+        "optimizer_sha256": "7de780138c377001b9c3258ee56155c96690ef71f2aebf0c547276512c1cacdf",
+        "jsl_sha256": null,
+        "jsl_optimizer_sha256": null,
+        "prediction_sha256": "b0224cd40275662dfdad8ea59878a827d54d2e566b29bb874fcd4aef87ccc6b6",
+        "probability_sha256": "ce019b7af1ab84365c1e328c2f51a8bb6ccbf50d71ee47b8426e53986026a98b",
+        "probability_mean": [
+          0.40253499150276184,
+          0.36902183294296265,
+          0.22844330966472626
+        ],
+        "probability_std": [
+          0.31715086102485657,
+          0.25238946080207825,
+          0.30993470549583435
+        ],
+        "prediction_counts": [
+          221,
+          258,
+          119
+        ]
+      },
+      "right": {
+        "rng_sha256": "988996414b4a64bf7832e331555cd87cfaddcddbf29c33f6083f67e642c6f7a8",
+        "parameter_sha256": "ae363483908ced2bdc12b85c90800195b6c4eac1ea95f1c0208db23d0c86fb51",
+        "optimizer_sha256": "b45bf7d418e9a427cb61c4f670a3ce0479a692ddcad20ef62efc9564a5ea430d",
+        "jsl_sha256": null,
+        "jsl_optimizer_sha256": null,
+        "prediction_sha256": "b0224cd40275662dfdad8ea59878a827d54d2e566b29bb874fcd4aef87ccc6b6",
+        "probability_sha256": "84f54108b95b1679c14b10ec0a688eb9a33ad9478bca5c9e4906bb2dd2f9ce79",
+        "probability_mean": [
+          0.40251535177230835,
+          0.36900198459625244,
+          0.22848299145698547
+        ],
+        "probability_std": [
+          0.31715473532676697,
+          0.25240200757980347,
+          0.30997464060783386
+        ],
+        "prediction_counts": [
+          221,
+          258,
+          119
+        ]
+      },
+      "status": "PASS_PREDICTION_REPLAY"
+    },
+    "G2/fold08": {
+      "checkpoint_sha256": "886b9aba9438c82adb5d410c68644261bbc923482badd9b962785d95a536565f",
+      "rng_equal": true,
+      "prediction_equal": true,
+      "probability_equal_bitwise": false,
+      "probability_allclose_atol_1e-6_rtol_1e-6": false,
+      "probability_max_abs_difference": 0.000742793083190918,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": true,
+      "jsl_optimizer_bitwise_equal": true,
+      "left": {
+        "rng_sha256": "9d627e486dd1dd4a4e7f2cbc63d3ee7e3df486efe20a6a57eb99dc820d926271",
+        "parameter_sha256": "cdf9e1ddaf24203e43a93be3441589f619190106ab30bc46ce25fa50d6308458",
+        "optimizer_sha256": "93c4afcd06e3cd96ac430570c9f88303bb041d334b1a1df6f60178a18c4a1607",
+        "jsl_sha256": null,
+        "jsl_optimizer_sha256": null,
+        "prediction_sha256": "4a713f6c3fb45c9ac6d6a4e6933f3eff7b7fea69e8bab9e70db157de708a4614",
+        "probability_sha256": "370a09fb156614abd690dcabaff919e21c40875cfcd26239f8bbc2526fdc679b",
+        "probability_mean": [
+          0.3485865592956543,
+          0.5116379857063293,
+          0.1397750824689865
+        ],
+        "probability_std": [
+          0.446033775806427,
+          0.46402376890182495,
+          0.31668657064437866
+        ],
+        "prediction_counts": [
+          208,
+          316,
+          74
+        ]
+      },
+      "right": {
+        "rng_sha256": "9d627e486dd1dd4a4e7f2cbc63d3ee7e3df486efe20a6a57eb99dc820d926271",
+        "parameter_sha256": "aff0de5d2e2ed1be8e56686d4c59835364acd3f452a9b4b8bf73af0145d2f8be",
+        "optimizer_sha256": "e075bc40531e1768c4d09d63c982e37f4823b765b542e10c7505b503fa314c10",
+        "jsl_sha256": null,
+        "jsl_optimizer_sha256": null,
+        "prediction_sha256": "4a713f6c3fb45c9ac6d6a4e6933f3eff7b7fea69e8bab9e70db157de708a4614",
+        "probability_sha256": "0c8076fbe85daf01b245a47996ffc270252d20ddc130402c87ebc16adada1c62",
+        "probability_mean": [
+          0.34858238697052,
+          0.5116408467292786,
+          0.13977688550949097
+        ],
+        "probability_std": [
+          0.44602447748184204,
+          0.4640176296234131,
+          0.3166847825050354
+        ],
+        "prediction_counts": [
+          208,
+          316,
+          74
+        ]
+      },
+      "status": "PASS_PREDICTION_REPLAY"
+    },
+    "G3/fold08": {
+      "checkpoint_sha256": "694b964470782260b75d4beef34928c00b8e7a93f92a16c71f7e79aada099ba7",
+      "rng_equal": true,
+      "prediction_equal": true,
+      "probability_equal_bitwise": false,
+      "probability_allclose_atol_1e-6_rtol_1e-6": false,
+      "probability_max_abs_difference": 0.027162909507751465,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "jsl_optimizer_bitwise_equal": false,
+      "left": {
+        "rng_sha256": "90e2318353d2d14aec3cb204a0cf5ed2573bb3e1e25626ddd11ee6157fde0a35",
+        "parameter_sha256": "e0768aeabc949d82c03a7ce584513a1ee73cb1d6f2b0b39a327e9a09c203aace",
+        "optimizer_sha256": "f578412eac18efb136b49c4ac5fa4bc67e5c405fe0af2c473454e174ef40e297",
+        "jsl_sha256": "5e2de60fa54a5b8c63266910fe0fdaee546b987bb5876637e0c3d2da0e44fbae",
+        "jsl_optimizer_sha256": "df4ef1c30016f1dbeccb46838ff47d3ca75b67dee54f63cde1e2c3f19ce97683",
+        "prediction_sha256": "8a52e510437acb45352fcb8080e10ccc4b29535058b2c7b980e9d38d6328873a",
+        "probability_sha256": "7352a40c7c214330e794ab80c3b981699124b4a2bfa2474a577fec995f020f7e",
+        "probability_mean": [
+          0.37242716550827026,
+          0.4599388539791107,
+          0.16763439774513245
+        ],
+        "probability_std": [
+          0.3421582877635956,
+          0.3332597315311432,
+          0.30924129486083984
+        ],
+        "prediction_counts": [
+          232,
+          274,
+          92
+        ]
+      },
+      "right": {
+        "rng_sha256": "90e2318353d2d14aec3cb204a0cf5ed2573bb3e1e25626ddd11ee6157fde0a35",
+        "parameter_sha256": "d0df0c3bd5cc7a9e492b69e8cf94e86d7cdc64850958549233636af7b15e57b2",
+        "optimizer_sha256": "2213aa2d1838cb6afe37b74dc28f883dd1799939db8c3dcf7382258572c384a4",
+        "jsl_sha256": "0599f9a62374962b4ad867ec04caf2878d9f6a61b49855114d61298f44af370b",
+        "jsl_optimizer_sha256": "8cf2ea8d1018eefc05134784e816294f4b1adf4ce57c45eceb8ea4d8303eb801",
+        "prediction_sha256": "8a52e510437acb45352fcb8080e10ccc4b29535058b2c7b980e9d38d6328873a",
+        "probability_sha256": "dcf415a9fc0598812407aa8b61728fc7e3e2efd079a546c140cf43b21f2b38e2",
+        "probability_mean": [
+          0.37247857451438904,
+          0.45988085865974426,
+          0.16764067113399506
+        ],
+        "probability_std": [
+          0.34223705530166626,
+          0.3333170711994171,
+          0.3092624545097351
+        ],
+        "prediction_counts": [
+          232,
+          274,
+          92
+        ]
+      },
+      "status": "PASS_PREDICTION_REPLAY"
+    },
+    "G4/fold09": {
+      "checkpoint_sha256": "ca56d6f56013fd9bc7ff64e63f135b80e9f48786f8f43799ef7463bbabec0c7d",
+      "rng_equal": true,
+      "prediction_equal": true,
+      "probability_equal_bitwise": false,
+      "probability_allclose_atol_1e-6_rtol_1e-6": false,
+      "probability_max_abs_difference": 0.0014652013778686523,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "jsl_optimizer_bitwise_equal": false,
+      "left": {
+        "rng_sha256": "aae0df51fc14784d61abb149c57ef80ae93b17f7bf8de970662c4dd5c6bfdf0c",
+        "parameter_sha256": "4b9639d60fed5608ecab5ea8b4ce801bbb99a7fc22c0819b5a2edea3df8b601d",
+        "optimizer_sha256": "f13dcee6fb11e7be4abef19f2212a19b5523ff0dff6ba053269d2a7b971f68f3",
+        "jsl_sha256": "1ec8ec986a5fc0ff5fc34b86d61d7c0a1bb22e23a3e347e569660b4c8479754b",
+        "jsl_optimizer_sha256": "785b37d7ff714757142e67987b59b17d03dd321f641dcefce2bb021d4780f1ab",
+        "prediction_sha256": "00d56c8e13d6803e034dd75cede464f1c219a524dd27174cab3e768740330460",
+        "probability_sha256": "189eefe753681780657214aebc132b69e77cb092b2280de728cb62921cc7b57f",
+        "probability_mean": [
+          0.36265039443969727,
+          0.49360671639442444,
+          0.1437428742647171
+        ],
+        "probability_std": [
+          0.4497722089290619,
+          0.4572550356388092,
+          0.3184354603290558
+        ],
+        "prediction_counts": [
+          216,
+          301,
+          81
+        ]
+      },
+      "right": {
+        "rng_sha256": "aae0df51fc14784d61abb149c57ef80ae93b17f7bf8de970662c4dd5c6bfdf0c",
+        "parameter_sha256": "d83c22e5364adce6d705fbf7438abfc61ca4f2f29396320a6aa5ba72284bee22",
+        "optimizer_sha256": "609d0bf6f71dd8b887b0af832c8f784d6447dd36b698c4eff411892df0a8331f",
+        "jsl_sha256": "0c3e0dcd0eba0de7a27834261b0298118d84fb6413c19fc0cea8dd4f04c9b522",
+        "jsl_optimizer_sha256": "af0b4d0416ffc18e12d3766bbc3f4eb1a26fea8013bed09bdac0fd857474d67b",
+        "prediction_sha256": "00d56c8e13d6803e034dd75cede464f1c219a524dd27174cab3e768740330460",
+        "probability_sha256": "39745faab2379ba454cbe9d54385edb8dde341fad1a4cb48550f85e7d2e1e921",
+        "probability_mean": [
+          0.3626464903354645,
+          0.49361345171928406,
+          0.14374074339866638
+        ],
+        "probability_std": [
+          0.4497811496257782,
+          0.4572694003582001,
+          0.3184422254562378
+        ],
+        "prediction_counts": [
+          216,
+          301,
+          81
+        ]
+      },
+      "status": "PASS_PREDICTION_REPLAY"
+    },
+    "G5/fold08": {
+      "checkpoint_sha256": "957c1c2384f035ef722097578ea8ff1f15fcf7aa9f92ac94588da0de46e6d0fc",
+      "rng_equal": true,
+      "prediction_equal": true,
+      "probability_equal_bitwise": false,
+      "probability_allclose_atol_1e-6_rtol_1e-6": false,
+      "probability_max_abs_difference": 0.0018842220306396484,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "jsl_optimizer_bitwise_equal": false,
+      "left": {
+        "rng_sha256": "9d1b15bad333567e32a0ae92295d5c6c50b5fc86cbb9ce53d8262f9aca31e638",
+        "parameter_sha256": "d3181a083ad7ee3899a07ca2171696c298544e8c2ba0b82f8b968b85c19c4514",
+        "optimizer_sha256": "a9d05aac638f9223efb7ce9fe5f5e15719f18e7efa837f11c6c2427502b1cf78",
+        "jsl_sha256": "8aaee33bcc52ca281712d25b8ed97e1c0b453baa83b375c6eb937c784ad56c52",
+        "jsl_optimizer_sha256": "2efdb69866aa09479608ba47baa616a7f23a48bbd2f3bf06bfe91fbfbca26fa6",
+        "prediction_sha256": "404a3d7ec791940aab45273b977e9bf96d7bed5fcd8b04cf15f00509a5dd4113",
+        "probability_sha256": "04f07790fb53607cbc669c508e6a14d4ddfb3cd6e3f52cea6a4f3aa12802ff4d",
+        "probability_mean": [
+          0.37360504269599915,
+          0.4538903832435608,
+          0.17250478267669678
+        ],
+        "probability_std": [
+          0.43417617678642273,
+          0.4277331531047821,
+          0.31092172861099243
+        ],
+        "prediction_counts": [
+          216,
+          290,
+          92
+        ]
+      },
+      "right": {
+        "rng_sha256": "9d1b15bad333567e32a0ae92295d5c6c50b5fc86cbb9ce53d8262f9aca31e638",
+        "parameter_sha256": "0b76ee4c33aa86503db382d67ccbf4083f1068e5255f39530305c4690581eec7",
+        "optimizer_sha256": "189454bb388f93cf509a96435393d13d816edb62fd5e94db8550c883244f8962",
+        "jsl_sha256": "0b1ed9707e35472065f7c4aa2bb40d21d7b00ce88f74b3824f2ec2d525e09181",
+        "jsl_optimizer_sha256": "7ad215c04ce86f8622cafba0ad1f1800623cbde1321d26ea0dfe5a4f2bdae7c8",
+        "prediction_sha256": "404a3d7ec791940aab45273b977e9bf96d7bed5fcd8b04cf15f00509a5dd4113",
+        "probability_sha256": "29e1bb3b3b139eab3629640036e0e01fced22a3c22b0af79b391a5c00d109db6",
+        "probability_mean": [
+          0.3736071288585663,
+          0.4538819193840027,
+          0.17251074314117432
+        ],
+        "probability_std": [
+          0.43417298793792725,
+          0.42772307991981506,
+          0.3109204173088074
+        ],
+        "prediction_counts": [
+          216,
+          290,
+          92
+        ]
+      },
+      "status": "PASS_PREDICTION_REPLAY"
+    },
+    "G6/fold09": {
+      "checkpoint_sha256": "1705706e323a8c6a1dcde8e341938f52daeea84cb4bfd4cf55bee0925e66a340",
+      "rng_equal": true,
+      "prediction_equal": true,
+      "probability_equal_bitwise": false,
+      "probability_allclose_atol_1e-6_rtol_1e-6": false,
+      "probability_max_abs_difference": 0.0038529634475708008,
+      "parameter_state_bitwise_equal": false,
+      "optimizer_state_bitwise_equal": false,
+      "jsl_state_bitwise_equal": false,
+      "jsl_optimizer_bitwise_equal": false,
+      "left": {
+        "rng_sha256": "988996414b4a64bf7832e331555cd87cfaddcddbf29c33f6083f67e642c6f7a8",
+        "parameter_sha256": "d6fedaa210b243da31b5f15aeabdd17c77d6b3ec4c225bf424b4db5c698b196b",
+        "optimizer_sha256": "0c944f65992e939f6d46339b5667a4891f7c350c7f4a24b051fb7182b0955b5e",
+        "jsl_sha256": "d950b23e23f3792d05994c54aff8014ab2424dbbbf02bfcfb91b318691c6a034",
+        "jsl_optimizer_sha256": "b1c7e5613d53025f03b35dde7b076942a4a03c043eca9542dd703316ac00c8e4",
+        "prediction_sha256": "df9ad248f30eaae1d051e0c2ddf841a49e5a9e57f2c441f5fb545a6110102b8b",
+        "probability_sha256": "2c62b8c1213438cfedb7201ed3a0b9e31d2d384be944344d73fa6e8bc232577f",
+        "probability_mean": [
+          0.36332929134368896,
+          0.41644126176834106,
+          0.2202293574810028
+        ],
+        "probability_std": [
+          0.4287119507789612,
+          0.4291926324367523,
+          0.3790920376777649
+        ],
+        "prediction_counts": [
+          230,
+          238,
+          130
+        ]
+      },
+      "right": {
+        "rng_sha256": "988996414b4a64bf7832e331555cd87cfaddcddbf29c33f6083f67e642c6f7a8",
+        "parameter_sha256": "fb2f1f6c85a5f1a5e6175f9e2c7a8a2ff598d9929700a3858759b843107a9dc1",
+        "optimizer_sha256": "c4196ceaa4861d8d23617406294895a4e64b7ef0d68845de9f6fd13a5d46ea23",
+        "jsl_sha256": "f26c31b8a3fd0ed3cdc94dff8a8ec30028e50b7470c9e803030274d84d4f8499",
+        "jsl_optimizer_sha256": "c0313cd202a29f954f293a0f762feb807ded709499b68236118d8111953602bd",
+        "prediction_sha256": "df9ad248f30eaae1d051e0c2ddf841a49e5a9e57f2c441f5fb545a6110102b8b",
+        "probability_sha256": "7ed32db6e8dae8d3e7172e281fde9aa3ab0397b231833e0699a4740e0f8560a3",
+        "probability_mean": [
+          0.3633452355861664,
+          0.4164438843727112,
+          0.2202107161283493
+        ],
+        "probability_std": [
+          0.4287143051624298,
+          0.4291897416114807,
+          0.37907612323760986
+        ],
+        "prediction_counts": [
+          230,
+          238,
+          130
+        ]
+      },
+      "status": "PASS_PREDICTION_REPLAY"
+    }
+  }
+}

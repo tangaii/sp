@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "groups": {
+    "G1": {
+      "historical_to_native_training_effect": {
+        "changed": 10,
+        "corrected": 7,
+        "harmed": 2,
+        "net": 5
+      },
+      "same_checkpoint_native_to_full_jsl_effect": {
+        "changed": 0,
+        "corrected": 0,
+        "harmed": 0,
+        "net": 0
+      }
+    },
+    "G2": {
+      "historical_to_native_training_effect": {
+        "changed": 10,
+        "corrected": 8,
+        "harmed": 2,
+        "net": 6
+      },
+      "same_checkpoint_native_to_full_jsl_effect": {
+        "changed": 0,
+        "corrected": 0,
+        "harmed": 0,
+        "net": 0
+      }
+    },
+    "G3": {
+      "historical_to_native_training_effect": {
+        "changed": 6,
+        "corrected": 4,
+        "harmed": 2,
+        "net": 2
+      },
+      "same_checkpoint_native_to_full_jsl_effect": {
+        "changed": 0,
+        "corrected": 0,
+        "harmed": 0,
+        "net": 0
+      }
+    },
+    "G4": {
+      "historical_to_native_training_effect": {
+        "changed": 8,
+        "corrected": 6,
+        "harmed": 2,
+        "net": 4
+      },
+      "same_checkpoint_native_to_full_jsl_effect": {
+        "changed": 0,
+        "corrected": 0,
+        "harmed": 0,
+        "net": 0
+      }
+    },
+    "G5": {
+      "historical_to_native_training_effect": {
+        "changed": 7,
+        "corrected": 4,
+        "harmed": 3,
+        "net": 1
+      },
+      "same_checkpoint_native_to_full_jsl_effect": {
+        "changed": 0,
+        "corrected": 0,
+        "harmed": 0,
+        "net": 0
+      }
+    },
+    "G6": {
+      "historical_to_native_training_effect": {
+        "changed": 9,
+        "corrected": 6,
+        "harmed": 3,
+        "net": 3
+      },
+      "same_checkpoint_native_to_full_jsl_effect": {
+        "changed": 0,
+        "corrected": 0,
+        "harmed": 0,
+        "net": 0
+      }
+    }
+  }
+}

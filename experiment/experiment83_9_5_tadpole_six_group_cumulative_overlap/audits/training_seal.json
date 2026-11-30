@@ -1,0 +1,177 @@
+{
+  "status": "SEALED_BEFORE_TRAINING",
+  "data_identity": {
+    "status": "PASS",
+    "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "expected_data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+    "expected_split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+    "patients": 598,
+    "class_counts": [
+      209,
+      315,
+      74
+    ],
+    "input_dimensions": 365,
+    "modality_dimensions": [
+      145,
+      148,
+      3,
+      36,
+      24,
+      9
+    ],
+    "csv_row_identity": {
+      "patient_count": 6,
+      "patients": [
+        {
+          "fold": 8,
+          "csv_row_1based": 451,
+          "index_0based": 450,
+          "rid": "4229",
+          "category": "MCI",
+          "label_zero_based": 1,
+          "in_original_train": false,
+          "in_original_test": true
+        },
+        {
+          "fold": 8,
+          "csv_row_1based": 547,
+          "index_0based": 546,
+          "rid": "4756",
+          "category": "AD",
+          "label_zero_based": 2,
+          "in_original_train": false,
+          "in_original_test": true
+        },
+        {
+          "fold": 8,
+          "csv_row_1based": 583,
+          "index_0based": 582,
+          "rid": "4094",
+          "category": "AD",
+          "label_zero_based": 2,
+          "in_original_train": false,
+          "in_original_test": true
+        },
+        {
+          "fold": 9,
+          "csv_row_1based": 355,
+          "index_0based": 354,
+          "rid": "4502",
+          "category": "MCI",
+          "label_zero_based": 1,
+          "in_original_train": false,
+          "in_original_test": true
+        },
+        {
+          "fold": 9,
+          "csv_row_1based": 512,
+          "index_0based": 511,
+          "rid": "4489",
+          "category": "MCI",
+          "label_zero_based": 1,
+          "in_original_train": false,
+          "in_original_test": true
+        },
+        {
+          "fold": 9,
+          "csv_row_1based": 582,
+          "index_0based": 581,
+          "rid": "5123",
+          "category": "AD",
+          "label_zero_based": 2,
+          "in_original_train": false,
+          "in_original_test": true
+        }
+      ]
+    },
+    "folds": 10,
+    "seed": 0,
+    "validation_equals_test": true
+  },
+  "code_and_config_sha256": {
+    "code/run_e8395.py": "2c43f860694bd523acb54aec3673bc6d8f3124038640ebeb84ecc5b3f53c5fc6",
+    "code/jsl_tadpole.py": "5d07d27fb1961ed38c83e6fc5571b0fc9505601752e6561afd95a4df52f56fa5",
+    "code/historical_runner.py": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+    "code/common/fidelity_model.py": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+    "code/common/scmr_runtime.py": "1b95b35764b37ecaa83e93531f344e27d8cde64a2c6d7e2d025b1a2c67a986d5",
+    "configs/common.json": "312f0b950c66672baadc9d6f18745ff4c5138a45768e2cbf9b31fa4d378c0fb7",
+    "configs/G1.json": "fab198d255d348f58ce81f8ceffaf64417ca1a216842a21e3a328394ba1511b1",
+    "configs/G2.json": "d9b05d6e3fcd2f0ff581ef78ee38d90112e3cf8c7dbc4e7d5dbe825b66c638cb",
+    "configs/G3.json": "a5b9058f3f19cc8bbbf77c4f0ca15c15f26324591af7ade4fe21491a79061e56",
+    "configs/G4.json": "7d31f69c079b4a8fa2154093d99175f6aebdb774c21f704a19b703d8227acf7f",
+    "configs/G5.json": "0774d439ee4048ff3eba77d9494d726ba9674806b9d9def1ec81a737ae6ba6b3",
+    "configs/G6.json": "96f638cec329ed2720820c6d9defccaf758528e7abec88b1723db72ba9880980"
+  },
+  "prepared_track_sha256": {
+    "G1/fold08": "1a17828c47205445d9218dc2500da8399eac088db2fa0e54de902347ad887cfa",
+    "G1/fold09": "a87001b490faff9f4dc8adfefe0a4b73d0a83158ae6d7ebd9533a605563e5dd4",
+    "G2/fold08": "5ff287b8bdc9a3ad234bc35f1906d3ee1021e85517277393219584a55492bc6c",
+    "G2/fold09": "aa4d36f92bf7937c7762719dd6cb30fdb05bef4272cac6e41cb296a3c06adce4",
+    "G3/fold08": "2c539d87963f238828ca8e75109f866fc4dc901db0d2cd8b62b75eb32a0c09ae",
+    "G4/fold08": "57f8086f6bb9eb5bbf2d59800e5a8e82b19ca0cc08104271bb50b709400d008c",
+    "G4/fold09": "6b4ed03e0a8a9b43ab1f5ea8d35d9034cde4330f1671450493cd3ec50c5a1202",
+    "G5/fold08": "dd1b2c9486f600f5de6fed787ea0cf5e18596f09bcd8a385c700ab12e4a195e0",
+    "G6/fold08": "47de06965eb9f1e9a6a1e14a23059867d30cfd30ecb40ed03ebaec3614e6b2d1",
+    "G6/fold09": "297e30b569b95be7ac28cea8b39b1d240adb88d292279a0c773513dee901fbfb"
+  },
+  "independent_training_tracks": [
+    "G1/fold08",
+    "G1/fold09",
+    "G2/fold08",
+    "G3/fold08",
+    "G4/fold09",
+    "G5/fold08",
+    "G6/fold09"
+  ],
+  "shared_tracks": {
+    "G1/fold09=G2/fold09": {
+      "checks": {
+        "model_initialization": true,
+        "optimizer_initialization": true,
+        "python_numpy_cpu_cuda_rng": true,
+        "warmup_history_and_state": true,
+        "relation_pairs_and_targets": true,
+        "training_membership": true,
+        "jsl_legal_membership": true,
+        "residual_mask": true,
+        "spectrum": true,
+        "jsl_initialization_and_optimizer": true
+      },
+      "status": "PASS_REUSE_ALLOWED"
+    },
+    "G3/fold08=G4/fold08": {
+      "checks": {
+        "model_initialization": true,
+        "optimizer_initialization": true,
+        "python_numpy_cpu_cuda_rng": true,
+        "warmup_history_and_state": true,
+        "relation_pairs_and_targets": true,
+        "training_membership": true,
+        "jsl_legal_membership": true,
+        "residual_mask": true,
+        "spectrum": true,
+        "jsl_initialization_and_optimizer": true
+      },
+      "status": "PASS_REUSE_ALLOWED"
+    },
+    "G5/fold08=G6/fold08": {
+      "checks": {
+        "model_initialization": true,
+        "optimizer_initialization": true,
+        "python_numpy_cpu_cuda_rng": true,
+        "warmup_history_and_state": true,
+        "relation_pairs_and_targets": true,
+        "training_membership": true,
+        "jsl_legal_membership": true,
+        "residual_mask": true,
+        "spectrum": true,
+        "jsl_initialization_and_optimizer": true
+      },
+      "status": "PASS_REUSE_ALLOWED"
+    }
+  },
+  "historical_inheritance_positions": 50,
+  "worker_policy": 10
+}

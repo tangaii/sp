@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "expected_data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "expected_split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "patients": 598,
+  "class_counts": [
+    209,
+    315,
+    74
+  ],
+  "input_dimensions": 365,
+  "modality_dimensions": [
+    145,
+    148,
+    3,
+    36,
+    24,
+    9
+  ],
+  "csv_row_identity": {
+    "patient_count": 6,
+    "patients": [
+      {
+        "fold": 8,
+        "csv_row_1based": 451,
+        "index_0based": 450,
+        "rid": "4229",
+        "category": "MCI",
+        "label_zero_based": 1,
+        "in_original_train": false,
+        "in_original_test": true
+      },
+      {
+        "fold": 8,
+        "csv_row_1based": 547,
+        "index_0based": 546,
+        "rid": "4756",
+        "category": "AD",
+        "label_zero_based": 2,
+        "in_original_train": false,
+        "in_original_test": true
+      },
+      {
+        "fold": 8,
+        "csv_row_1based": 583,
+        "index_0based": 582,
+        "rid": "4094",
+        "category": "AD",
+        "label_zero_based": 2,
+        "in_original_train": false,
+        "in_original_test": true
+      },
+      {
+        "fold": 9,
+        "csv_row_1based": 355,
+        "index_0based": 354,
+        "rid": "4502",
+        "category": "MCI",
+        "label_zero_based": 1,
+        "in_original_train": false,
+        "in_original_test": true
+      },
+      {
+        "fold": 9,
+        "csv_row_1based": 512,
+        "index_0based": 511,
+        "rid": "4489",
+        "category": "MCI",
+        "label_zero_based": 1,
+        "in_original_train": false,
+        "in_original_test": true
+      },
+      {
+        "fold": 9,
+        "csv_row_1based": 582,
+        "index_0based": 581,
+        "rid": "5123",
+        "category": "AD",
+        "label_zero_based": 2,
+        "in_original_train": false,
+        "in_original_test": true
+      }
+    ]
+  },
+  "folds": 10,
+  "seed": 0,
+  "validation_equals_test": true
+}

@@ -1,0 +1,340 @@
+{
+  "status": "PASS",
+  "data_identity": "PASS",
+  "source_identity": "PASS_WITH_REMOTE_COMMIT_ACCESS_LIMITATION",
+  "group_definition": "PASS",
+  "added_patient_identity": "PASS",
+  "train_test_overlap_disclosure": "PASS_DISCLOSED_TRAIN_TEST_OVERLAP_CONTAMINATED",
+  "darg_method_fidelity": "PASS",
+  "jsl_method_fidelity": "PASS",
+  "jsl_scope_audit": "PASS",
+  "residual_mask_audit": "PASS",
+  "warmup_rng_pairing": "PASS",
+  "relation_pair_audit": "PASS",
+  "spectrum_identity": "PASS",
+  "checkpoint_replay": "PASS",
+  "latest_next_step": "PASS_PREDICTION_REPLAY",
+  "oof_coverage": "PASS_598_EACH",
+  "log_format_audit": "PASS_6_OF_6",
+  "training_seal": "PASS",
+  "result_consistency": "PASS",
+  "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+  "group_summary": {
+    "G1": {
+      "group": "G1",
+      "status": "FORMAL_OVERLAP_SENSITIVITY",
+      "ACC_mean": 0.9432203389830509,
+      "ACC_population_SD": 0.015103355075818973,
+      "AUC_original_mean": 0.9568392507381999,
+      "AUC_original_population_SD": 0.020018466602522846,
+      "AUC_probability_mean": 0.9770049048275501,
+      "AUC_probability_population_SD": 0.010559559129999051,
+      "correct_598": 564,
+      "NC_correct": 201,
+      "MCI_correct": 294,
+      "AD_correct": 69,
+      "best_epochs_by_fold": "[61, 34, 184, 55, 196, 52, 229, 189, 46, 252]",
+      "latest_epochs_by_fold": "[262, 235, 385, 256, 397, 253, 430, 390, 247, 450]",
+      "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+    },
+    "G2": {
+      "group": "G2",
+      "status": "FORMAL_OVERLAP_SENSITIVITY",
+      "ACC_mean": 0.9448870056497174,
+      "ACC_population_SD": 0.014837609276672856,
+      "AUC_original_mean": 0.9560466779976293,
+      "AUC_original_population_SD": 0.02011302841010578,
+      "AUC_probability_mean": 0.9738343351560073,
+      "AUC_probability_population_SD": 0.013092351269907354,
+      "correct_598": 565,
+      "NC_correct": 202,
+      "MCI_correct": 295,
+      "AD_correct": 68,
+      "best_epochs_by_fold": "[61, 34, 184, 55, 196, 52, 229, 94, 46, 252]",
+      "latest_epochs_by_fold": "[262, 235, 385, 256, 397, 253, 430, 295, 247, 450]",
+      "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+    },
+    "G3": {
+      "group": "G3",
+      "status": "FORMAL_OVERLAP_SENSITIVITY",
+      "ACC_mean": 0.9464689265536723,
+      "ACC_population_SD": 0.01812813353101734,
+      "AUC_original_mean": 0.960724373561697,
+      "AUC_original_population_SD": 0.020266680656704426,
+      "AUC_probability_mean": 0.9814120327551281,
+      "AUC_probability_population_SD": 0.011168563618205386,
+      "correct_598": 566,
+      "NC_correct": 203,
+      "MCI_correct": 293,
+      "AD_correct": 70,
+      "best_epochs_by_fold": "[48, 44, 99, 66, 229, 317, 76, 114, 32, 180]",
+      "latest_epochs_by_fold": "[249, 245, 300, 267, 430, 450, 277, 315, 233, 381]",
+      "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+    },
+    "G4": {
+      "group": "G4",
+      "status": "FORMAL_OVERLAP_SENSITIVITY",
+      "ACC_mean": 0.9498587570621468,
+      "ACC_population_SD": 0.01484664174937618,
+      "AUC_original_mean": 0.9629714096797007,
+      "AUC_original_population_SD": 0.01776272880555707,
+      "AUC_probability_mean": 0.9812541732594079,
+      "AUC_probability_population_SD": 0.011456665674191827,
+      "correct_598": 568,
+      "NC_correct": 204,
+      "MCI_correct": 294,
+      "AD_correct": 70,
+      "best_epochs_by_fold": "[48, 44, 99, 66, 229, 317, 76, 114, 53, 180]",
+      "latest_epochs_by_fold": "[249, 245, 300, 267, 430, 450, 277, 315, 254, 381]",
+      "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+    },
+    "G5": {
+      "group": "G5",
+      "status": "FORMAL_OVERLAP_SENSITIVITY",
+      "ACC_mean": 0.9448022598870056,
+      "ACC_population_SD": 0.01692050309363605,
+      "AUC_original_mean": 0.9592491725175305,
+      "AUC_original_population_SD": 0.01952440449711234,
+      "AUC_probability_mean": 0.9807741643557982,
+      "AUC_probability_population_SD": 0.012855285744537906,
+      "correct_598": 565,
+      "NC_correct": 202,
+      "MCI_correct": 293,
+      "AD_correct": 70,
+      "best_epochs_by_fold": "[48, 44, 99, 67, 229, 317, 76, 102, 32, 423]",
+      "latest_epochs_by_fold": "[249, 245, 300, 268, 430, 450, 277, 303, 233, 450]",
+      "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+    },
+    "G6": {
+      "group": "G6",
+      "status": "FORMAL_OVERLAP_SENSITIVITY",
+      "ACC_mean": 0.9481920903954801,
+      "ACC_population_SD": 0.01376213667589159,
+      "AUC_original_mean": 0.9614962086355344,
+      "AUC_original_population_SD": 0.017105794947938218,
+      "AUC_probability_mean": 0.9803487832852558,
+      "AUC_probability_population_SD": 0.013539011406484206,
+      "correct_598": 567,
+      "NC_correct": 203,
+      "MCI_correct": 294,
+      "AD_correct": 70,
+      "best_epochs_by_fold": "[48, 44, 99, 67, 229, 317, 76, 102, 46, 423]",
+      "latest_epochs_by_fold": "[249, 245, 300, 268, 430, 450, 277, 303, 247, 450]",
+      "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+    },
+    "H_A1": {
+      "group": "H_A1",
+      "ACC_mean": 0.9348022598870056,
+      "ACC_population_SD": 0.0189769966132588,
+      "AUC_original_mean": 0.9468617689572524,
+      "AUC_original_population_SD": 0.0242568063854598,
+      "AUC_probability_mean": 0.9654201631062532,
+      "AUC_probability_population_SD": 0.0251203681751573,
+      "correct_598": 559,
+      "NC_correct": 202,
+      "MCI_correct": 291,
+      "AD_correct": 66
+    },
+    "H_A2": {
+      "group": "H_A2",
+      "ACC_mean": 0.943135593220339,
+      "ACC_population_SD": 0.0171457757061352,
+      "AUC_original_mean": 0.9553014440008364,
+      "AUC_original_population_SD": 0.0211463532116606,
+      "AUC_probability_mean": 0.975451123582317,
+      "AUC_probability_population_SD": 0.0168130614303604,
+      "correct_598": 564,
+      "NC_correct": 203,
+      "MCI_correct": 293,
+      "AD_correct": 68
+    },
+    "H_A3": {
+      "group": "H_A3",
+      "ACC_mean": 0.943135593220339,
+      "ACC_population_SD": 0.0171457757061352,
+      "AUC_original_mean": 0.9551946063939988,
+      "AUC_original_population_SD": 0.0213894055722331,
+      "AUC_probability_mean": 0.9754642379599427,
+      "AUC_probability_population_SD": 0.0183630402266832,
+      "correct_598": 564,
+      "NC_correct": 203,
+      "MCI_correct": 293,
+      "AD_correct": 68
+    },
+    "H0": {
+      "group": "H0",
+      "ACC_mean": 0.9531073446327684,
+      "ACC_population_SD": 0.019672864798282647,
+      "AUC_original_mean": 0.9635114577694066,
+      "AUC_original_population_SD": 0.019301335502211605,
+      "AUC_probability_mean": 0.9720150127246707,
+      "AUC_probability_population_SD": 0.02309991998327506,
+      "correct_598": 570,
+      "NC_correct": 201,
+      "MCI_correct": 299,
+      "AD_correct": 70
+    }
+  },
+  "contrast_count": 17,
+  "historical_h0_metrics": [
+    {
+      "ACC": 0.9666666666666667,
+      "AUC_original": 0.9821651749717787,
+      "AUC_probability": 0.9859194897520368,
+      "correct": 58,
+      "NC_correct": 21,
+      "MCI_correct": 30,
+      "AD_correct": 7
+    },
+    {
+      "ACC": 0.9833333333333333,
+      "AUC_original": 0.9861111111111112,
+      "AUC_probability": 0.9992209757834759,
+      "correct": 59,
+      "NC_correct": 20,
+      "MCI_correct": 32,
+      "AD_correct": 7
+    },
+    {
+      "ACC": 0.95,
+      "AUC_original": 0.9671474358974358,
+      "AUC_probability": 0.9722571988196987,
+      "correct": 57,
+      "NC_correct": 20,
+      "MCI_correct": 30,
+      "AD_correct": 7
+    },
+    {
+      "ACC": 0.9333333333333333,
+      "AUC_original": 0.955516247379455,
+      "AUC_probability": 0.9558660133542208,
+      "correct": 56,
+      "NC_correct": 19,
+      "MCI_correct": 30,
+      "AD_correct": 7
+    },
+    {
+      "ACC": 0.95,
+      "AUC_original": 0.9551882195792096,
+      "AUC_probability": 0.972451032622056,
+      "correct": 57,
+      "NC_correct": 21,
+      "MCI_correct": 29,
+      "AD_correct": 7
+    },
+    {
+      "ACC": 0.9833333333333333,
+      "AUC_original": 0.9863163656267105,
+      "AUC_probability": 0.99962921764924,
+      "correct": 59,
+      "NC_correct": 20,
+      "MCI_correct": 31,
+      "AD_correct": 8
+    },
+    {
+      "ACC": 0.9666666666666667,
+      "AUC_original": 0.9766665172671846,
+      "AUC_probability": 0.9854394359399921,
+      "correct": 58,
+      "NC_correct": 20,
+      "MCI_correct": 30,
+      "AD_correct": 8
+    },
+    {
+      "ACC": 0.9333333333333333,
+      "AUC_original": 0.9235055977269547,
+      "AUC_probability": 0.9159616737133423,
+      "correct": 56,
+      "NC_correct": 20,
+      "MCI_correct": 30,
+      "AD_correct": 6
+    },
+    {
+      "ACC": 0.9322033898305084,
+      "AUC_original": 0.9433128416574936,
+      "AUC_probability": 0.9671174420749974,
+      "correct": 55,
+      "NC_correct": 21,
+      "MCI_correct": 28,
+      "AD_correct": 6
+    },
+    {
+      "ACC": 0.9322033898305084,
+      "AUC_original": 0.9591850664767332,
+      "AUC_probability": 0.9662876475376475,
+      "correct": 55,
+      "NC_correct": 19,
+      "MCI_correct": 29,
+      "AD_correct": 7
+    }
+  ],
+  "latest_next_step_runtime_note": "Prediction equality and RNG restoration are the deterministic criterion. PyTorch Adam/AdamW low bits can vary across restored allocations, so probability, parameter, optimizer, and JSL state equality are reported separately.",
+  "latest_next_step_probability_bitwise": {
+    "G1/fold08": {
+      "probability_equal_bitwise": false,
+      "max_abs_difference": 0.0005964040756225586
+    },
+    "G1/fold09": {
+      "probability_equal_bitwise": false,
+      "max_abs_difference": 0.004872322082519531
+    },
+    "G2/fold08": {
+      "probability_equal_bitwise": false,
+      "max_abs_difference": 0.000742793083190918
+    },
+    "G3/fold08": {
+      "probability_equal_bitwise": false,
+      "max_abs_difference": 0.027162909507751465
+    },
+    "G4/fold09": {
+      "probability_equal_bitwise": false,
+      "max_abs_difference": 0.0014652013778686523
+    },
+    "G5/fold08": {
+      "probability_equal_bitwise": false,
+      "max_abs_difference": 0.0018842220306396484
+    },
+    "G6/fold09": {
+      "probability_equal_bitwise": false,
+      "max_abs_difference": 0.0038529634475708008
+    }
+  },
+  "full_oof_coverage": {
+    "G1": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G2": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G3": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G4": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G5": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G6": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    }
+  }
+}

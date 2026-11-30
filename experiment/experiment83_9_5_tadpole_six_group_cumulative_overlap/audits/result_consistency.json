@@ -1,0 +1,945 @@
+{
+  "status": "PASS",
+  "oof_coverage": {
+    "G1": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G2": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G3": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G4": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G5": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    },
+    "G6": {
+      "rows": 598,
+      "unique_indices": 598,
+      "exactly_once": true,
+      "status": "PASS"
+    }
+  },
+  "summary_consistency": {
+    "G1": {
+      "oof_correct": 564,
+      "summary_correct": 564,
+      "status": "PASS"
+    },
+    "G2": {
+      "oof_correct": 565,
+      "summary_correct": 565,
+      "status": "PASS"
+    },
+    "G3": {
+      "oof_correct": 566,
+      "summary_correct": 566,
+      "status": "PASS"
+    },
+    "G4": {
+      "oof_correct": 568,
+      "summary_correct": 568,
+      "status": "PASS"
+    },
+    "G5": {
+      "oof_correct": 565,
+      "summary_correct": 565,
+      "status": "PASS"
+    },
+    "G6": {
+      "oof_correct": 567,
+      "summary_correct": 567,
+      "status": "PASS"
+    }
+  },
+  "target_patient_counts": {
+    "G1": {
+      "rows": 6,
+      "newly_added_rows": 6,
+      "newly_added_rows_jsl_supervised": 0,
+      "newly_added_rows_jsl_residual_allowed": 0,
+      "jsl_supervised_rows": 0,
+      "jsl_residual_allowed_rows": 0,
+      "native_to_full_flips": 0,
+      "status": "PASS"
+    },
+    "G2": {
+      "rows": 6,
+      "newly_added_rows": 5,
+      "newly_added_rows_jsl_supervised": 0,
+      "newly_added_rows_jsl_residual_allowed": 0,
+      "jsl_supervised_rows": 0,
+      "jsl_residual_allowed_rows": 0,
+      "native_to_full_flips": 0,
+      "status": "PASS"
+    },
+    "G3": {
+      "rows": 6,
+      "newly_added_rows": 3,
+      "newly_added_rows_jsl_supervised": 0,
+      "newly_added_rows_jsl_residual_allowed": 0,
+      "jsl_supervised_rows": 0,
+      "jsl_residual_allowed_rows": 3,
+      "native_to_full_flips": 0,
+      "status": "PASS"
+    },
+    "G4": {
+      "rows": 6,
+      "newly_added_rows": 4,
+      "newly_added_rows_jsl_supervised": 0,
+      "newly_added_rows_jsl_residual_allowed": 0,
+      "jsl_supervised_rows": 0,
+      "jsl_residual_allowed_rows": 2,
+      "native_to_full_flips": 0,
+      "status": "PASS"
+    },
+    "G5": {
+      "rows": 6,
+      "newly_added_rows": 3,
+      "newly_added_rows_jsl_supervised": 3,
+      "newly_added_rows_jsl_residual_allowed": 3,
+      "jsl_supervised_rows": 3,
+      "jsl_residual_allowed_rows": 6,
+      "native_to_full_flips": 0,
+      "status": "PASS"
+    },
+    "G6": {
+      "rows": 6,
+      "newly_added_rows": 4,
+      "newly_added_rows_jsl_supervised": 4,
+      "newly_added_rows_jsl_residual_allowed": 4,
+      "jsl_supervised_rows": 4,
+      "jsl_residual_allowed_rows": 6,
+      "native_to_full_flips": 0,
+      "status": "PASS"
+    }
+  },
+  "changed_positions": 10,
+  "historical_inheritance_positions": 50,
+  "logs": {
+    "status": "PASS",
+    "template": "/data/adodas/SPromptGL-main/result_Tadpole.txt",
+    "fields": [
+      "Counter",
+      "trn-loss-MF",
+      "trn-loss-MF",
+      "trn-loss-MF",
+      "trn-auc",
+      "acc",
+      "val-auc",
+      "acc"
+    ],
+    "metric_precision": 4,
+    "epoch_display_denominator": "/300",
+    "formal_max_epochs": 450,
+    "groups": {
+      "G1": {
+        "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/G1_result_Tadpole.txt",
+        "sha256": "2db3e7d596fa9da1ccd6cb12c3457daef63a461443d00d2a9f2ef63adc6a0964",
+        "fold_count": 10,
+        "epoch_display_denominator": 300,
+        "sources": [
+          {
+            "target_fold": 1,
+            "source": "E83.9.3-A1-fold01",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt",
+            "source_sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt",
+              "latest_sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold01.pt",
+              "prepared_sha256": "b9302fdf96fd960e125d95283008b091eeca65c249d10a698d8cf3d2ad0432aa"
+            },
+            "line_count": 263
+          },
+          {
+            "target_fold": 2,
+            "source": "E83.9.3-A1-fold02",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt",
+            "source_sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt",
+              "latest_sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold02.pt",
+              "prepared_sha256": "b764007e2ad45c595e92067bc43825331181da8b2efb5d340ea4970aa8a8c1b1"
+            },
+            "line_count": 236
+          },
+          {
+            "target_fold": 3,
+            "source": "E83.9.3-A1-fold03",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt",
+            "source_sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt",
+              "latest_sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold03.pt",
+              "prepared_sha256": "8c1703f7ac45abfd0fe4d09a9b30762fca02283e03fe97d91db5f05b1d67b14f"
+            },
+            "line_count": 386
+          },
+          {
+            "target_fold": 4,
+            "source": "E83.9.3-A1-fold04",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt",
+            "source_sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt",
+              "latest_sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold04.pt",
+              "prepared_sha256": "c38b8212cd123c05a90a8b2fd90da7757fd82713a45fdc47e71967b09c8b56e8"
+            },
+            "line_count": 257
+          },
+          {
+            "target_fold": 5,
+            "source": "E83.9.3-A1-fold05",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt",
+            "source_sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt",
+              "latest_sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold05.pt",
+              "prepared_sha256": "209befedef55a992b6e9e4158d1f4b563db710e297b04c9de57a215eec050515"
+            },
+            "line_count": 398
+          },
+          {
+            "target_fold": 6,
+            "source": "E83.9.3-A1-fold06",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt",
+            "source_sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt",
+              "latest_sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold06.pt",
+              "prepared_sha256": "f83880264a44192baba8fbea568b1ab61a11191a4b7f9587d9f11e665979333c"
+            },
+            "line_count": 254
+          },
+          {
+            "target_fold": 7,
+            "source": "E83.9.3-A1-fold07",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt",
+            "source_sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt",
+              "latest_sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold07.pt",
+              "prepared_sha256": "deb107cec318cc082c17f6bb06b443390195865d89c89c9ad46afb241c91fe36"
+            },
+            "line_count": 431
+          },
+          {
+            "target_fold": 8,
+            "source": "G1-fold08",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G1_fold08_result_Tadpole.txt",
+            "source_sha256": "ccde188fa7c5f86b9bb2d0428f4d10c2ac2161ac2ccc183d583f6281264c62c8",
+            "checkpoint_log_source": null,
+            "line_count": 391
+          },
+          {
+            "target_fold": 9,
+            "source": "G1-fold09",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G1_fold09_result_Tadpole.txt",
+            "source_sha256": "52d91a989cd9d6314481b3549cbf7f74283d931c4435d8c6b81722fc30a48ad1",
+            "checkpoint_log_source": null,
+            "line_count": 248
+          },
+          {
+            "target_fold": 10,
+            "source": "E83.9.3-A1-fold10",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt",
+            "source_sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt",
+              "latest_sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold10.pt",
+              "prepared_sha256": "75eb5663750ec5d1ef43e6d9a1a47cf416c1909630c74c79411a27c8cc9a5eb5"
+            },
+            "line_count": 451
+          }
+        ],
+        "status": "PASS"
+      },
+      "G2": {
+        "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/G2_result_Tadpole.txt",
+        "sha256": "101bc0d2286caecde6e539bcb4bf10ff62ecea63f812e5ce709e1b04eff65d97",
+        "fold_count": 10,
+        "epoch_display_denominator": 300,
+        "sources": [
+          {
+            "target_fold": 1,
+            "source": "E83.9.3-A1-fold01",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt",
+            "source_sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold01.pt",
+              "latest_sha256": "0f74b725523ee3828b69b76535dd6ac959339f1b6d576476ed2be77699c73037",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold01.pt",
+              "prepared_sha256": "b9302fdf96fd960e125d95283008b091eeca65c249d10a698d8cf3d2ad0432aa"
+            },
+            "line_count": 263
+          },
+          {
+            "target_fold": 2,
+            "source": "E83.9.3-A1-fold02",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt",
+            "source_sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold02.pt",
+              "latest_sha256": "4237d6062a209319a54e1da30a7000836bf109b0903b5bef0f729207db2273ce",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold02.pt",
+              "prepared_sha256": "b764007e2ad45c595e92067bc43825331181da8b2efb5d340ea4970aa8a8c1b1"
+            },
+            "line_count": 236
+          },
+          {
+            "target_fold": 3,
+            "source": "E83.9.3-A1-fold03",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt",
+            "source_sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold03.pt",
+              "latest_sha256": "5674c9a1e2833c18f8e155a51fa9c421aa4f88999d9aecd7b1c882e2feb62c6d",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold03.pt",
+              "prepared_sha256": "8c1703f7ac45abfd0fe4d09a9b30762fca02283e03fe97d91db5f05b1d67b14f"
+            },
+            "line_count": 386
+          },
+          {
+            "target_fold": 4,
+            "source": "E83.9.3-A1-fold04",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt",
+            "source_sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold04.pt",
+              "latest_sha256": "53ec8913a2dcaad763f8065cfad895ce35126e293116f541cb022fcba75a0608",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold04.pt",
+              "prepared_sha256": "c38b8212cd123c05a90a8b2fd90da7757fd82713a45fdc47e71967b09c8b56e8"
+            },
+            "line_count": 257
+          },
+          {
+            "target_fold": 5,
+            "source": "E83.9.3-A1-fold05",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt",
+            "source_sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold05.pt",
+              "latest_sha256": "4094aaaebcf3330d2784146e27d579d5b8ddb8ab54c3b97ca5f60f1178d85248",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold05.pt",
+              "prepared_sha256": "209befedef55a992b6e9e4158d1f4b563db710e297b04c9de57a215eec050515"
+            },
+            "line_count": 398
+          },
+          {
+            "target_fold": 6,
+            "source": "E83.9.3-A1-fold06",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt",
+            "source_sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold06.pt",
+              "latest_sha256": "5afff669dc1c7377ab8fd67f8b0e5873d96d8ae2c9cc591f896193e8ffb5d325",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold06.pt",
+              "prepared_sha256": "f83880264a44192baba8fbea568b1ab61a11191a4b7f9587d9f11e665979333c"
+            },
+            "line_count": 254
+          },
+          {
+            "target_fold": 7,
+            "source": "E83.9.3-A1-fold07",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt",
+            "source_sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold07.pt",
+              "latest_sha256": "5d501c404522af37d9126947c02c9d9c0d54f471d85089c5aad68888859d9cf5",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold07.pt",
+              "prepared_sha256": "deb107cec318cc082c17f6bb06b443390195865d89c89c9ad46afb241c91fe36"
+            },
+            "line_count": 431
+          },
+          {
+            "target_fold": 8,
+            "source": "G2-fold08",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G2_fold08_result_Tadpole.txt",
+            "source_sha256": "8aad4aced989a123ddbfa83fb94b476fbb5fe6107aa633b95e68f883207adbc0",
+            "checkpoint_log_source": null,
+            "line_count": 296
+          },
+          {
+            "target_fold": 9,
+            "source": "G1-fold09",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G1_fold09_result_Tadpole.txt",
+            "source_sha256": "52d91a989cd9d6314481b3549cbf7f74283d931c4435d8c6b81722fc30a48ad1",
+            "checkpoint_log_source": null,
+            "line_count": 248
+          },
+          {
+            "target_fold": 10,
+            "source": "E83.9.3-A1-fold10",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt",
+            "source_sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/latest_checkpoints/fold10.pt",
+              "latest_sha256": "4674e78d77ec6c79686d27551f03bd15a9692c261505484636ff3501f38cdc72",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A1/prepared/fold10.pt",
+              "prepared_sha256": "75eb5663750ec5d1ef43e6d9a1a47cf416c1909630c74c79411a27c8cc9a5eb5"
+            },
+            "line_count": 451
+          }
+        ],
+        "status": "PASS"
+      },
+      "G3": {
+        "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/G3_result_Tadpole.txt",
+        "sha256": "52ca59c0af30b6329613572bc9c14f31ed3f735f6177b4959863a9c8bc5ad34a",
+        "fold_count": 10,
+        "epoch_display_denominator": 300,
+        "sources": [
+          {
+            "target_fold": 1,
+            "source": "E83.9.3-A2-fold01",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt",
+            "source_sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt",
+              "latest_sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold01.pt",
+              "prepared_sha256": "66df399bc84c1adae5b1d0caf275f62d69391212b39955efa9db07317754d114"
+            },
+            "line_count": 250
+          },
+          {
+            "target_fold": 2,
+            "source": "E83.9.3-A2-fold02",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt",
+            "source_sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt",
+              "latest_sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold02.pt",
+              "prepared_sha256": "4f6294d64847f21e5018f16ee1775fb29d0662bcd8e715ead29c30754a6183f8"
+            },
+            "line_count": 246
+          },
+          {
+            "target_fold": 3,
+            "source": "E83.9.3-A2-fold03",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt",
+            "source_sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt",
+              "latest_sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold03.pt",
+              "prepared_sha256": "f043636cd6edc7bf2243e97593fba77f4ba362dc435d2979a4c6d5a3b74da8a7"
+            },
+            "line_count": 301
+          },
+          {
+            "target_fold": 4,
+            "source": "E83.9.3-A2-fold04",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt",
+            "source_sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt",
+              "latest_sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold04.pt",
+              "prepared_sha256": "c8f5a7a714ebd68a1eb8a6d16f02ecd18bfcb368798eeae098e2ebb50c9e5254"
+            },
+            "line_count": 268
+          },
+          {
+            "target_fold": 5,
+            "source": "E83.9.3-A2-fold05",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt",
+            "source_sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt",
+              "latest_sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold05.pt",
+              "prepared_sha256": "95e0f7211659ce2ee9f965922de603b3e27dead84428959f512d58a85bf4ab61"
+            },
+            "line_count": 431
+          },
+          {
+            "target_fold": 6,
+            "source": "E83.9.3-A2-fold06",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt",
+            "source_sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt",
+              "latest_sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold06.pt",
+              "prepared_sha256": "e318a926275e68d24f284d0f543498669a9b275c4dd3b61d116b6791e9483fc5"
+            },
+            "line_count": 451
+          },
+          {
+            "target_fold": 7,
+            "source": "E83.9.3-A2-fold07",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt",
+            "source_sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt",
+              "latest_sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold07.pt",
+              "prepared_sha256": "b7e1eb1ae9f5433d9d662fd6cf1c05157d6f3b2a637235bf7425223582c4ec6c"
+            },
+            "line_count": 278
+          },
+          {
+            "target_fold": 8,
+            "source": "G3-fold08",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G3_fold08_result_Tadpole.txt",
+            "source_sha256": "006ef4d7818fa8953c80bc823b4ef5671559ca75f5f6899051c45ec970037752",
+            "checkpoint_log_source": null,
+            "line_count": 316
+          },
+          {
+            "target_fold": 9,
+            "source": "E83.9.3-A2-fold09",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold09.pt",
+            "source_sha256": "888ec06e672b218fe78b09511a8a58966084173be7ad6144efdd368980ce9db8",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold09.pt",
+              "latest_sha256": "888ec06e672b218fe78b09511a8a58966084173be7ad6144efdd368980ce9db8",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold09.pt",
+              "prepared_sha256": "fdb5cafb701cb11d3f12a2760180f5f227725cb478d679876270e9e434141e58"
+            },
+            "line_count": 234
+          },
+          {
+            "target_fold": 10,
+            "source": "E83.9.3-A2-fold10",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt",
+            "source_sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt",
+              "latest_sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold10.pt",
+              "prepared_sha256": "67caa04bde189af3ecafa0891c09140d59fd1833cd58a0381df768ce481c2291"
+            },
+            "line_count": 382
+          }
+        ],
+        "status": "PASS"
+      },
+      "G4": {
+        "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/G4_result_Tadpole.txt",
+        "sha256": "fab0ad46d4cbc3ccff495b1192d4c8626af66a5f6f03a81d9f32c6c3ab4b47cd",
+        "fold_count": 10,
+        "epoch_display_denominator": 300,
+        "sources": [
+          {
+            "target_fold": 1,
+            "source": "E83.9.3-A2-fold01",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt",
+            "source_sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold01.pt",
+              "latest_sha256": "6ff32debd54a38cddbb429116e8c9a8b8f8c35f6803190b3c3a5e55af7923c90",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold01.pt",
+              "prepared_sha256": "66df399bc84c1adae5b1d0caf275f62d69391212b39955efa9db07317754d114"
+            },
+            "line_count": 250
+          },
+          {
+            "target_fold": 2,
+            "source": "E83.9.3-A2-fold02",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt",
+            "source_sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold02.pt",
+              "latest_sha256": "5019f6c43875bfeaa592a005bb4545be1f1ce48c02687bf215750e2c618f2ebd",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold02.pt",
+              "prepared_sha256": "4f6294d64847f21e5018f16ee1775fb29d0662bcd8e715ead29c30754a6183f8"
+            },
+            "line_count": 246
+          },
+          {
+            "target_fold": 3,
+            "source": "E83.9.3-A2-fold03",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt",
+            "source_sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold03.pt",
+              "latest_sha256": "7a9824ec10255181633cbf1673d1f334c53a6f23542cb93e33a3ab338e8871c9",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold03.pt",
+              "prepared_sha256": "f043636cd6edc7bf2243e97593fba77f4ba362dc435d2979a4c6d5a3b74da8a7"
+            },
+            "line_count": 301
+          },
+          {
+            "target_fold": 4,
+            "source": "E83.9.3-A2-fold04",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt",
+            "source_sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold04.pt",
+              "latest_sha256": "7fa0a349a69d23c6e2848fd0b022cabdf2cd909b06b7b3db70a26b548b6d3437",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold04.pt",
+              "prepared_sha256": "c8f5a7a714ebd68a1eb8a6d16f02ecd18bfcb368798eeae098e2ebb50c9e5254"
+            },
+            "line_count": 268
+          },
+          {
+            "target_fold": 5,
+            "source": "E83.9.3-A2-fold05",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt",
+            "source_sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold05.pt",
+              "latest_sha256": "1a9c60431fb0e623be196a903a18fd6cfa16f87e894180332a3377b210002e8f",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold05.pt",
+              "prepared_sha256": "95e0f7211659ce2ee9f965922de603b3e27dead84428959f512d58a85bf4ab61"
+            },
+            "line_count": 431
+          },
+          {
+            "target_fold": 6,
+            "source": "E83.9.3-A2-fold06",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt",
+            "source_sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold06.pt",
+              "latest_sha256": "b5433f6e0f985f6a2f683ccfc926a671c1d46c3f4308df6a4bf4ff66529649b1",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold06.pt",
+              "prepared_sha256": "e318a926275e68d24f284d0f543498669a9b275c4dd3b61d116b6791e9483fc5"
+            },
+            "line_count": 451
+          },
+          {
+            "target_fold": 7,
+            "source": "E83.9.3-A2-fold07",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt",
+            "source_sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold07.pt",
+              "latest_sha256": "2a8e101c90f6239f2c387119ca073ce070c9122e713a6766f89ea61a0cf04215",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold07.pt",
+              "prepared_sha256": "b7e1eb1ae9f5433d9d662fd6cf1c05157d6f3b2a637235bf7425223582c4ec6c"
+            },
+            "line_count": 278
+          },
+          {
+            "target_fold": 8,
+            "source": "G3-fold08",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G3_fold08_result_Tadpole.txt",
+            "source_sha256": "006ef4d7818fa8953c80bc823b4ef5671559ca75f5f6899051c45ec970037752",
+            "checkpoint_log_source": null,
+            "line_count": 316
+          },
+          {
+            "target_fold": 9,
+            "source": "G4-fold09",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G4_fold09_result_Tadpole.txt",
+            "source_sha256": "d70778f80dba0208d54ee533e7eea837e08e5e34106a16972ef1b8e8fdb7e5eb",
+            "checkpoint_log_source": null,
+            "line_count": 255
+          },
+          {
+            "target_fold": 10,
+            "source": "E83.9.3-A2-fold10",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt",
+            "source_sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/latest_checkpoints/fold10.pt",
+              "latest_sha256": "1fb4bc9c6995a5163a6cc429c0f7fc722b3064619f7cbad62839816bc9988001",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A2/prepared/fold10.pt",
+              "prepared_sha256": "67caa04bde189af3ecafa0891c09140d59fd1833cd58a0381df768ce481c2291"
+            },
+            "line_count": 382
+          }
+        ],
+        "status": "PASS"
+      },
+      "G5": {
+        "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/G5_result_Tadpole.txt",
+        "sha256": "95580d9136eac227d4110b36dcf20879924193bce39ecf595e1d8c3432404ec1",
+        "fold_count": 10,
+        "epoch_display_denominator": 300,
+        "sources": [
+          {
+            "target_fold": 1,
+            "source": "E83.9.3-A3-fold01",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt",
+            "source_sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt",
+              "latest_sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold01.pt",
+              "prepared_sha256": "c331c708b4f2d14c2d37312b0b319a20132ed126f4e7704504b4844967372995"
+            },
+            "line_count": 250
+          },
+          {
+            "target_fold": 2,
+            "source": "E83.9.3-A3-fold02",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt",
+            "source_sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt",
+              "latest_sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold02.pt",
+              "prepared_sha256": "3e52c658197244a6ac3c6356201f83f2fe8c741f8ab7704bc416dc2c9d17c0c6"
+            },
+            "line_count": 246
+          },
+          {
+            "target_fold": 3,
+            "source": "E83.9.3-A3-fold03",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt",
+            "source_sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt",
+              "latest_sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold03.pt",
+              "prepared_sha256": "7e09fbb977665041a7c9e36a9d2e4ddc8bec9f77426df57cfd316a099ce309cf"
+            },
+            "line_count": 301
+          },
+          {
+            "target_fold": 4,
+            "source": "E83.9.3-A3-fold04",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt",
+            "source_sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt",
+              "latest_sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold04.pt",
+              "prepared_sha256": "194960fecfbe8847bfbfa62186527fb4d658d45ae919f6301080d2e58a05e841"
+            },
+            "line_count": 269
+          },
+          {
+            "target_fold": 5,
+            "source": "E83.9.3-A3-fold05",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt",
+            "source_sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt",
+              "latest_sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold05.pt",
+              "prepared_sha256": "900ffd871c52e74afbedd4fd5aa5454f1bda1ef1a3380f5ef3f38fa751f2c32d"
+            },
+            "line_count": 431
+          },
+          {
+            "target_fold": 6,
+            "source": "E83.9.3-A3-fold06",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt",
+            "source_sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt",
+              "latest_sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold06.pt",
+              "prepared_sha256": "0dc1567da10f7375d40f2736b1aa40704dfd11ab33cf19d7ceac75eaeda06e14"
+            },
+            "line_count": 451
+          },
+          {
+            "target_fold": 7,
+            "source": "E83.9.3-A3-fold07",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt",
+            "source_sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt",
+              "latest_sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold07.pt",
+              "prepared_sha256": "96b74ab6fb6911d64115c36d51f972b2a4de62926400f454e63c0ed0fd5dc880"
+            },
+            "line_count": 278
+          },
+          {
+            "target_fold": 8,
+            "source": "G5-fold08",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G5_fold08_result_Tadpole.txt",
+            "source_sha256": "fdefcfbfe0cf19769233b2680431df1b7214e6471a5bff168d5169f6b61c64fa",
+            "checkpoint_log_source": null,
+            "line_count": 304
+          },
+          {
+            "target_fold": 9,
+            "source": "E83.9.3-A3-fold09",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold09.pt",
+            "source_sha256": "bd1e667f0a7b30f0efb53427f90ac22c62f98da1dd458cd4e9371288bf44434f",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold09.pt",
+              "latest_sha256": "bd1e667f0a7b30f0efb53427f90ac22c62f98da1dd458cd4e9371288bf44434f",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold09.pt",
+              "prepared_sha256": "f3d8d51cadfdfddb4ea647e3f7683b5745f751da417d19aeae59be462215088e"
+            },
+            "line_count": 234
+          },
+          {
+            "target_fold": 10,
+            "source": "E83.9.3-A3-fold10",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt",
+            "source_sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt",
+              "latest_sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold10.pt",
+              "prepared_sha256": "414aa1caecdc1648179368520dd25a512f8eddee811aeaf491a82b28bce6ab35"
+            },
+            "line_count": 451
+          }
+        ],
+        "status": "PASS"
+      },
+      "G6": {
+        "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/G6_result_Tadpole.txt",
+        "sha256": "6efc6d63ea6c49d82acd216433a6ec5786db5ec92eca8f4fcc6ab61bf1641fe2",
+        "fold_count": 10,
+        "epoch_display_denominator": 300,
+        "sources": [
+          {
+            "target_fold": 1,
+            "source": "E83.9.3-A3-fold01",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt",
+            "source_sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold01.pt",
+              "latest_sha256": "4deebd594467fbaf0863e0ed9eb3f2f724b70818eba9b60af48d5ad82a24faec",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold01.pt",
+              "prepared_sha256": "c331c708b4f2d14c2d37312b0b319a20132ed126f4e7704504b4844967372995"
+            },
+            "line_count": 250
+          },
+          {
+            "target_fold": 2,
+            "source": "E83.9.3-A3-fold02",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt",
+            "source_sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold02.pt",
+              "latest_sha256": "292c52acb21eee8bc1e231be2dad609e00665f0530ba2ac973dab968dbc440a1",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold02.pt",
+              "prepared_sha256": "3e52c658197244a6ac3c6356201f83f2fe8c741f8ab7704bc416dc2c9d17c0c6"
+            },
+            "line_count": 246
+          },
+          {
+            "target_fold": 3,
+            "source": "E83.9.3-A3-fold03",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt",
+            "source_sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold03.pt",
+              "latest_sha256": "2121fccba9a6bb69bb40bb0bcbc26f90cfbc18dd994dadd91bd6b830c6d2d84d",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold03.pt",
+              "prepared_sha256": "7e09fbb977665041a7c9e36a9d2e4ddc8bec9f77426df57cfd316a099ce309cf"
+            },
+            "line_count": 301
+          },
+          {
+            "target_fold": 4,
+            "source": "E83.9.3-A3-fold04",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt",
+            "source_sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold04.pt",
+              "latest_sha256": "71ffb1a66d159cf7abe742b27eb48b9f2014d0774062ec971c829f76e466ccad",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold04.pt",
+              "prepared_sha256": "194960fecfbe8847bfbfa62186527fb4d658d45ae919f6301080d2e58a05e841"
+            },
+            "line_count": 269
+          },
+          {
+            "target_fold": 5,
+            "source": "E83.9.3-A3-fold05",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt",
+            "source_sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold05.pt",
+              "latest_sha256": "f2c29e889efa723b304eac5b9b57f5f42c6aa82314a35066f8f321ab2f4243b2",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold05.pt",
+              "prepared_sha256": "900ffd871c52e74afbedd4fd5aa5454f1bda1ef1a3380f5ef3f38fa751f2c32d"
+            },
+            "line_count": 431
+          },
+          {
+            "target_fold": 6,
+            "source": "E83.9.3-A3-fold06",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt",
+            "source_sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold06.pt",
+              "latest_sha256": "b84312010cda0b9ebab8322604dbd9fd3250ee6d90859540dcae2265f4bf6805",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold06.pt",
+              "prepared_sha256": "0dc1567da10f7375d40f2736b1aa40704dfd11ab33cf19d7ceac75eaeda06e14"
+            },
+            "line_count": 451
+          },
+          {
+            "target_fold": 7,
+            "source": "E83.9.3-A3-fold07",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt",
+            "source_sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold07.pt",
+              "latest_sha256": "ffe0c95fa038388a4217af1eb468cae3050d989f18f53dcef1736f6cb8b1cc10",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold07.pt",
+              "prepared_sha256": "96b74ab6fb6911d64115c36d51f972b2a4de62926400f454e63c0ed0fd5dc880"
+            },
+            "line_count": 278
+          },
+          {
+            "target_fold": 8,
+            "source": "G5-fold08",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G5_fold08_result_Tadpole.txt",
+            "source_sha256": "fdefcfbfe0cf19769233b2680431df1b7214e6471a5bff168d5169f6b61c64fa",
+            "checkpoint_log_source": null,
+            "line_count": 304
+          },
+          {
+            "target_fold": 9,
+            "source": "G6-fold09",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/logs/raw/G6_fold09_result_Tadpole.txt",
+            "source_sha256": "abdf18392b431f04c5c76bf1d63b10fe412a608fe51499896221f195c59754ea",
+            "checkpoint_log_source": null,
+            "line_count": 248
+          },
+          {
+            "target_fold": 10,
+            "source": "E83.9.3-A3-fold10",
+            "source_path": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt",
+            "source_sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+            "checkpoint_log_source": {
+              "latest_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/latest_checkpoints/fold10.pt",
+              "latest_sha256": "8d7bb778df4f2e6e2be89b4e3b6ff8d3a9b54ef59594d9950482357917ed781b",
+              "prepared_checkpoint": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation/groups/A3/prepared/fold10.pt",
+              "prepared_sha256": "414aa1caecdc1648179368520dd25a512f8eddee811aeaf491a82b28bce6ab35"
+            },
+            "line_count": 451
+          }
+        ],
+        "status": "PASS"
+      }
+    }
+  },
+  "latest_next_step": "PASS_PREDICTION_REPLAY",
+  "relation_tracks": 10,
+  "spectrum_tracks": 10,
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+}

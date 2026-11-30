@@ -1,0 +1,52 @@
+{
+  "experiment": "Experiment 83.9.3",
+  "local_repository": {
+    "path": "/data/adodas/SPromptGL-main",
+    "git_commit": "c7e2edbb8c56bdfc416b708da0ec6d743b0ed7d4",
+    "historical_e8391_source_commit": "fdf09ac",
+    "historical_e8392_commit": "61116684"
+  },
+  "paper": {
+    "url": "https://papers.miccai.org/miccai-2025/paper/5129_paper.pdf",
+    "access": "initial local request timed out; subsequent hosted read confirmed the paper URL, while executable checks remained anchored to archived code and local result_Tadpole.txt"
+  },
+  "author_code": {
+    "url": "https://github.com/wanxixi11/SPromptGL",
+    "local_result_log": "result_Tadpole.txt"
+  },
+  "tadpole_history": {
+    "url": "https://github.com/tangaii/sp",
+    "commit": "61116684",
+    "directory": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap",
+    "entry": "code/historical_runner.py",
+    "base_source": "E83.8.5.2-S02 warmup plus E83.9.1 inherited checkpoints"
+  },
+  "abide_darg": {
+    "url": "https://github.com/tangaii/SPromptGL",
+    "archive": "sources/abide_jsl",
+    "source_files": {
+      "config.json": "c16f7cc7029824a47436a82303147800a37fcb05a1e29ffcdc08ee3a5f538173",
+      "code/jsl_model.py": "d884773405203262295384bfc2c26a7f7cfbfbce30cc612cc1079d102c1f7642",
+      "code/jsl_runtime.py": "b9ed43cc7794172b4570ed6830f8c059fffa300904d96a55ecbf2e3408f50cc8",
+      "code/history_base/common/spectral.py": "eb5ba30752516d5d8d8a664b2947cda592f7b365ca4ce6bd55e08bf6ef10aded",
+      "README.md": "90026dc4236cad07fe12562743034474293c34951547fb8106b22f4aaf345e3a",
+      "report.md": "6917871d61724783cb78194bdd778c86555c0b9faa2e97fccbc0f522a2743f9a"
+    }
+  },
+  "runtime_source": {
+    "darg": "code/common/fidelity_model.py and code/common/scmr_runtime.py copied from E83.9.2 source closure",
+    "jsl": "code/jsl_tadpole.py is a three-class TADPOLE adaptation of the archived ABIDE functions",
+    "adaptations": [
+      "CAM240 with 16 spectral and 224 complement dimensions",
+      "native detached Top-2 route for NC/MCI/AD",
+      "three-class class-balanced loss",
+      "fold legal membership and residual mask"
+    ]
+  },
+  "dependencies": {
+    "python": "3.12",
+    "torch": "runtime installed version recorded in final audit",
+    "numpy": "runtime installed version recorded in final audit",
+    "scikit_learn": "runtime installed version recorded in final audit"
+  }
+}

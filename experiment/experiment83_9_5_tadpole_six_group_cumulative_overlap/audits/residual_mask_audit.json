@@ -1,0 +1,812 @@
+{
+  "status": "PASS",
+  "experiment": "Experiment 83.9.5",
+  "tracks": {
+    "G1/fold01": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold02": {
+      "method_group": "A1",
+      "added_idx": [
+        339,
+        456,
+        509
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold03": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold04": {
+      "method_group": "A1",
+      "added_idx": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold05": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold06": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold07": {
+      "method_group": "A1",
+      "added_idx": [
+        254,
+        341,
+        444,
+        448,
+        541,
+        542
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold08": {
+      "method_group": "A1",
+      "added_idx": [
+        450,
+        546,
+        582
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold09": {
+      "method_group": "A1",
+      "added_idx": [
+        354,
+        511,
+        581
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G1/fold10": {
+      "method_group": "A1",
+      "added_idx": [
+        309,
+        365,
+        558,
+        573
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold01": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold02": {
+      "method_group": "A1",
+      "added_idx": [
+        339,
+        456,
+        509
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold03": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold04": {
+      "method_group": "A1",
+      "added_idx": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold05": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold06": {
+      "method_group": "A1",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold07": {
+      "method_group": "A1",
+      "added_idx": [
+        254,
+        341,
+        444,
+        448,
+        541,
+        542
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold08": {
+      "method_group": "A1",
+      "added_idx": [
+        450,
+        546
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold09": {
+      "method_group": "A1",
+      "added_idx": [
+        354,
+        511,
+        581
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G2/fold10": {
+      "method_group": "A1",
+      "added_idx": [
+        309,
+        365,
+        558,
+        573
+      ],
+      "added_residual_allowed": [],
+      "expected_behavior": "no_jsl",
+      "mask_true_count": 0,
+      "mask_false_count": 598,
+      "status": "PASS"
+    },
+    "G3/fold01": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G3/fold02": {
+      "method_group": "A2",
+      "added_idx": [
+        339,
+        456,
+        509
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 595,
+      "mask_false_count": 3,
+      "status": "PASS"
+    },
+    "G3/fold03": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G3/fold04": {
+      "method_group": "A2",
+      "added_idx": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 594,
+      "mask_false_count": 4,
+      "status": "PASS"
+    },
+    "G3/fold05": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G3/fold06": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G3/fold07": {
+      "method_group": "A2",
+      "added_idx": [
+        254,
+        341,
+        444,
+        448,
+        541,
+        542
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 592,
+      "mask_false_count": 6,
+      "status": "PASS"
+    },
+    "G3/fold08": {
+      "method_group": "A2",
+      "added_idx": [
+        450,
+        546,
+        582
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 595,
+      "mask_false_count": 3,
+      "status": "PASS"
+    },
+    "G3/fold09": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G3/fold10": {
+      "method_group": "A2",
+      "added_idx": [
+        309,
+        365,
+        558,
+        573
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 594,
+      "mask_false_count": 4,
+      "status": "PASS"
+    },
+    "G4/fold01": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G4/fold02": {
+      "method_group": "A2",
+      "added_idx": [
+        339,
+        456,
+        509
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 595,
+      "mask_false_count": 3,
+      "status": "PASS"
+    },
+    "G4/fold03": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G4/fold04": {
+      "method_group": "A2",
+      "added_idx": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 594,
+      "mask_false_count": 4,
+      "status": "PASS"
+    },
+    "G4/fold05": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G4/fold06": {
+      "method_group": "A2",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G4/fold07": {
+      "method_group": "A2",
+      "added_idx": [
+        254,
+        341,
+        444,
+        448,
+        541,
+        542
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 592,
+      "mask_false_count": 6,
+      "status": "PASS"
+    },
+    "G4/fold08": {
+      "method_group": "A2",
+      "added_idx": [
+        450,
+        546,
+        582
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 595,
+      "mask_false_count": 3,
+      "status": "PASS"
+    },
+    "G4/fold09": {
+      "method_group": "A2",
+      "added_idx": [
+        354
+      ],
+      "added_residual_allowed": [
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 597,
+      "mask_false_count": 1,
+      "status": "PASS"
+    },
+    "G4/fold10": {
+      "method_group": "A2",
+      "added_idx": [
+        309,
+        365,
+        558,
+        573
+      ],
+      "added_residual_allowed": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected_behavior": "new_additions_zero_historical_scope_preserved",
+      "mask_true_count": 594,
+      "mask_false_count": 4,
+      "status": "PASS"
+    },
+    "G5/fold01": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold02": {
+      "method_group": "A3",
+      "added_idx": [
+        339,
+        456,
+        509
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold03": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold04": {
+      "method_group": "A3",
+      "added_idx": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold05": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold06": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold07": {
+      "method_group": "A3",
+      "added_idx": [
+        254,
+        341,
+        444,
+        448,
+        541,
+        542
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold08": {
+      "method_group": "A3",
+      "added_idx": [
+        450,
+        546,
+        582
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold09": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G5/fold10": {
+      "method_group": "A3",
+      "added_idx": [
+        309,
+        365,
+        558,
+        573
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold01": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold02": {
+      "method_group": "A3",
+      "added_idx": [
+        339,
+        456,
+        509
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold03": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold04": {
+      "method_group": "A3",
+      "added_idx": [
+        269,
+        323,
+        356,
+        557
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold05": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold06": {
+      "method_group": "A3",
+      "added_idx": [],
+      "added_residual_allowed": [],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold07": {
+      "method_group": "A3",
+      "added_idx": [
+        254,
+        341,
+        444,
+        448,
+        541,
+        542
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold08": {
+      "method_group": "A3",
+      "added_idx": [
+        450,
+        546,
+        582
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold09": {
+      "method_group": "A3",
+      "added_idx": [
+        354
+      ],
+      "added_residual_allowed": [
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    },
+    "G6/fold10": {
+      "method_group": "A3",
+      "added_idx": [
+        309,
+        365,
+        558,
+        573
+      ],
+      "added_residual_allowed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected_behavior": "new_additions_open",
+      "mask_true_count": 598,
+      "mask_false_count": 0,
+      "status": "PASS"
+    }
+  },
+  "note": "For inherited A2/A3 folds, the E83.9.3 historical mask is retained. New additions are checked separately."
+}

@@ -1,0 +1,198 @@
+{
+  "experiment": "Experiment 83.9.5",
+  "title": "TADPOLE Six-Group E83.9.3 Cumulative Overlap Experiment",
+  "status": "FORMAL_FROZEN",
+  "authoritative_root": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap",
+  "data": {
+    "patients": 598,
+    "class_counts": {
+      "NC": 209,
+      "MCI": 315,
+      "AD": 74
+    },
+    "modal_dims": [
+      145,
+      148,
+      3,
+      36,
+      24,
+      9
+    ],
+    "input_dim": 365,
+    "cam_output_dim": 240,
+    "sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+  },
+  "cv": {
+    "n_splits": 10,
+    "shuffle": true,
+    "random_state": 10,
+    "seed": 0,
+    "val_idx_equals_test_idx": true
+  },
+  "training": {
+    "max_epochs": 450,
+    "early_stop_wait_gt": 200,
+    "warmup_epochs": 10,
+    "best_rule": "first strict val=test ACC improvement",
+    "rfe_all_data": true,
+    "mean_imputation": true,
+    "cv_before_standard_scaler": true,
+    "transductive_graph": true
+  },
+  "darg": {
+    "anchor_index": 4,
+    "gate_initialization": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "target_gate_after_epoch10": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.99,
+      0.1
+    ],
+    "gate_scales": [
+      0.01,
+      0.01,
+      0.01,
+      0.01,
+      0.01,
+      0.01
+    ],
+    "direct_scale": 0.02,
+    "grl": 0.03,
+    "relation_bce": 0.05,
+    "conditional_adversarial": 0.01,
+    "preservation": 0.01,
+    "paper_aloss": 0.01,
+    "dpsl": false
+  },
+  "jsl": {
+    "source": "E83.9.3 original jsl_tadpole.py",
+    "cam_dim": 240,
+    "spectral_in": 16,
+    "spectral_out": 224,
+    "pca_directions": 8,
+    "disease_covariance_directions": 8,
+    "spectrum_fit_membership": "original legal train members",
+    "controller_width": [
+      32,
+      24
+    ],
+    "ridge": 0.0001,
+    "shift_cap": 0.75,
+    "residual_cap": 0.08,
+    "shared_gradient_cap": 0.001,
+    "adamw": {
+      "lr": 0.0005,
+      "weight_decay": 0.01
+    },
+    "route": "original Top-2, no true labels"
+  },
+  "groups": {
+    "G1": {
+      "method": "DARG-only",
+      "jsl_enabled": false,
+      "jsl_legal_membership": "none",
+      "jsl_added_residual_mask": "none",
+      "fold8_added": [
+        450,
+        546,
+        582
+      ],
+      "fold9_added": [
+        354,
+        511,
+        581
+      ]
+    },
+    "G2": {
+      "method": "DARG-only",
+      "jsl_enabled": false,
+      "jsl_legal_membership": "none",
+      "jsl_added_residual_mask": "none",
+      "fold8_added": [
+        450,
+        546
+      ],
+      "fold9_added": [
+        354,
+        511,
+        581
+      ]
+    },
+    "G3": {
+      "method": "DARG+JSL",
+      "jsl_enabled": true,
+      "jsl_legal_membership": "original_train_idx",
+      "jsl_added_residual_mask": "zero",
+      "fold8_added": [
+        450,
+        546,
+        582
+      ],
+      "fold9_added": []
+    },
+    "G4": {
+      "method": "DARG+JSL",
+      "jsl_enabled": true,
+      "jsl_legal_membership": "original_train_idx",
+      "jsl_added_residual_mask": "zero",
+      "fold8_added": [
+        450,
+        546,
+        582
+      ],
+      "fold9_added": [
+        354
+      ]
+    },
+    "G5": {
+      "method": "DARG+JSL",
+      "jsl_enabled": true,
+      "jsl_legal_membership": "extended_train_idx",
+      "jsl_added_residual_mask": "open",
+      "fold8_added": [
+        450,
+        546,
+        582
+      ],
+      "fold9_added": []
+    },
+    "G6": {
+      "method": "DARG+JSL",
+      "jsl_enabled": true,
+      "jsl_legal_membership": "extended_train_idx",
+      "jsl_added_residual_mask": "open",
+      "fold8_added": [
+        450,
+        546,
+        582
+      ],
+      "fold9_added": [
+        354
+      ]
+    }
+  },
+  "changed_positions": [
+    "G1/Fold8",
+    "G1/Fold9",
+    "G2/Fold8",
+    "G2/Fold9",
+    "G3/Fold8",
+    "G4/Fold8",
+    "G4/Fold9",
+    "G5/Fold8",
+    "G6/Fold8",
+    "G6/Fold9"
+  ],
+  "inherited_positions": 50,
+  "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+}
