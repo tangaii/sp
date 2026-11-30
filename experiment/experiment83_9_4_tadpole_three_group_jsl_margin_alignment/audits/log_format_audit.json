@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "format": "result_Tadpole.txt",
+  "display_denominator": "/300",
+  "groups": {
+    "A1": {
+      "path": "/model/spromptgl/experiment/experiment83_9_4_tadpole_three_group_jsl_margin_alignment/logs/A1_result_Tadpole.txt",
+      "line_count": 3162,
+      "counter_count": 10,
+      "record_count": 3152,
+      "expected_record_count": 3152,
+      "format_ok": true,
+      "fields_ok": true,
+      "denominator_ok": true,
+      "counter_and_fold_boundaries_ok": true,
+      "first_two_loss_fields_are_classification": true,
+      "folds": [
+        {
+          "fold": 1,
+          "records": 262,
+          "counter": "Counter({0: 188, 1: 283, 2: 67})",
+          "history_records": 252
+        },
+        {
+          "fold": 2,
+          "records": 235,
+          "counter": "Counter({0: 188, 1: 286, 2: 67})",
+          "history_records": 225
+        },
+        {
+          "fold": 3,
+          "records": 385,
+          "counter": "Counter({0: 188, 1: 283, 2: 67})",
+          "history_records": 375
+        },
+        {
+          "fold": 4,
+          "records": 256,
+          "counter": "Counter({0: 188, 1: 286, 2: 68})",
+          "history_records": 246
+        },
+        {
+          "fold": 5,
+          "records": 397,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 387
+        },
+        {
+          "fold": 6,
+          "records": 253,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 243
+        },
+        {
+          "fold": 7,
+          "records": 430,
+          "counter": "Counter({0: 188, 1: 288, 2: 68})",
+          "history_records": 420
+        },
+        {
+          "fold": 8,
+          "records": 250,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 240
+        },
+        {
+          "fold": 9,
+          "records": 234,
+          "counter": "Counter({0: 188, 1: 284, 2: 67})",
+          "history_records": 224
+        },
+        {
+          "fold": 10,
+          "records": 450,
+          "counter": "Counter({0: 189, 1: 285, 2: 69})",
+          "history_records": 440
+        }
+      ]
+    },
+    "A2": {
+      "path": "/model/spromptgl/experiment/experiment83_9_4_tadpole_three_group_jsl_margin_alignment/logs/A2_result_Tadpole.txt",
+      "line_count": 2925,
+      "counter_count": 10,
+      "record_count": 2915,
+      "expected_record_count": 2915,
+      "format_ok": true,
+      "fields_ok": true,
+      "denominator_ok": true,
+      "counter_and_fold_boundaries_ok": true,
+      "first_two_loss_fields_are_classification": true,
+      "folds": [
+        {
+          "fold": 1,
+          "records": 256,
+          "counter": "Counter({0: 188, 1: 283, 2: 67})",
+          "history_records": 246
+        },
+        {
+          "fold": 2,
+          "records": 277,
+          "counter": "Counter({0: 188, 1: 286, 2: 67})",
+          "history_records": 267
+        },
+        {
+          "fold": 3,
+          "records": 405,
+          "counter": "Counter({0: 188, 1: 283, 2: 67})",
+          "history_records": 395
+        },
+        {
+          "fold": 4,
+          "records": 286,
+          "counter": "Counter({0: 188, 1: 286, 2: 68})",
+          "history_records": 276
+        },
+        {
+          "fold": 5,
+          "records": 314,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 304
+        },
+        {
+          "fold": 6,
+          "records": 284,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 274
+        },
+        {
+          "fold": 7,
+          "records": 291,
+          "counter": "Counter({0: 188, 1: 288, 2: 68})",
+          "history_records": 281
+        },
+        {
+          "fold": 8,
+          "records": 280,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 270
+        },
+        {
+          "fold": 9,
+          "records": 233,
+          "counter": "Counter({0: 188, 1: 284, 2: 67})",
+          "history_records": 223
+        },
+        {
+          "fold": 10,
+          "records": 289,
+          "counter": "Counter({0: 189, 1: 285, 2: 69})",
+          "history_records": 279
+        }
+      ]
+    },
+    "A3": {
+      "path": "/model/spromptgl/experiment/experiment83_9_4_tadpole_three_group_jsl_margin_alignment/logs/A3_result_Tadpole.txt",
+      "line_count": 3033,
+      "counter_count": 10,
+      "record_count": 3023,
+      "expected_record_count": 3023,
+      "format_ok": true,
+      "fields_ok": true,
+      "denominator_ok": true,
+      "counter_and_fold_boundaries_ok": true,
+      "first_two_loss_fields_are_classification": true,
+      "folds": [
+        {
+          "fold": 1,
+          "records": 256,
+          "counter": "Counter({0: 188, 1: 283, 2: 67})",
+          "history_records": 246
+        },
+        {
+          "fold": 2,
+          "records": 245,
+          "counter": "Counter({0: 188, 1: 286, 2: 67})",
+          "history_records": 235
+        },
+        {
+          "fold": 3,
+          "records": 405,
+          "counter": "Counter({0: 188, 1: 283, 2: 67})",
+          "history_records": 395
+        },
+        {
+          "fold": 4,
+          "records": 393,
+          "counter": "Counter({0: 188, 1: 286, 2: 68})",
+          "history_records": 383
+        },
+        {
+          "fold": 5,
+          "records": 314,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 304
+        },
+        {
+          "fold": 6,
+          "records": 284,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 274
+        },
+        {
+          "fold": 7,
+          "records": 275,
+          "counter": "Counter({0: 188, 1: 288, 2: 68})",
+          "history_records": 265
+        },
+        {
+          "fold": 8,
+          "records": 280,
+          "counter": "Counter({0: 188, 1: 284, 2: 66})",
+          "history_records": 270
+        },
+        {
+          "fold": 9,
+          "records": 233,
+          "counter": "Counter({0: 188, 1: 284, 2: 67})",
+          "history_records": 223
+        },
+        {
+          "fold": 10,
+          "records": 338,
+          "counter": "Counter({0: 189, 1: 285, 2: 69})",
+          "history_records": 328
+        }
+      ]
+    }
+  },
+  "author_source_sha256": "5c80d16204e0882e5e264e42952c714397c2d31f07835b9e60d6dafd9488e3b7"
+}

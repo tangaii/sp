@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "formal_training_folds": 30,
+  "groups": {
+    "A1": {
+      "best": 10,
+      "latest": 10
+    },
+    "A2": {
+      "best": 10,
+      "latest": 10
+    },
+    "A3": {
+      "best": 10,
+      "latest": 10
+    }
+  },
+  "historical_h0": {
+    "best_replayed": 10,
+    "retrained": false
+  }
+}

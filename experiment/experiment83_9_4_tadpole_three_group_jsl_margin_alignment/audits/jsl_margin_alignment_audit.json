@@ -1,0 +1,393 @@
+{
+  "status": "PASS",
+  "fixed_tensor": {
+    "cases": [
+      {
+        "case": "true_MCI_native_NC",
+        "label": 1,
+        "native_argmax": 0,
+        "wrong_mask": true,
+        "old_loss": 2.48683615215395,
+        "new_loss": 0.08683615215394964,
+        "old_gain": -1.2000000000000002,
+        "new_gain": 1.2000000000000002,
+        "native_true_margin": -1.0,
+        "candidate_true_margin": 0.20000000000000018,
+        "native_top2_margin": 1.0,
+        "candidate_top2_margin": -0.20000000000000018,
+        "old_gradient": [
+          [
+            -1.8336546070121553,
+            1.8336546070121553,
+            0.0
+          ]
+        ],
+        "new_gradient": [
+          [
+            0.16634539298784468,
+            -0.16634539298784468,
+            0.0
+          ]
+        ],
+        "true_ce_gradient": [
+          [
+            0.41898827258782073,
+            -0.48824656822447055,
+            0.06925829563664983
+          ]
+        ],
+        "old_ce_cosine": -0.9913712904971795,
+        "new_ce_cosine": 0.9913712904971795,
+        "old_conflict": true,
+        "new_conflict": false,
+        "old_finite": true,
+        "new_finite": true
+      },
+      {
+        "case": "true_AD_native_MCI",
+        "label": 2,
+        "native_argmax": 1,
+        "wrong_mask": true,
+        "old_loss": 3.048587351573742,
+        "new_loss": 0.04858735157374206,
+        "old_gain": -1.5,
+        "new_gain": 1.5,
+        "native_true_margin": -1.0,
+        "candidate_true_margin": 0.5,
+        "native_top2_margin": 1.0,
+        "candidate_top2_margin": -0.5,
+        "old_gradient": [
+          [
+            0.0,
+            -1.9051482536448665,
+            1.9051482536448665
+          ]
+        ],
+        "new_gradient": [
+          [
+            0.0,
+            0.09485174635513358,
+            -0.09485174635513358
+          ]
+        ],
+        "true_ce_gradient": [
+          [
+            0.07769557914857057,
+            0.3482074278837349,
+            -0.42590300703230544
+          ]
+        ],
+        "old_ce_cosine": -0.9852236142353593,
+        "new_ce_cosine": 0.9852236142353595,
+        "old_conflict": true,
+        "new_conflict": false,
+        "old_finite": true,
+        "new_finite": true
+      },
+      {
+        "case": "true_NC_native_AD",
+        "label": 0,
+        "native_argmax": 2,
+        "wrong_mask": true,
+        "old_loss": 4.0181499279178094,
+        "new_loss": 0.018149927917809738,
+        "old_gain": -2.0,
+        "new_gain": 2.0,
+        "native_true_margin": -1.0,
+        "candidate_true_margin": 1.0,
+        "native_top2_margin": 1.0,
+        "candidate_top2_margin": -1.0,
+        "old_gradient": [
+          [
+            1.964027580075817,
+            0.0,
+            -1.964027580075817
+          ]
+        ],
+        "new_gradient": [
+          [
+            -0.03597241992418311,
+            0.0,
+            0.03597241992418311
+          ]
+        ],
+        "true_ce_gradient": [
+          [
+            -0.3103279138754964,
+            0.05661173224047128,
+            0.25371618163502524
+          ]
+        ],
+        "old_ce_cosine": -0.9852236142353594,
+        "new_ce_cosine": 0.9852236142353593,
+        "old_conflict": true,
+        "new_conflict": false,
+        "old_finite": true,
+        "new_finite": true
+      },
+      {
+        "case": "native_correct",
+        "label": 0,
+        "native_argmax": 0,
+        "wrong_mask": false,
+        "old_loss": 0.0,
+        "new_loss": 0.0,
+        "old_gain": -0.10000000000000009,
+        "new_gain": -0.10000000000000009,
+        "native_true_margin": 1.0,
+        "candidate_true_margin": 0.8999999999999999,
+        "native_top2_margin": 1.0,
+        "candidate_top2_margin": 0.8999999999999999,
+        "old_gradient": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "new_gradient": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "true_ce_gradient": [
+          [
+            -0.3459889220646195,
+            0.26590106142277015,
+            0.08008786064184927
+          ]
+        ],
+        "old_ce_cosine": 0.0,
+        "new_ce_cosine": 0.0,
+        "old_conflict": false,
+        "new_conflict": false,
+        "old_finite": true,
+        "new_finite": true
+      }
+    ],
+    "old_gradient_conflicts": 3,
+    "new_gradient_conflicts": 0,
+    "old_finite_cases": 4,
+    "new_finite_cases": 4,
+    "status": "PASS"
+  },
+  "integrated_jsl": {
+    "status": "PASS",
+    "loss_finite": true,
+    "loss": 1.5772515535354614,
+    "jacobian_finite": true,
+    "jacobian_finite_difference_max_abs_first_8_coordinates": 0.0008587886113673449,
+    "spectral_energy": 0.016783135011792183,
+    "complement_energy": 0.2688216269016266,
+    "spectral_energy_fraction": 0.058763496577739716,
+    "complement_energy_fraction": 0.9412364363670349,
+    "interventions_finite": {
+      "full": true,
+      "residual_off": true,
+      "spectral_only": true,
+      "complement_only": true
+    },
+    "residual_ratio_max": 0.0,
+    "residual_ratio_mean": 0.0,
+    "residual_cap": 0.08,
+    "residual_cap_pass": true,
+    "diagnostics": {
+      "legal_count": 4,
+      "ce_full": 1.050345778465271,
+      "ce_off": 1.050345778465271,
+      "gain": 0.0,
+      "spectral_gain": 0.0,
+      "outside_gain": 0.0,
+      "residual": 0.0,
+      "margin_gain_loss": 0.6931471824645996,
+      "true_margin_protection": 0.0,
+      "native_wrong_count": 3,
+      "native_wrong_by_class": {
+        "0": 1,
+        "1": 2,
+        "2": 0
+      },
+      "old_top2_gain_wrong_mean": 0.0,
+      "true_margin_gain_wrong_mean": 0.0,
+      "spectral_true_margin_gain_wrong_mean": 0.0,
+      "complement_true_margin_gain_wrong_mean": 0.0,
+      "top_pair_counts": {
+        "0-1": 0,
+        "0-2": 1,
+        "1-0": 0,
+        "1-2": 0,
+        "2-0": 2,
+        "2-1": 1
+      }
+    }
+  },
+  "fold1_original_train": {
+    "status": "PASS",
+    "original_train_count": 538,
+    "native_wrong_count": 146,
+    "native_wrong_by_true_class": {
+      "0": 28,
+      "1": 117,
+      "2": 1
+    },
+    "wrong_indices_0based": [
+      17,
+      24,
+      36,
+      39,
+      52,
+      53,
+      60,
+      61,
+      70,
+      86,
+      97,
+      100,
+      111,
+      112,
+      113,
+      114,
+      119,
+      122,
+      124,
+      125,
+      136,
+      137,
+      150,
+      152,
+      172,
+      189,
+      194,
+      195,
+      210,
+      215,
+      217,
+      218,
+      220,
+      223,
+      224,
+      225,
+      227,
+      233,
+      238,
+      239,
+      240,
+      244,
+      250,
+      251,
+      254,
+      256,
+      258,
+      261,
+      263,
+      267,
+      269,
+      270,
+      271,
+      272,
+      274,
+      275,
+      278,
+      280,
+      282,
+      283,
+      284,
+      285,
+      286,
+      294,
+      295,
+      298,
+      299,
+      302,
+      303,
+      304,
+      306,
+      307,
+      309,
+      312,
+      313,
+      314,
+      317,
+      319,
+      320,
+      321,
+      322,
+      323,
+      329,
+      330,
+      333,
+      337,
+      338,
+      343,
+      350,
+      353,
+      354,
+      356,
+      357,
+      358,
+      360,
+      361,
+      362,
+      364,
+      365,
+      369,
+      372,
+      376,
+      381,
+      383,
+      387,
+      389,
+      390,
+      392,
+      394,
+      400,
+      401,
+      404,
+      409,
+      410,
+      412,
+      416,
+      421,
+      426,
+      427,
+      429,
+      436,
+      438,
+      443,
+      448,
+      458,
+      462,
+      465,
+      467,
+      469,
+      479,
+      484,
+      488,
+      491,
+      495,
+      500,
+      501,
+      503,
+      504,
+      507,
+      509,
+      511,
+      512,
+      515,
+      518,
+      520,
+      582
+    ],
+    "old_ce_gradient_cosine_mean": -0.16417835189062774,
+    "new_ce_gradient_cosine_mean": 0.16417835189062774,
+    "old_ce_gradient_conflict_count": 24,
+    "new_ce_gradient_conflict_count": 0,
+    "old_ce_gradient_conflict_ratio": 0.1643835616438356,
+    "new_ce_gradient_conflict_ratio": 0.0,
+    "direction_changed_count": 24,
+    "direction_changed_ratio": 0.1643835616438356,
+    "all_gradients_finite": true
+  }
+}

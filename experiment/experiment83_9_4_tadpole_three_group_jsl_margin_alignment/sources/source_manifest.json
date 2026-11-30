@@ -1,0 +1,69 @@
+{
+  "experiment": "Experiment 83.9.4",
+  "local_repository": {
+    "path": "/data/adodas/SPromptGL-main",
+    "status": "root model code not modified by E83.9.4"
+  },
+  "paper": {
+    "url": "https://papers.miccai.org/miccai-2025/paper/5129_paper.pdf",
+    "access": "source identity was recorded from the requested URL and archived executable sources were used for byte-level checks"
+  },
+  "author_code": {
+    "url": "https://github.com/wanxixi11/SPromptGL",
+    "local_result_log": "result_Tadpole.txt",
+    "commit": "ba3b9446fa451fde6864d6555bdf324de0c4b64a",
+    "files": {
+      "main.py": "dbcec1c06dbe42de3b8750d25d49e206aefb13108e0c7032a6b063459ddfb0e2",
+      "model.py": "254a9d757d5a891e5191b284b9ee4756926804688b1923358e607c1552580cda",
+      "network.py": "d0ac59ead2fecdf517845e2c389d361ef9924abff29707386f847e1fbaa22166",
+      "layers.py": "4f7c07861bdeeb35fe156448aac4b32bae1b2f813c957d679f50dbd0225e819a",
+      "utils.py": "25afd06c4a46f278aeab2eef166b930bdfab53b901956c30e03bb3b499688001",
+      "result_Tadpole.txt": "5c80d16204e0882e5e264e42952c714397c2d31f07835b9e60d6dafd9488e3b7"
+    }
+  },
+  "tadpole_history": {
+    "url": "https://github.com/tangaii/sp",
+    "commit": "948b4c4b10842107363421f54dde87093df75354",
+    "directory": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap",
+    "entry": "code/historical_runner.py",
+    "base_source": "E83.8.5.2-S02 warmup plus E83.9.1 inherited checkpoints",
+    "e8392_reference_commit": "61116684",
+    "e8393_directory": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation"
+  },
+  "abide_darg": {
+    "url": "https://github.com/tangaii/SPromptGL",
+    "archive": "sources/abide_jsl",
+    "source_files": {
+      "config.json": "c16f7cc7029824a47436a82303147800a37fcb05a1e29ffcdc08ee3a5f538173",
+      "code/jsl_model.py": "d884773405203262295384bfc2c26a7f7cfbfbce30cc612cc1079d102c1f7642",
+      "code/jsl_runtime.py": "b9ed43cc7794172b4570ed6830f8c059fffa300904d96a55ecbf2e3408f50cc8",
+      "code/history_base/common/spectral.py": "eb5ba30752516d5d8d8a664b2947cda592f7b365ca4ce6bd55e08bf6ef10aded",
+      "README.md": "90026dc4236cad07fe12562743034474293c34951547fb8106b22f4aaf345e3a",
+      "report.md": "6917871d61724783cb78194bdd778c86555c0b9faa2e97fccbc0f522a2743f9a"
+    }
+  },
+  "runtime_source": {
+    "darg": "code/common/fidelity_model.py and code/common/scmr_runtime.py copied from E83.9.2 source closure",
+    "jsl": "code/jsl_tadpole.py applies only the E83.9.4 three-class margin-alignment repair to the archived ABIDE structure",
+    "adaptations": [
+      "CAM240 with 16 spectral and 224 complement dimensions",
+      "native detached Top-2 route for NC/MCI/AD",
+      "three-class class-balanced loss",
+      "fold legal membership and residual mask"
+    ]
+  },
+  "dependencies": {
+    "python": "3.12",
+    "torch": "runtime installed version recorded in final audit",
+    "numpy": "runtime installed version recorded in final audit",
+    "scikit_learn": "runtime installed version recorded in final audit"
+  },
+  "e8393_commit": "948b4c4b10842107363421f54dde87093df75354",
+  "author_code_commit": "ba3b9446fa451fde6864d6555bdf324de0c4b64a",
+  "new_repair": {
+    "wrong_native_margin": "true-class margin gain for native-error legal rows",
+    "right_native_margin": "historical detached Top-2 gain retained",
+    "candidate_terms": "same wrong/right routing for spectral and complement candidate gains",
+    "abide_source_unchanged": true
+  }
+}

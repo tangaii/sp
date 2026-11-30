@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "source_experiment": "E83.9.3",
+  "source_directory": "/model/spromptgl/experiment/experiment83_9_3_tadpole_three_group_darg_jsl_ablation",
+  "patient_alignment": "fold/index/RID/label exact",
+  "comparisons": [
+    {
+      "comparison": "E83.9.4-A1 vs E83.9.3-A1",
+      "group": "A1",
+      "current_correct": 559,
+      "historical_correct": 559,
+      "delta_ACC_OOF": 0.0,
+      "corrections": 0,
+      "harms": 0,
+      "net_correct_change": 0,
+      "mcnemar_exact_p": 1.0,
+      "holm_adjusted_p": 1.0,
+      "delta_ACC_fold_mean": 0.0,
+      "delta_ACC_fold_CI95_low": 0.0,
+      "delta_ACC_fold_CI95_high": 0.0,
+      "fold_win_tie_loss": "[0, 10, 0]",
+      "delta_AUC_original_fold_mean": 0.0,
+      "delta_AUC_probability_fold_mean": 0.0
+    },
+    {
+      "comparison": "E83.9.4-A2 vs E83.9.3-A2",
+      "group": "A2",
+      "current_correct": 561,
+      "historical_correct": 564,
+      "delta_ACC_OOF": -0.0050167224080267525,
+      "corrections": 13,
+      "harms": 16,
+      "net_correct_change": -3,
+      "mcnemar_exact_p": 0.711071103811264,
+      "holm_adjusted_p": 1.0,
+      "delta_ACC_fold_mean": -0.005028248587570605,
+      "delta_ACC_fold_CI95_low": -0.014863091144952063,
+      "delta_ACC_fold_CI95_high": 0.004806593969810852,
+      "fold_win_tie_loss": "[2, 3, 5]",
+      "delta_AUC_original_fold_mean": -0.004564616009327005,
+      "delta_AUC_probability_fold_mean": -0.008376339822409573
+    },
+    {
+      "comparison": "E83.9.4-A3 vs E83.9.3-A3",
+      "group": "A3",
+      "current_correct": 563,
+      "historical_correct": 564,
+      "delta_ACC_OOF": -0.0016722408026755842,
+      "corrections": 12,
+      "harms": 13,
+      "net_correct_change": -1,
+      "mcnemar_exact_p": 1.0,
+      "holm_adjusted_p": 1.0,
+      "delta_ACC_fold_mean": -0.0017231638418079176,
+      "delta_ACC_fold_CI95_low": -0.014921981459285236,
+      "delta_ACC_fold_CI95_high": 0.011475653775669399,
+      "fold_win_tie_loss": "[2, 5, 3]",
+      "delta_AUC_original_fold_mean": -0.005829774963584977,
+      "delta_AUC_probability_fold_mean": -0.0020004363781942146
+    }
+  ],
+  "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+}

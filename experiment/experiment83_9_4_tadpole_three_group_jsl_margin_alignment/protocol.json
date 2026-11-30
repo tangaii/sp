@@ -1,0 +1,171 @@
+{
+  "experiment": "Experiment 83.9.4",
+  "title": "TADPOLE Three-Group DARG/JSL Margin-Alignment Repair and Formal Ablation",
+  "status": "NEW_FORMAL_TRAINING",
+  "dataset": "TADPOLE",
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "n_patients": 598,
+  "classes": {
+    "NC": 0,
+    "MCI": 1,
+    "AD": 2
+  },
+  "modalities": [
+    "UCSFFSX",
+    "UCBERKELEYAV45",
+    "UPENNBIOMK9",
+    "RISK_FACTOR",
+    "COGNITIVE_TEST",
+    "ROI_AVERAGE"
+  ],
+  "modality_dims": [
+    145,
+    148,
+    3,
+    36,
+    24,
+    9
+  ],
+  "cam_dim": 240,
+  "split_protocol": "StratifiedKFold(n_splits=10, shuffle=True, random_state=10)",
+  "training_seed": 0,
+  "history": {
+    "base": "E83.9.2-G2",
+    "warmup_reference": "E83.8.5.2-S02",
+    "pre_cv_rfe": true,
+    "mean_imputation": true,
+    "cv_before_standard_scaler": true,
+    "transductive_patient_graph": true,
+    "validation_equals_test": true,
+    "max_epochs": 450,
+    "early_stop_wait_gt": 200,
+    "warmup_epochs": 10,
+    "best_selection": "strict test-fold ACC improvement, earliest tie",
+    "relation_pairs": {
+      "total": 4096,
+      "same": 2048,
+      "different": 2048
+    }
+  },
+  "darg": {
+    "model_group": "G4_E82_4_6_10_G1",
+    "alignment_anchor_index": 4,
+    "edge_anchor_index": 4,
+    "initial_gate_probabilities": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "target_gate_probabilities_after_epoch10": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.99,
+      0.1
+    ],
+    "gate_scales": [
+      0.01,
+      0.01,
+      0.01,
+      0.01,
+      0.01,
+      0.01
+    ],
+    "direct_scale": 0.02,
+    "grl_scale": 0.03,
+    "relation_bce": 0.05,
+    "conditional_adversarial": 0.01,
+    "preservation": 0.01,
+    "paper_aloss": 0.01,
+    "positive_dcr": true,
+    "signed_relation": true,
+    "original_graph_support": true,
+    "cognitive_anchor_modality": "COGNITIVE_TEST"
+  },
+  "jsl": {
+    "cam_dim": 240,
+    "spectral_dim": 16,
+    "complement_dim": 224,
+    "spectrum_fit_membership": "original_train_idx",
+    "token_width": 32,
+    "controller_width": 24,
+    "jacobian_ridge": 0.0001,
+    "shift_cap": 0.75,
+    "cam_residual_cap": 0.08,
+    "shared_gradient_budget": 0.001,
+    "optimizer": {
+      "class": "AdamW",
+      "lr": 0.0005,
+      "weight_decay": 0.01
+    },
+    "loss": {
+      "enhanced_ce": 1.0,
+      "original_ce": 0.5,
+      "full_off_difference": 0.25,
+      "margin_gain": 0.002,
+      "true_margin_protection": 0.001,
+      "spectral_candidate": 0.00025,
+      "complement_candidate": 0.00025,
+      "residual_l2": 0.0005,
+      "margin_temperature": 0.5
+    },
+    "top_two_margin": true,
+    "class_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "margin_alignment_repair": {
+      "wrong_mask": "native_argmax != true_label",
+      "wrong_patient_margin": "true_class_margin(full)-true_class_margin(native)",
+      "correct_patient_margin": "historical_native_detached_top2_margin_gain",
+      "spectral_candidate": "same_wrong_true_margin_and_right_top2_rule",
+      "complement_candidate": "same_wrong_true_margin_and_right_top2_rule",
+      "weights_unchanged": true,
+      "temperature": 0.5
+    }
+  },
+  "overlap": {
+    "label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+    "total": 17,
+    "members_are_appended_after_original_train": true,
+    "original_test_idx_unchanged": true
+  },
+  "historical_reference": {
+    "id": "H0",
+    "source": "E83.9.2-G2",
+    "status": "REUSED_VERIFIED_HISTORICAL",
+    "retrain": false,
+    "method": "DARG+DPSL"
+  },
+  "logging": {
+    "format": "author_result_Tadpole.txt",
+    "first_two_trn_loss_mf": "classification_loss",
+    "third_trn_loss_mf": "author_unsquared_ALoss",
+    "jsl_fields_excluded": true
+  },
+  "formal_training": {
+    "groups": [
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "folds_per_group": 10,
+    "new_formal_training_folds": 30,
+    "no_historical_checkpoint_substitution": true
+  }
+}

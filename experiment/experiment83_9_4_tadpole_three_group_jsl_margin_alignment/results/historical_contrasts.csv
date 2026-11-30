@@ -1,0 +1,4 @@
+comparison,group,current_correct,historical_correct,delta_ACC_OOF,corrections,harms,net_correct_change,mcnemar_exact_p,holm_adjusted_p,delta_ACC_fold_mean,delta_ACC_fold_CI95_low,delta_ACC_fold_CI95_high,fold_win_tie_loss,delta_AUC_original_fold_mean,delta_AUC_probability_fold_mean
+E83.9.4-A1 vs E83.9.3-A1,A1,559,559,0.0,0,0,0,1.0,1.0,0.0,0.0,0.0,"[0, 10, 0]",0.0,0.0
+E83.9.4-A2 vs E83.9.3-A2,A2,561,564,-0.0050167224080267525,13,16,-3,0.711071103811264,1.0,-0.005028248587570605,-0.014863091144952063,0.004806593969810852,"[2, 3, 5]",-0.004564616009327005,-0.008376339822409573
+E83.9.4-A3 vs E83.9.3-A3,A3,563,564,-0.0016722408026755842,12,13,-1,1.0,1.0,-0.0017231638418079176,-0.014921981459285236,0.011475653775669399,"[2, 5, 3]",-0.005829774963584977,-0.0020004363781942146

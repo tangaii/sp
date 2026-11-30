@@ -1,0 +1,60 @@
+{
+  "experiment": "Experiment 83.9.4",
+  "dataset": "TADPOLE",
+  "data_file": "inputs/processed_standard_data.csv",
+  "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+  "split_file": "inputs/split_indices.json",
+  "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+  "n_patients": 598,
+  "class_counts": {
+    "NC": 209,
+    "MCI": 315,
+    "AD": 74
+  },
+  "labels": {
+    "NC": 0,
+    "MCI": 1,
+    "AD": 2
+  },
+  "modal_dims": [
+    145,
+    148,
+    3,
+    36,
+    24,
+    9
+  ],
+  "input_dim": 365,
+  "cam_dim": 240,
+  "cv": "StratifiedKFold(n_splits=10, shuffle=True, random_state=10)",
+  "sample_ids_file": "inputs/sample_ids.csv",
+  "sample_ids_sha256": "3c354e2623128209544b23d84fbac0e436f55b4c898c74af83d2e99e7f61d8e0",
+  "overlap_members": {
+    "2": [
+      339,
+      456,
+      509
+    ],
+    "4": [
+      269,
+      323,
+      356,
+      557
+    ],
+    "7": [
+      254,
+      341,
+      444,
+      448,
+      541,
+      542
+    ],
+    "10": [
+      309,
+      365,
+      558,
+      573
+    ]
+  },
+  "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+}

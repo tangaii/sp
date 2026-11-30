@@ -1,0 +1,499 @@
+{
+  "experiment": "Experiment 83.9.4",
+  "status": "PASS",
+  "training_code_or_checkpoint_modified": false,
+  "prediction_cache_files_removed": 30,
+  "prediction_cache_bytes_removed": 1850902185,
+  "prediction_cache_sha256_manifest": [
+    {
+      "path": "groups/A1/audits/fold01_predictions.json",
+      "bytes": 12897520,
+      "sha256": "c9f10135237b974295af17bc40c69f8375ab55cbcf28d046f6a566d7c5b2439a",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold01.pt",
+        "groups/A1/latest_checkpoints/fold01.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold02_predictions.json",
+      "bytes": 12765161,
+      "sha256": "3ee9cd4539fcfffe92d00ba4ffd4a6ef6d55092b49e1ed8e21fc40e4e912ea0e",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold02.pt",
+        "groups/A1/latest_checkpoints/fold02.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold03_predictions.json",
+      "bytes": 13161308,
+      "sha256": "ad8375f2d5a83060702fd42938fcc9b65a6a46afd35ecbf6e3374c281272abe5",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold03.pt",
+        "groups/A1/latest_checkpoints/fold03.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold04_predictions.json",
+      "bytes": 13021591,
+      "sha256": "4cf7883d245d7a1c881066d20012573ff96389f9ac1e002abc2468f4444fab1e",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold04.pt",
+        "groups/A1/latest_checkpoints/fold04.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold05_predictions.json",
+      "bytes": 13210811,
+      "sha256": "c601d9a41624b305f623bb40a4d6fe50726a92aa9c9131ee64f9a222a8659707",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold05.pt",
+        "groups/A1/latest_checkpoints/fold05.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold06_predictions.json",
+      "bytes": 12916315,
+      "sha256": "595907f284823177b322e76e7ebb11ed8cba35a8b27d52e5e31a3ecf5d2a27a3",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold06.pt",
+        "groups/A1/latest_checkpoints/fold06.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold07_predictions.json",
+      "bytes": 13597841,
+      "sha256": "3438dd45912d4a74f94d5c60217a547481684abf4827189d0bdf4e50f0f74198",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold07.pt",
+        "groups/A1/latest_checkpoints/fold07.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold08_predictions.json",
+      "bytes": 12640307,
+      "sha256": "7a0f39078521f2709569fd110c7b7433de90221c8737b2c7d72ea33b75ec5764",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold08.pt",
+        "groups/A1/latest_checkpoints/fold08.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold09_predictions.json",
+      "bytes": 12631775,
+      "sha256": "a5503d4797ad07db059327ec79e810a9622b7ee6ca81548e814f5ed9cd686201",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold09.pt",
+        "groups/A1/latest_checkpoints/fold09.pt"
+      ]
+    },
+    {
+      "path": "groups/A1/audits/fold10_predictions.json",
+      "bytes": 13446758,
+      "sha256": "9edbe740f2727f8142b94c88a5118d0112cf45b614c02f074128aac512efef99",
+      "replayable_from": [
+        "groups/A1/best_checkpoints/fold10.pt",
+        "groups/A1/latest_checkpoints/fold10.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold01_predictions.json",
+      "bytes": 85428056,
+      "sha256": "728bad8ad9ad9581189605d01d06e1513801ca3759dacba5337a7648aefdaf8a",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold01.pt",
+        "groups/A2/latest_checkpoints/fold01.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold02_predictions.json",
+      "bytes": 85562175,
+      "sha256": "75c4f1538e0d54f667139cd156a3691d68046a530ca619b9d2b80d927c88811b",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold02.pt",
+        "groups/A2/latest_checkpoints/fold02.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold03_predictions.json",
+      "bytes": 87372940,
+      "sha256": "542f4b3a068f34512a3278fa65c718cedf11ac7f0150693b8bd954e47e7a2483",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold03.pt",
+        "groups/A2/latest_checkpoints/fold03.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold04_predictions.json",
+      "bytes": 85997337,
+      "sha256": "9b9942055f9d538ea2b9aefa94cc9b5c2ae30f5bb557de277b3c1b6bfbbe1f2f",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold04.pt",
+        "groups/A2/latest_checkpoints/fold04.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold05_predictions.json",
+      "bytes": 86330588,
+      "sha256": "4780ccb3fe214af1b8e7724dd37b5959d2c0acb145c098135a8dae02f75c526d",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold05.pt",
+        "groups/A2/latest_checkpoints/fold05.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold06_predictions.json",
+      "bytes": 85511549,
+      "sha256": "80fcbbeb5e7c6189ef6d7a4ebca064a96ecc058ee24a86e4cbec1fc921ebe2c5",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold06.pt",
+        "groups/A2/latest_checkpoints/fold06.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold07_predictions.json",
+      "bytes": 86051623,
+      "sha256": "b8794729477c9f3c6c8894d3935a3bff7a2872007834c650a39e800d8c5327b5",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold07.pt",
+        "groups/A2/latest_checkpoints/fold07.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold08_predictions.json",
+      "bytes": 85584935,
+      "sha256": "8892acaf74cd5d194f9c2d0b1390ed03ca139e17cf74fc25d3d9fb51830810ed",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold08.pt",
+        "groups/A2/latest_checkpoints/fold08.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold09_predictions.json",
+      "bytes": 86062577,
+      "sha256": "1817f2c212802ea3cfe8d1e5adbdf4be532181016a570500b635d5501cd41bee",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold09.pt",
+        "groups/A2/latest_checkpoints/fold09.pt"
+      ]
+    },
+    {
+      "path": "groups/A2/audits/fold10_predictions.json",
+      "bytes": 85687501,
+      "sha256": "5925e416463f62b19d30d66821cb4e08f0cde222f7917b5cdaff63a8bcc8817b",
+      "replayable_from": [
+        "groups/A2/best_checkpoints/fold10.pt",
+        "groups/A2/latest_checkpoints/fold10.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold01_predictions.json",
+      "bytes": 85428056,
+      "sha256": "7a9389921b1135d15c5dff0950124ca9df40b970da9a41ccbd89d3c93ade311a",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold01.pt",
+        "groups/A3/latest_checkpoints/fold01.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold02_predictions.json",
+      "bytes": 85493571,
+      "sha256": "50609e156aa2da9ad4e9f7325c7579353f12eb9adad4cd8df856ebcb887ba812",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold02.pt",
+        "groups/A3/latest_checkpoints/fold02.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold03_predictions.json",
+      "bytes": 87372940,
+      "sha256": "5b606719aee44762807cc11da93e35767cf3449935b1690aa09fd14e0733fc72",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold03.pt",
+        "groups/A3/latest_checkpoints/fold03.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold04_predictions.json",
+      "bytes": 87058223,
+      "sha256": "92b08005097a271be999d7b9ab46bb7fcd38f4c61045dc2cdd1753921dece31b",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold04.pt",
+        "groups/A3/latest_checkpoints/fold04.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold05_predictions.json",
+      "bytes": 86330588,
+      "sha256": "30f58e76e0155b7670f4faf4cb446e051b2b25524fe8f5ca8f4b180a9726a6d7",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold05.pt",
+        "groups/A3/latest_checkpoints/fold05.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold06_predictions.json",
+      "bytes": 85511549,
+      "sha256": "57a1ccb457208286f1c2c4841686703769d8a56e23f1dbcbf76bdf90f251f2a8",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold06.pt",
+        "groups/A3/latest_checkpoints/fold06.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold07_predictions.json",
+      "bytes": 85425690,
+      "sha256": "3c0bb4d88fa8912b4f0cfe4163d79e48bcaf45b0ad1c275bb9817ed538485952",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold07.pt",
+        "groups/A3/latest_checkpoints/fold07.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold08_predictions.json",
+      "bytes": 85584935,
+      "sha256": "50264f019663ce6d88a598514a9a06ebaebb7263691057f4761ef518e4eb6e8c",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold08.pt",
+        "groups/A3/latest_checkpoints/fold08.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold09_predictions.json",
+      "bytes": 86062577,
+      "sha256": "e9fa6ffea59cd605357c218edaf51fa1255b8c165d7d4b1cafd126e65eee6219",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold09.pt",
+        "groups/A3/latest_checkpoints/fold09.pt"
+      ]
+    },
+    {
+      "path": "groups/A3/audits/fold10_predictions.json",
+      "bytes": 86755388,
+      "sha256": "700e9b334e9626a958bad0bbebce92d112a3e10d51cd376fbef20e3e4e09f751",
+      "replayable_from": [
+        "groups/A3/best_checkpoints/fold10.pt",
+        "groups/A3/latest_checkpoints/fold10.pt"
+      ]
+    }
+  ],
+  "cache_use_review": {
+    "readers_in_sealed_code": [],
+    "canonical_best_patient_predictions": "results/oof_predictions.csv",
+    "patient_level_mechanisms": "results/jsl_patient_mechanisms.csv",
+    "reproduction_source": "Best and Latest checkpoints with sealed prepared fold inputs"
+  },
+  "replay_record_experiment_labels_corrected": 30,
+  "replay_record_sha256_changes": [
+    {
+      "path": "groups/A1/audits/fold01_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "a249b2bb0f7319f33c6f7d725e6d0e334add06a25707e1f2dfd6eb5359e1d51e",
+      "sha256_after": "3f81d3d8afa9bc0e81eccdf77e0ae24ab2ab63f588b370a3ec84e82a1c12693e"
+    },
+    {
+      "path": "groups/A1/audits/fold02_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "65043d01f052a77ba783b4a9ba8d0c931dd96f2e5d10aea7a60fbd4c5c1f66d3",
+      "sha256_after": "0b7a326fdd4b4f290387ffe08714b3a9e0d553f2062dba0200ee6304766eb61f"
+    },
+    {
+      "path": "groups/A1/audits/fold03_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "af6fcc8090c5a0765883305e264953c9fd5106f00b94d25d043522097627e733",
+      "sha256_after": "c625e834268d2fa7d3b7a30ea584bdc81eec5c4b546815374dbd201c2700884e"
+    },
+    {
+      "path": "groups/A1/audits/fold04_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "c1baa0bd198df115aacd04711ead381c4d4be079d10167c55684e1da54e2db43",
+      "sha256_after": "c7aaf113561afcd490e222f14bb51ff3c1b806f998e6c1817702c2b6067fc935"
+    },
+    {
+      "path": "groups/A1/audits/fold05_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "21325259489b1df032cb34ac3e99453863ec2266ee1e38df99e6ae499d5b56ee",
+      "sha256_after": "2ed5ebf4626673fe3e75d42c0c97948eabbd2086a898fb01031a649beae0190a"
+    },
+    {
+      "path": "groups/A1/audits/fold06_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "a3d92ff2da3157249f9510b56a2c7696c7fed5e1b3dc88293a776af90d9a1dc7",
+      "sha256_after": "c07c9b66e64e23b8a82acaed589327924993c24112416f1aadc3d58108bc5bf8"
+    },
+    {
+      "path": "groups/A1/audits/fold07_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "823b359540a706c5ec42208a5c5855487758a253fce7fef4ed3db745b414951d",
+      "sha256_after": "2981386b52149b5b3cacf1174f592c3fcdc52ed1e9dc9a84393c10b6fda4c066"
+    },
+    {
+      "path": "groups/A1/audits/fold08_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "f155d2892b17a247962e0719dd0f4ca7d8e914291a14f19636ccc9c79456aed7",
+      "sha256_after": "fa638ad651a589418e43d4320025546f745e83a6517ae1562068c1566a298784"
+    },
+    {
+      "path": "groups/A1/audits/fold09_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "d191c04f6cf0b9869e559671b784d91599e5968ccc40857495f191d933c98e50",
+      "sha256_after": "59a2e989327e13a42c511304cebaade742db621330387622922557b6e8be5370"
+    },
+    {
+      "path": "groups/A1/audits/fold10_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "ff4b87997c443a6e8bdc3166fc588cfce78e5ca055140f3dd580f2a604276167",
+      "sha256_after": "94c89bf48a068de23610039d300ca1f372edf452add626a37755f42132304b44"
+    },
+    {
+      "path": "groups/A2/audits/fold01_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "8e8d862ceb1bbc14171c1310a885b2234a3354e80c2e740d2a17604b950c2320",
+      "sha256_after": "2449aa0df24abb70bd1bcc5dee61325f8710a7923a9744f6b5319af674eff577"
+    },
+    {
+      "path": "groups/A2/audits/fold02_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "6e24be1e341cf83cb24448cb1655b88d8317591de57ce0868d6e25d438872c43",
+      "sha256_after": "b0dc1ca20299a6a679d801fcc42080c53ee2815cf81a53ba303a7049596905cd"
+    },
+    {
+      "path": "groups/A2/audits/fold03_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "0ac099532b8895601f6721ff476598859a6ea4ab4147516ff0272ad3abaae136",
+      "sha256_after": "638c93e4df4de99093839daaba95b0c1a2c342d21f5d49ef7542e70a914fc201"
+    },
+    {
+      "path": "groups/A2/audits/fold04_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "28296410a58681330af9d69325ffd6396eee89d293f066a1c1f111fadb1b0e1a",
+      "sha256_after": "015321c691de9d08d74feaeaf03ba2dbf6bd146eb3087a3059d221941e989ff2"
+    },
+    {
+      "path": "groups/A2/audits/fold05_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "2a4b40dba9ede5c2a4210a9712b734cc1789cb3fd7b12f2dfa8d8a062e690dd9",
+      "sha256_after": "f9cc681a67e52b95810f2377230f1438451b3e2610649b2ec2713cf2c995b727"
+    },
+    {
+      "path": "groups/A2/audits/fold06_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "ff274e2a2bc867c52b34df9bf01fb08f2b37ce0daab3e468b6c8c923bf9b044a",
+      "sha256_after": "ec1d61d3c08186fd086850eba54b28af29ef95077e4e4c77fb9a52518983e74c"
+    },
+    {
+      "path": "groups/A2/audits/fold07_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "70f0b0bb13f806f41a9857bdb4e90e1b55ea9b4d9f7b45cfd6cf43521585543b",
+      "sha256_after": "43a3246cf443096d0b705fe7527e18a81edbdff9b8d930d807d2674ccc09b63e"
+    },
+    {
+      "path": "groups/A2/audits/fold08_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "1f22ec241913d87cc9b34afe470b523ec155ce5346bb878d2948a088e8e5c08b",
+      "sha256_after": "67003afb49b84101e66fe1e1098365b3d8b666c65e14082f589487db908cc3f9"
+    },
+    {
+      "path": "groups/A2/audits/fold09_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "59c5719aebab92072e250d894ed641b2c48f5c9aa1f075a856bd729c3da4bb24",
+      "sha256_after": "359440d6a38d8076364719ec6a5bc1bac69b13463153efd8ea4879c135eb057c"
+    },
+    {
+      "path": "groups/A2/audits/fold10_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "875876efd2660910f519f732847265c456b0f15a85ca44242dc3ea916d1d2093",
+      "sha256_after": "e2dc2fd6119054eb2d40c21d1ac082d7a634290f19e81e622d57b699cffb3b97"
+    },
+    {
+      "path": "groups/A3/audits/fold01_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "499b269d0554f5069734ba46563ba73a63a9f7d6c9b3bf3596dca8673e7ec6bb",
+      "sha256_after": "4c8d4e7888f6f0b244d9807db6bae98fa742a6205470ad946274203588628efe"
+    },
+    {
+      "path": "groups/A3/audits/fold02_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "01dbc3a05f934b38fe428b49aa92a79cec1c4c55819f6be9911bc765cfadf575",
+      "sha256_after": "739e6fc6182bee53d49d39cdf1fa5340a7dd7f0a796fbc12bb2167ae14a625a1"
+    },
+    {
+      "path": "groups/A3/audits/fold03_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "d3613a87ec51a49d12aecbc1964d8f08773ad7e0766708f768f13de75ffd96d1",
+      "sha256_after": "bf7c4da527baf2d45774714be1410e4fb16fa3fcd49f47622580967553a8291b"
+    },
+    {
+      "path": "groups/A3/audits/fold04_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "b0a597139d781641e7cf66527f700d10234063e5aa3c1aa6b661431d35e0445b",
+      "sha256_after": "08dd04a06a111cb8367f5dd4207560f513ebe4bc452c9c8b2671e1bab19da71f"
+    },
+    {
+      "path": "groups/A3/audits/fold05_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "96189e8595758cda60a668d272af9d5258c2084751c42d354ff6e9632ca3b435",
+      "sha256_after": "95544721a87e8b7e03c8b127ce24dd5ca8ccda9eee2fc493ded9c72e446fba67"
+    },
+    {
+      "path": "groups/A3/audits/fold06_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "190b2d45c6c46109b6c054ab088ca14dd3dd77a2e115bc6898e585c186dd2b33",
+      "sha256_after": "bb95c0e4a74e6aa5e05f951f6114ebc09e35775200fdd535c0b9c0b88ecd30a7"
+    },
+    {
+      "path": "groups/A3/audits/fold07_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "6666272aa18c9dfd87d2b8bf09e4255afaae2b603ca04a01b8fbf5197d5daa09",
+      "sha256_after": "748bf13bfc9aa391cd3d607d178f5c198ecb54fba3000ad158cef9677b468b4e"
+    },
+    {
+      "path": "groups/A3/audits/fold08_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "7a50662dd2f2f23e14576542861d625899bec187ebaef126b78760c01bd9b32a",
+      "sha256_after": "7a66f7908fd1e1909e7e0124e96598f3a17b4269ae929b8028df010d304f0f4b"
+    },
+    {
+      "path": "groups/A3/audits/fold09_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "b572522794e76cb21df6c137122c676a79c9f19a26ce14196ef590fb119d30ca",
+      "sha256_after": "5bb9dc2f288027e522b273f6dab6925df6a1ef66614e235391bca1ec96478d0c"
+    },
+    {
+      "path": "groups/A3/audits/fold10_replay.json",
+      "old_experiment": "Experiment 83.9.3",
+      "new_experiment": "Experiment 83.9.4",
+      "sha256_before": "1b05d41f3eebb4d8eaf6e6c8fd2f4c977914e9a32d836e5c5e426a7a1fefd9e5",
+      "sha256_after": "16bc6a3908215231a60531dcb3d043b0608e80a464ab31572418377fe6dff539"
+    }
+  ],
+  "reason": "The prediction JSON files duplicated full-cohort intermediate tensors, had no reader, and were reproducible from retained checkpoints. Replay audit headers were corrected to this experiment identity."
+}

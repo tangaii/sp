@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "abide_fixed_tensor_regression": true,
+  "abide_binary_jacobian_regression": true,
+  "tadpole_top2_route": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "tadpole_class_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "labels_not_used_for_route": true
+}

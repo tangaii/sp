@@ -1,0 +1,308 @@
+{
+  "experiment": "Experiment 83.9.4",
+  "status": "PASS",
+  "probe": "spawned independent CUDA training processes",
+  "workers_tested": [
+    1,
+    2,
+    4,
+    8,
+    10
+  ],
+  "measurements": [
+    {
+      "workers": 1,
+      "status": "PASS",
+      "stable": true,
+      "seconds": 7.474098268896341,
+      "total_updates": 30,
+      "total_updates_per_second": 4.013862130344981,
+      "peak_allocated_bytes": 68731904,
+      "children": [
+        {
+          "worker_id": 0,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.0862065218389034,
+          "updates_per_second": 27.619057146896175,
+          "peak_allocated_bytes": 68731904
+        }
+      ],
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "workers": 2,
+      "status": "PASS",
+      "stable": true,
+      "seconds": 8.133248537778854,
+      "total_updates": 60,
+      "total_updates_per_second": 7.377126091905421,
+      "peak_allocated_bytes": 68731904,
+      "children": [
+        {
+          "worker_id": 0,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.4009132385253906,
+          "updates_per_second": 21.41460240005882,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 1,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.4746383652091026,
+          "updates_per_second": 20.34397090689148,
+          "peak_allocated_bytes": 68731904
+        }
+      ],
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "workers": 4,
+      "status": "PASS",
+      "stable": true,
+      "seconds": 8.879138264805079,
+      "total_updates": 120,
+      "total_updates_per_second": 13.51482502256477,
+      "peak_allocated_bytes": 68731904,
+      "children": [
+        {
+          "worker_id": 0,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.681994717568159,
+          "updates_per_second": 17.83596564641667,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 1,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.7619119845330715,
+          "updates_per_second": 17.026957227917585,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 2,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.6921805925667286,
+          "updates_per_second": 17.7286042233208,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 3,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.7004962377250195,
+          "updates_per_second": 17.641909070104735,
+          "peak_allocated_bytes": 68731904
+        }
+      ],
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workers": 8,
+      "status": "PASS",
+      "stable": true,
+      "seconds": 10.376544121652842,
+      "total_updates": 240,
+      "total_updates_per_second": 23.12908779515422,
+      "peak_allocated_bytes": 68731904,
+      "children": [
+        {
+          "worker_id": 0,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 2.0153521820902824,
+          "updates_per_second": 14.885735737207284,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 1,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 2.0498678609728813,
+          "updates_per_second": 14.635089690982225,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 2,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.9502861835062504,
+          "updates_per_second": 15.382357857894272,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 3,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 2.067508690059185,
+          "updates_per_second": 14.510217124717968,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 4,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 2.1064764708280563,
+          "updates_per_second": 14.241792118478775,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 5,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 2.1057303957641125,
+          "updates_per_second": 14.246838085420624,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 6,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 2.041061904281378,
+          "updates_per_second": 14.698231316292425,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 7,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.9744828045368195,
+          "updates_per_second": 15.193852248836118,
+          "peak_allocated_bytes": 68731904
+        }
+      ],
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workers": 10,
+      "status": "PASS",
+      "stable": true,
+      "seconds": 10.255749609321356,
+      "total_updates": 300,
+      "total_updates_per_second": 29.25188420428408,
+      "peak_allocated_bytes": 68731904,
+      "children": [
+        {
+          "worker_id": 0,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.3084208965301514,
+          "updates_per_second": 22.928401770071147,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 1,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.2216461971402168,
+          "updates_per_second": 24.557028107014762,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 2,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.5924714542925358,
+          "updates_per_second": 18.838642236967235,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 3,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.3479754738509655,
+          "updates_per_second": 22.255597807202278,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 4,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 2.0314565785229206,
+          "updates_per_second": 14.76772888830984,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 5,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.8451370187103748,
+          "updates_per_second": 16.258955132214496,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 6,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.7857073731720448,
+          "updates_per_second": 16.800065033449147,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 7,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.743698175996542,
+          "updates_per_second": 17.20481239986082,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 8,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.5737609528005123,
+          "updates_per_second": 19.0626155431134,
+          "peak_allocated_bytes": 68731904
+        },
+        {
+          "worker_id": 9,
+          "status": "PASS",
+          "updates": 30,
+          "seconds": 1.8580687269568443,
+          "updates_per_second": 16.14579674301616,
+          "peak_allocated_bytes": 68731904
+        }
+      ],
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "selected_workers": 10,
+  "formal_training_processes": 10,
+  "formal_mapping": "one worker per fold; selected concurrency is used only when stable",
+  "gpu": "PPU-ZW810E"
+}
