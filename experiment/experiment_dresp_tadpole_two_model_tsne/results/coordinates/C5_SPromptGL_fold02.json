@@ -1,0 +1,17 @@
+{
+  "model": "SPromptGL",
+  "fold": 2,
+  "pca_sha256": "e4d97a7058cfbe67eda24c0e6be6d325643988cb96256fa92c84e4ddffbb4044",
+  "coordinate_sha256": "96e63150a92354cd39adeb4da3ed87f1826b13219e272c1f560aa8dcdeced4ff",
+  "kl_divergence": 0.1099962443113327,
+  "runtime_sec": 3.398695331066847,
+  "params": {
+    "perplexity": 100,
+    "early_exaggeration": 48,
+    "learning_rate": 200,
+    "metric": "euclidean",
+    "init": "pca",
+    "random_state": 0,
+    "n_iter": 3000
+  }
+}

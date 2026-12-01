@@ -1,0 +1,3259 @@
+{
+  "status": "COMPLETE_AUDITED",
+  "generated_at_utc": "2026-12-01T11:40:31.042028+00:00",
+  "authoritative_root": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne",
+  "overlap_label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+  "source_provenance": {
+    "SPromptGL": {
+      "1": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold01.pt",
+        "sha256": "cd220501f916571a64badeaced4fcce6dab0872a56b05270a16fe1a161abe307",
+        "E83_3_corroboration_sha256": "cd220501f916571a64badeaced4fcce6dab0872a56b05270a16fe1a161abe307",
+        "comparison_candidate_sha256": "8c9e8160691e3886745651afbd012272c3ec5064ae16d053eda34285c8d957cc"
+      },
+      "2": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold02.pt",
+        "sha256": "bd64c5a76058b5c633fb896fbac65ebe43b5d247fd6c0952160632c4e369b832",
+        "E83_3_corroboration_sha256": "bd64c5a76058b5c633fb896fbac65ebe43b5d247fd6c0952160632c4e369b832",
+        "comparison_candidate_sha256": "8d16c2a6bd6fd8e1782343f3cf6029e955aac200e1b8eb41af92d548499e84ee"
+      },
+      "3": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold03.pt",
+        "sha256": "2878561ad6300a30362c3f4cb1566cb84489e10489ed63c8f26f7c05e929eb57",
+        "E83_3_corroboration_sha256": "2878561ad6300a30362c3f4cb1566cb84489e10489ed63c8f26f7c05e929eb57",
+        "comparison_candidate_sha256": "4bbb5ed8913057ef0e8dc6b60dd99bc2111364dfd959615f67dfcd4bb6de056c"
+      },
+      "4": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold04.pt",
+        "sha256": "f983e86195479af2773307cc0bb64469cfa7dcdda78c1a9d4ce99287857e16ef",
+        "E83_3_corroboration_sha256": "f983e86195479af2773307cc0bb64469cfa7dcdda78c1a9d4ce99287857e16ef",
+        "comparison_candidate_sha256": "55f62d9e71033827474569ee2ac1dbd69dc3ea214baa14bf370bebccdcf22ce9"
+      },
+      "5": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold05.pt",
+        "sha256": "d9656cfe512b5c1a2100199fd39ebcca7e3e5032d197267b44d4a746a876a256",
+        "E83_3_corroboration_sha256": "d9656cfe512b5c1a2100199fd39ebcca7e3e5032d197267b44d4a746a876a256",
+        "comparison_candidate_sha256": "9c1e8d67eb9135c40201fc243964d3e708acbd55953afb7ea95bc8a8b8d85d25"
+      },
+      "6": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold06.pt",
+        "sha256": "8fc18e28b537177a3e40f41089d3d542783027eadbc8015aeb29415c917d7777",
+        "E83_3_corroboration_sha256": "8fc18e28b537177a3e40f41089d3d542783027eadbc8015aeb29415c917d7777",
+        "comparison_candidate_sha256": "7e1267d480d0db5755586e5e78a06c999798274caa31cabf5439a8430d6bb828"
+      },
+      "7": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold07.pt",
+        "sha256": "bebdd0548e4b53bf365fb3da8660bbfaad4d75d469b9506536f59c6780049b73",
+        "E83_3_corroboration_sha256": "bebdd0548e4b53bf365fb3da8660bbfaad4d75d469b9506536f59c6780049b73",
+        "comparison_candidate_sha256": "2ce781eb275ae07b9fae81abebaf800f5df6af9be9cf16b949ff06b03ede10f3"
+      },
+      "8": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold08.pt",
+        "sha256": "79f20b3ad0bca71f9be29a02e06fa04ba28ec675a9038650c3b069d2732328ea",
+        "E83_3_corroboration_sha256": "79f20b3ad0bca71f9be29a02e06fa04ba28ec675a9038650c3b069d2732328ea",
+        "comparison_candidate_sha256": "44ccc85713af61b4d4e49e1d5cd32040e3937af142347110749119b0882bbffc"
+      },
+      "9": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold09.pt",
+        "sha256": "ca92a4b41e68b88235cc5aa72640d753916ef9493369fcf777165d8012c7269d",
+        "E83_3_corroboration_sha256": "ca92a4b41e68b88235cc5aa72640d753916ef9493369fcf777165d8012c7269d",
+        "comparison_candidate_sha256": "86bda8f5e620ff009411bdbfd4774253f6dd40b5cb1c22ab14ac4692b98650c9"
+      },
+      "10": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold10.pt",
+        "sha256": "fbc5c0533e381a141900660f6f6d28a8a227523a5616193d34fb7d1861f21e30",
+        "E83_3_corroboration_sha256": "fbc5c0533e381a141900660f6f6d28a8a227523a5616193d34fb7d1861f21e30",
+        "comparison_candidate_sha256": "95915f1bd1302d0549f9587812d1d6c582ce2570b8a7b5e89036b2ad50455aad"
+      }
+    },
+    "DReSP": {
+      "1": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold01.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold01.pt",
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02"
+      },
+      "2": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold02.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold02.pt",
+        "sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+        "audit_experiment": "Experiment 83.9.2",
+        "audit_group": "G2"
+      },
+      "3": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold03.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold03.pt",
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02"
+      },
+      "4": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold04.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold04.pt",
+        "sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+        "audit_experiment": "Experiment 83.9.1",
+        "audit_group": "A2"
+      },
+      "5": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold05.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold05.pt",
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02"
+      },
+      "6": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold06.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold06.pt",
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02"
+      },
+      "7": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold07.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold07.pt",
+        "sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "audit_experiment": "Experiment 83.9",
+        "audit_group": "G2"
+      },
+      "8": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold08.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold08.pt",
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02"
+      },
+      "9": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold09.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold09.pt",
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02"
+      },
+      "10": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold10.pt",
+        "model_root_copy": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold10.pt",
+        "sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "audit_experiment": "Experiment 83.9",
+        "audit_group": "G2"
+      }
+    }
+  },
+  "categories": {
+    "DATA_IDENTITY": {
+      "status": "PASS",
+      "checks": 4,
+      "failures": 0
+    },
+    "DUAL_PATH_SOURCE_RESOLUTION_AUDIT": {
+      "status": "PASS",
+      "checks": 9,
+      "failures": 0
+    },
+    "MODEL_IMMUTABILITY": {
+      "status": "PASS",
+      "checks": 1,
+      "failures": 0
+    },
+    "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT": {
+      "status": "PASS",
+      "checks": 12,
+      "failures": 0
+    },
+    "SOURCE_IDENTITY": {
+      "status": "PASS",
+      "checks": 23,
+      "failures": 0
+    },
+    "FEATURE_EXTRACTION": {
+      "status": "PASS",
+      "checks": 43,
+      "failures": 0
+    },
+    "CHECKPOINT_REPLAY": {
+      "status": "PASS",
+      "checks": 21,
+      "failures": 0
+    },
+    "DPSL_FEATURE_AUDIT": {
+      "status": "PASS",
+      "checks": 2,
+      "failures": 0
+    },
+    "LABEL_INDEPENDENCE": {
+      "status": "PASS",
+      "checks": 2,
+      "failures": 0
+    },
+    "NEGATIVE_CONTROL_AUDIT": {
+      "status": "PASS",
+      "checks": 1,
+      "failures": 0
+    },
+    "METHOD_A_AUDIT": {
+      "status": "PASS",
+      "checks": 1,
+      "failures": 0
+    },
+    "METHOD_B_AUDIT": {
+      "status": "PASS",
+      "checks": 1,
+      "failures": 0
+    },
+    "METRIC_RECOMPUTATION": {
+      "status": "PASS",
+      "checks": 3,
+      "failures": 0
+    },
+    "RESULT_GRID_AUDIT": {
+      "status": "PASS",
+      "checks": 2,
+      "failures": 0
+    },
+    "FIGURE_AUDIT": {
+      "status": "PASS",
+      "checks": 1,
+      "failures": 0
+    },
+    "OVERLAP_DISCLOSURE": {
+      "status": "PASS",
+      "checks": 1,
+      "failures": 0
+    }
+  },
+  "checks": [
+    {
+      "category": "DATA_IDENTITY",
+      "name": "locked_data_sha256",
+      "status": "PASS",
+      "detail": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/inputs/processed_standard_data.csv",
+        "sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "expected": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc"
+      }
+    },
+    {
+      "category": "DATA_IDENTITY",
+      "name": "locked_split_sha256",
+      "status": "PASS",
+      "detail": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/inputs/split_indices.json",
+        "sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+        "expected": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "DATA_IDENTITY",
+      "name": "shape_and_counts",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          365
+        ],
+        "class_counts": [
+          209,
+          315,
+          74
+        ],
+        "expected": [
+          209,
+          315,
+          74
+        ]
+      }
+    },
+    {
+      "category": "DATA_IDENTITY",
+      "name": "patient_ids",
+      "status": "PASS",
+      "detail": {
+        "count": 598,
+        "unique_RID": 598
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "both_roots_recorded",
+      "status": "PASS",
+      "detail": {
+        "DReSP_selection_reason": "complete E83.9.2-G2 source with matching key hashes on both paths",
+        "SPromptGL_selection_reason": "complete E83.4-G1 evidence and exact locked metrics",
+        "abide_commit": "c972372b7d57ce1c5fd83bc1cb7d82df8ea6261d",
+        "abide_local_historical_artifacts": "UNAVAILABLE",
+        "abide_method_source": "VERIFIED_GITHUB_COMMIT",
+        "all_historical_experiments_checked_on_both_roots": {
+          "experiment83_3_tadpole_four_group_mmgpl12_fidelity": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 13,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_3_tadpole_four_group_mmgpl12_fidelity"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment83_3_tadpole_four_group_mmgpl12_fidelity"
+            }
+          },
+          "experiment83_4_tadpole_four_group_complete_evidence": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 13,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment83_4_tadpole_four_group_complete_evidence"
+            }
+          },
+          "experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 11,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 11,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial"
+            }
+          },
+          "experiment83_9_1_tadpole_s02_four_group_cumulative_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 14,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap"
+            }
+          },
+          "experiment83_9_2_tadpole_s02_fold2_cumulative_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 11,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 10,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap"
+            }
+          },
+          "experiment83_9_5_tadpole_six_group_cumulative_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 12,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap"
+            }
+          },
+          "experiment83_9_tadpole_s02_two_group_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_tadpole_s02_two_group_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 13,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap"
+            }
+          },
+          "experiment83_tadpole_four_group_comparison": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_tadpole_four_group_comparison"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 19,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_tadpole_four_group_comparison"
+            }
+          },
+          "experiment_dresp_tsne_five_models_label_guided": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 8,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment_dresp_tsne_five_models_label_guided"
+            }
+          }
+        },
+        "data_root": "/data/adodas/SPromptGL-main/experiment",
+        "local_ABIDE_candidates": [
+          {
+            "complete_required_files": true,
+            "exists": true,
+            "non_authoritative_marker": true,
+            "root": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided"
+          },
+          {
+            "complete_required_files": false,
+            "exists": false,
+            "non_authoritative_marker": false,
+            "root": "/model/spromptgl/experiment/experiment_dresp_tsne_five_models_label_guided"
+          }
+        ],
+        "local_ABIDE_staging_vs_fixed_commit": {
+          "code/audit.py": {
+            "byte_identical": false,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/code/audit.py",
+            "fixed_commit_sha256": "b7f1a11b40f743765f75ef2fe396820c78c6e78df7bd1f9a2434aac2f087c395",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/code/audit.py",
+            "local_staging_sha256": "07f134e73da707c85c6936b83dfc48794bc9eeee6fc16d6e87ad15cd433e4760"
+          },
+          "code/run_experiment.py": {
+            "byte_identical": false,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/code/run_experiment.py",
+            "fixed_commit_sha256": "c454393eff45996e6575b0ffc49b09fa8da1bab97ff1cead51a5683faeb95206",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/code/run_experiment.py",
+            "local_staging_sha256": "325aefea36f8b50ca7e62efdaa2bfa6acdf3641f865a9019b6ece131c8c4c50f"
+          },
+          "config.json": {
+            "byte_identical": false,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/config.json",
+            "fixed_commit_sha256": "0fcfd75e738f287241040353423cba05b705c74a54cb99ed32ca3aa41c538ce8",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/config.json",
+            "local_staging_sha256": "7d25c7bfccfdb468228ed652d667d862675120e0ef93008c4c473e32207ea242"
+          },
+          "results/report.md": {
+            "byte_identical": true,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/results/report.md",
+            "fixed_commit_sha256": "c8eec3569e6703dec9ca2fb69921038296cb725cface13bc1ad45e5ec3ed5702",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/results/report.md",
+            "local_staging_sha256": "c8eec3569e6703dec9ca2fb69921038296cb725cface13bc1ad45e5ec3ed5702"
+          }
+        },
+        "model_root": "/model/spromptgl/experiment",
+        "selected_DReSP_root": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap",
+        "selected_SP_promptGL_root": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence"
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "all_history_names_checked",
+      "status": "PASS",
+      "detail": {
+        "names": [
+          "experiment83_3_tadpole_four_group_mmgpl12_fidelity",
+          "experiment83_4_tadpole_four_group_complete_evidence",
+          "experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial",
+          "experiment83_9_1_tadpole_s02_four_group_cumulative_overlap",
+          "experiment83_9_2_tadpole_s02_fold2_cumulative_overlap",
+          "experiment83_9_5_tadpole_six_group_cumulative_overlap",
+          "experiment83_9_tadpole_s02_two_group_overlap",
+          "experiment83_tadpole_four_group_comparison",
+          "experiment_dresp_tsne_five_models_label_guided"
+        ]
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "abide_method_source",
+      "status": "PASS",
+      "detail": {
+        "DReSP_selection_reason": "complete E83.9.2-G2 source with matching key hashes on both paths",
+        "SPromptGL_selection_reason": "complete E83.4-G1 evidence and exact locked metrics",
+        "abide_commit": "c972372b7d57ce1c5fd83bc1cb7d82df8ea6261d",
+        "abide_local_historical_artifacts": "UNAVAILABLE",
+        "abide_method_source": "VERIFIED_GITHUB_COMMIT",
+        "all_historical_experiments_checked_on_both_roots": {
+          "experiment83_3_tadpole_four_group_mmgpl12_fidelity": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 13,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_3_tadpole_four_group_mmgpl12_fidelity"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment83_3_tadpole_four_group_mmgpl12_fidelity"
+            }
+          },
+          "experiment83_4_tadpole_four_group_complete_evidence": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 13,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment83_4_tadpole_four_group_complete_evidence"
+            }
+          },
+          "experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 11,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 11,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_8_5_2_tadpole_cognitive_strong_anchor_factorial"
+            }
+          },
+          "experiment83_9_1_tadpole_s02_four_group_cumulative_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 14,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap"
+            }
+          },
+          "experiment83_9_2_tadpole_s02_fold2_cumulative_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 11,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 10,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap"
+            }
+          },
+          "experiment83_9_5_tadpole_six_group_cumulative_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 12,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap"
+            }
+          },
+          "experiment83_9_tadpole_s02_two_group_overlap": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_tadpole_s02_two_group_overlap"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 13,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_9_tadpole_s02_two_group_overlap"
+            }
+          },
+          "experiment83_tadpole_four_group_comparison": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment83_tadpole_four_group_comparison"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 19,
+              "exists": true,
+              "path": "/model/spromptgl/experiment/experiment83_tadpole_four_group_comparison"
+            }
+          },
+          "experiment_dresp_tsne_five_models_label_guided": {
+            "/data/adodas/SPromptGL-main/experiment": {
+              "entry_count": 8,
+              "exists": true,
+              "path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided"
+            },
+            "/model/spromptgl/experiment": {
+              "entry_count": 0,
+              "exists": false,
+              "path": "/model/spromptgl/experiment/experiment_dresp_tsne_five_models_label_guided"
+            }
+          }
+        },
+        "data_root": "/data/adodas/SPromptGL-main/experiment",
+        "local_ABIDE_candidates": [
+          {
+            "complete_required_files": true,
+            "exists": true,
+            "non_authoritative_marker": true,
+            "root": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided"
+          },
+          {
+            "complete_required_files": false,
+            "exists": false,
+            "non_authoritative_marker": false,
+            "root": "/model/spromptgl/experiment/experiment_dresp_tsne_five_models_label_guided"
+          }
+        ],
+        "local_ABIDE_staging_vs_fixed_commit": {
+          "code/audit.py": {
+            "byte_identical": false,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/code/audit.py",
+            "fixed_commit_sha256": "b7f1a11b40f743765f75ef2fe396820c78c6e78df7bd1f9a2434aac2f087c395",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/code/audit.py",
+            "local_staging_sha256": "07f134e73da707c85c6936b83dfc48794bc9eeee6fc16d6e87ad15cd433e4760"
+          },
+          "code/run_experiment.py": {
+            "byte_identical": false,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/code/run_experiment.py",
+            "fixed_commit_sha256": "c454393eff45996e6575b0ffc49b09fa8da1bab97ff1cead51a5683faeb95206",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/code/run_experiment.py",
+            "local_staging_sha256": "325aefea36f8b50ca7e62efdaa2bfa6acdf3641f865a9019b6ece131c8c4c50f"
+          },
+          "config.json": {
+            "byte_identical": false,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/config.json",
+            "fixed_commit_sha256": "0fcfd75e738f287241040353423cba05b705c74a54cb99ed32ca3aa41c538ce8",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/config.json",
+            "local_staging_sha256": "7d25c7bfccfdb468228ed652d667d862675120e0ef93008c4c473e32207ea242"
+          },
+          "results/report.md": {
+            "byte_identical": true,
+            "fixed_commit_path": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/results/report.md",
+            "fixed_commit_sha256": "c8eec3569e6703dec9ca2fb69921038296cb725cface13bc1ad45e5ec3ed5702",
+            "local_staging_path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided/results/report.md",
+            "local_staging_sha256": "c8eec3569e6703dec9ca2fb69921038296cb725cface13bc1ad45e5ec3ed5702"
+          }
+        },
+        "model_root": "/model/spromptgl/experiment",
+        "selected_DReSP_root": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap",
+        "selected_SP_promptGL_root": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence"
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "local_abide_staging_disclosed",
+      "status": "PASS",
+      "detail": {
+        "complete_required_files": true,
+        "exists": true,
+        "non_authoritative_marker": true,
+        "root": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tsne_five_models_label_guided"
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "github_commit_checkout",
+      "status": "PASS",
+      "detail": "c972372b7d57ce1c5fd83bc1cb7d82df8ea6261d"
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "abide_reference_config.json",
+      "status": "PASS",
+      "detail": {
+        "fixed": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/config.json",
+        "target": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/references/abide_c972372/config.json",
+        "sha256": "0fcfd75e738f287241040353423cba05b705c74a54cb99ed32ca3aa41c538ce8"
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "abide_reference_code/run_experiment.py",
+      "status": "PASS",
+      "detail": {
+        "fixed": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/code/run_experiment.py",
+        "target": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/references/abide_c972372/run_experiment.py",
+        "sha256": "c454393eff45996e6575b0ffc49b09fa8da1bab97ff1cead51a5683faeb95206"
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "abide_reference_code/audit.py",
+      "status": "PASS",
+      "detail": {
+        "fixed": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/code/audit.py",
+        "target": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/references/abide_c972372/audit.py",
+        "sha256": "b7f1a11b40f743765f75ef2fe396820c78c6e78df7bd1f9a2434aac2f087c395"
+      }
+    },
+    {
+      "category": "DUAL_PATH_SOURCE_RESOLUTION_AUDIT",
+      "name": "abide_reference_results/report.md",
+      "status": "PASS",
+      "detail": {
+        "fixed": "/tmp/SPromptGL-c972-git2/experiment/experiment_dresp_tsne_five_models_label_guided/results/report.md",
+        "target": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/references/abide_c972372/report.md",
+        "sha256": "c8eec3569e6703dec9ca2fb69921038296cb725cface13bc1ad45e5ec3ed5702"
+      }
+    },
+    {
+      "category": "MODEL_IMMUTABILITY",
+      "name": "manifest_source_hashes_unchanged",
+      "status": "PASS",
+      "detail": {
+        "failures": [],
+        "checked_source_files": 154
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "E83.4_G1_audit_and_summary",
+      "status": "PASS",
+      "detail": {
+        "audit": {
+          "training_status": "REUSED_VERIFIED_FORMAL",
+          "execution_audit": "PASS",
+          "checkpoint_replay_audit": "PASS",
+          "latest_replay_audit": "PASS",
+          "method_fidelity_audit": "GO_METHOD_FIDELITY"
+        },
+        "summary": {
+          "ACC_mean": 0.8712711864406779,
+          "ACC_std": 0.051060609418720385,
+          "AUC_mean": 0.9015639788164357,
+          "AUC_std": 0.0334561436782312
+        }
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_01_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold01.pt",
+        "selected_sha256": "cd220501f916571a64badeaced4fcce6dab0872a56b05270a16fe1a161abe307",
+        "E83_3_sha256": "cd220501f916571a64badeaced4fcce6dab0872a56b05270a16fe1a161abe307",
+        "comparison_candidate_sha256": "8c9e8160691e3886745651afbd012272c3ec5064ae16d053eda34285c8d957cc",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_01_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 1,
+        "epoch": 148,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_02_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold02.pt",
+        "selected_sha256": "bd64c5a76058b5c633fb896fbac65ebe43b5d247fd6c0952160632c4e369b832",
+        "E83_3_sha256": "bd64c5a76058b5c633fb896fbac65ebe43b5d247fd6c0952160632c4e369b832",
+        "comparison_candidate_sha256": "8d16c2a6bd6fd8e1782343f3cf6029e955aac200e1b8eb41af92d548499e84ee",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_02_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 2,
+        "epoch": 258,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_03_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold03.pt",
+        "selected_sha256": "2878561ad6300a30362c3f4cb1566cb84489e10489ed63c8f26f7c05e929eb57",
+        "E83_3_sha256": "2878561ad6300a30362c3f4cb1566cb84489e10489ed63c8f26f7c05e929eb57",
+        "comparison_candidate_sha256": "4bbb5ed8913057ef0e8dc6b60dd99bc2111364dfd959615f67dfcd4bb6de056c",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_03_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 3,
+        "epoch": 32,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_04_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold04.pt",
+        "selected_sha256": "f983e86195479af2773307cc0bb64469cfa7dcdda78c1a9d4ce99287857e16ef",
+        "E83_3_sha256": "f983e86195479af2773307cc0bb64469cfa7dcdda78c1a9d4ce99287857e16ef",
+        "comparison_candidate_sha256": "55f62d9e71033827474569ee2ac1dbd69dc3ea214baa14bf370bebccdcf22ce9",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_04_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 4,
+        "epoch": 245,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_05_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold05.pt",
+        "selected_sha256": "d9656cfe512b5c1a2100199fd39ebcca7e3e5032d197267b44d4a746a876a256",
+        "E83_3_sha256": "d9656cfe512b5c1a2100199fd39ebcca7e3e5032d197267b44d4a746a876a256",
+        "comparison_candidate_sha256": "9c1e8d67eb9135c40201fc243964d3e708acbd55953afb7ea95bc8a8b8d85d25",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_05_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 5,
+        "epoch": 215,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_06_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold06.pt",
+        "selected_sha256": "8fc18e28b537177a3e40f41089d3d542783027eadbc8015aeb29415c917d7777",
+        "E83_3_sha256": "8fc18e28b537177a3e40f41089d3d542783027eadbc8015aeb29415c917d7777",
+        "comparison_candidate_sha256": "7e1267d480d0db5755586e5e78a06c999798274caa31cabf5439a8430d6bb828",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_06_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 6,
+        "epoch": 100,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_07_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold07.pt",
+        "selected_sha256": "bebdd0548e4b53bf365fb3da8660bbfaad4d75d469b9506536f59c6780049b73",
+        "E83_3_sha256": "bebdd0548e4b53bf365fb3da8660bbfaad4d75d469b9506536f59c6780049b73",
+        "comparison_candidate_sha256": "2ce781eb275ae07b9fae81abebaf800f5df6af9be9cf16b949ff06b03ede10f3",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_07_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 7,
+        "epoch": 431,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_08_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold08.pt",
+        "selected_sha256": "79f20b3ad0bca71f9be29a02e06fa04ba28ec675a9038650c3b069d2732328ea",
+        "E83_3_sha256": "79f20b3ad0bca71f9be29a02e06fa04ba28ec675a9038650c3b069d2732328ea",
+        "comparison_candidate_sha256": "44ccc85713af61b4d4e49e1d5cd32040e3937af142347110749119b0882bbffc",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_08_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 8,
+        "epoch": 289,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_09_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold09.pt",
+        "selected_sha256": "ca92a4b41e68b88235cc5aa72640d753916ef9493369fcf777165d8012c7269d",
+        "E83_3_sha256": "ca92a4b41e68b88235cc5aa72640d753916ef9493369fcf777165d8012c7269d",
+        "comparison_candidate_sha256": "86bda8f5e620ff009411bdbfd4774253f6dd40b5cb1c22ab14ac4692b98650c9",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_09_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 9,
+        "epoch": 48,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_10_source_chain",
+      "status": "PASS",
+      "detail": {
+        "selected": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold10.pt",
+        "selected_sha256": "fbc5c0533e381a141900660f6f6d28a8a227523a5616193d34fb7d1861f21e30",
+        "E83_3_sha256": "fbc5c0533e381a141900660f6f6d28a8a227523a5616193d34fb7d1861f21e30",
+        "comparison_candidate_sha256": "95915f1bd1302d0549f9587812d1d6c582ce2570b8a7b5e89036b2ad50455aad",
+        "candidate_selected": false
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "SPromptGL_fold_10_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "group": "G1_E28_E0",
+        "fold": 10,
+        "epoch": 101,
+        "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+        "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+      }
+    },
+    {
+      "category": "SPROMPTGL_CHECKPOINT_PROVENANCE_AUDIT",
+      "name": "fold_prediction_metrics_and_oof_identity",
+      "status": "PASS",
+      "detail": {
+        "fold_metrics_rows": 10,
+        "oof_correct": 521,
+        "oof_total": 598,
+        "ACC_mean": 0.8712711864406779,
+        "ACC_population_sd": 0.051060609418720385,
+        "AUC_original_mean": 0.9015639788164357,
+        "AUC_original_population_sd": 0.0334561436782312
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_inheritance_and_method",
+      "status": "PASS",
+      "detail": {
+        "inheritance_status": "PASS",
+        "source_experiment": "E83.9.1",
+        "membership_status": "PASS",
+        "method_status": "PASS"
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_ten_fold_best_checkpoint_inheritance_trace",
+      "status": "PASS",
+      "detail": {
+        "E83.9.2_inheritance_audit": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/audits/inheritance_audit.json",
+        "E83.9.1_inheritance_audit": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/audits/inheritance_audit.json",
+        "folds": [
+          {
+            "fold": 1,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold01.pt",
+            "selected_sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+            "best_epoch": 62,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold01.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/S02/best_checkpoints/fold01.pt",
+            "deep_origin_sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+            "status": "PASS"
+          },
+          {
+            "fold": 2,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold02.pt",
+            "selected_sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+            "best_epoch": 96,
+            "extension_from": "E83.9.1 S02 warmup followed by E83.9.2-G2 fold-2 extension",
+            "warmup_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/S02/best_checkpoints/fold02.pt",
+            "warmup_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+            "warmup_reference_sha256": "244a2be897087ffaf13ddf3d278013aab89fc01e80795f803386d33effed01c8",
+            "status": "PASS"
+          },
+          {
+            "fold": 3,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold03.pt",
+            "selected_sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+            "best_epoch": 262,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold03.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/S02/best_checkpoints/fold03.pt",
+            "deep_origin_sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+            "status": "PASS"
+          },
+          {
+            "fold": 4,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold04.pt",
+            "selected_sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+            "best_epoch": 86,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold04.pt",
+            "E83.9.1_A2_origin": null,
+            "deep_origin_sha256": null,
+            "status": "PASS"
+          },
+          {
+            "fold": 5,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold05.pt",
+            "selected_sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+            "best_epoch": 196,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold05.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/S02/best_checkpoints/fold05.pt",
+            "deep_origin_sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+            "status": "PASS"
+          },
+          {
+            "fold": 6,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold06.pt",
+            "selected_sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+            "best_epoch": 331,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold06.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/S02/best_checkpoints/fold06.pt",
+            "deep_origin_sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+            "status": "PASS"
+          },
+          {
+            "fold": 7,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold07.pt",
+            "selected_sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+            "best_epoch": 59,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold07.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/E839_G2/best_checkpoints/fold07.pt",
+            "deep_origin_sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+            "status": "PASS"
+          },
+          {
+            "fold": 8,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold08.pt",
+            "selected_sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+            "best_epoch": 78,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold08.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/S02/best_checkpoints/fold08.pt",
+            "deep_origin_sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+            "status": "PASS"
+          },
+          {
+            "fold": 9,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold09.pt",
+            "selected_sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+            "best_epoch": 129,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold09.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/S02/best_checkpoints/fold09.pt",
+            "deep_origin_sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+            "status": "PASS"
+          },
+          {
+            "fold": 10,
+            "selected_checkpoint": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold10.pt",
+            "selected_sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+            "best_epoch": 95,
+            "E83.9.2_inherited_from": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/groups/A2/best_checkpoints/fold10.pt",
+            "E83.9.1_A2_origin": "/data/adodas/SPromptGL-main/experiment/experiment83_9_1_tadpole_s02_four_group_cumulative_overlap/history/E839_G2/best_checkpoints/fold10.pt",
+            "deep_origin_sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_01_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "model_root_copy_sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_02_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+        "model_root_copy_sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.9.2",
+        "audit_group": "G2",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_03_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "model_root_copy_sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_04_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+        "model_root_copy_sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.9.1",
+        "audit_group": "A2",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_05_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "model_root_copy_sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_06_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "model_root_copy_sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_07_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "model_root_copy_sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.9",
+        "audit_group": "G2",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_08_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "model_root_copy_sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_09_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "model_root_copy_sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.8.5.2",
+        "audit_group": "S02",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "DReSP_fold_10_checkpoint_metadata",
+      "status": "PASS",
+      "detail": {
+        "sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "model_root_copy_sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "audit_status": "TRAINED",
+        "audit_experiment": "Experiment 83.9",
+        "audit_group": "G2",
+        "dpsl_enabled": true,
+        "residual_off_exact_native": true
+      }
+    },
+    {
+      "category": "SOURCE_IDENTITY",
+      "name": "all_selected_checkpoint_sources",
+      "status": "PASS",
+      "detail": {
+        "SPromptGL_folds": 10,
+        "DReSP_folds": 10
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_01_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "cd220501f916571a64badeaced4fcce6dab0872a56b05270a16fe1a161abe307",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_01_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9285430858116968e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_02_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "bd64c5a76058b5c633fb896fbac65ebe43b5d247fd6c0952160632c4e369b832",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_02_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.8496551562895434e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_03_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "2878561ad6300a30362c3f4cb1566cb84489e10489ed63c8f26f7c05e929eb57",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_03_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.8942871099779666e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_04_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "f983e86195479af2773307cc0bb64469cfa7dcdda78c1a9d4ce99287857e16ef",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_04_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.8874969526526684e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_05_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "d9656cfe512b5c1a2100199fd39ebcca7e3e5032d197267b44d4a746a876a256",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_05_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.881317140435158e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_06_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "8fc18e28b537177a3e40f41089d3d542783027eadbc8015aeb29415c917d7777",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_06_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.8762054404829485e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_07_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "bebdd0548e4b53bf365fb3da8660bbfaad4d75d469b9506536f59c6780049b73",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_07_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9669952383848397e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_08_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "79f20b3ad0bca71f9be29a02e06fa04ba28ec675a9038650c3b069d2732328ea",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_08_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.961044309746086e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_09_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "ca92a4b41e68b88235cc5aa72640d753916ef9493369fcf777165d8012c7269d",
+        "test_count": 59,
+        "train_count": 539,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_09_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.797698972489826e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_10_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "fbc5c0533e381a141900660f6f6d28a8a227523a5616193d34fb7d1861f21e30",
+        "test_count": 59,
+        "train_count": 539,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "SPromptGL_fold_10_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.811050414663896e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_01_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_01_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9246520982795232e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_02_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+        "test_count": 60,
+        "train_count": 541,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_02_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.757186889912333e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_03_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_03_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9370880172407965e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_04_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+        "test_count": 60,
+        "train_count": 542,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_04_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.904815676885164e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_05_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_05_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9458618211464227e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_06_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_06_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.8778076144320153e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_07_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "test_count": 60,
+        "train_count": 544,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_07_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9735565232336114e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_08_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "test_count": 60,
+        "train_count": 538,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_08_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9176330573754683e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_09_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "test_count": 59,
+        "train_count": 539,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_09_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.928237918808918e-08
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_10_feature_identity",
+      "status": "PASS",
+      "detail": {
+        "shape": [
+          598,
+          240
+        ],
+        "finite": true,
+        "checkpoint_sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "test_count": 59,
+        "train_count": 543,
+        "probability_rows": 598
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "DReSP_fold_10_prediction_replay",
+      "status": "PASS",
+      "detail": {
+        "sample_index_matches_test_idx": true,
+        "prediction_matches": true,
+        "probability_max_abs": 2.9431915238298245e-08
+      }
+    },
+    {
+      "category": "CHECKPOINT_REPLAY",
+      "name": "all_20_best_checkpoint_replays",
+      "status": "PASS",
+      "detail": {
+        "records": [
+          {
+            "model": "SPromptGL",
+            "fold": 1,
+            "probability_max_abs": 2.9285430858116968e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 2,
+            "probability_max_abs": 2.8496551562895434e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 3,
+            "probability_max_abs": 2.8942871099779666e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 4,
+            "probability_max_abs": 2.8874969526526684e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 5,
+            "probability_max_abs": 2.881317140435158e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 6,
+            "probability_max_abs": 2.8762054404829485e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 7,
+            "probability_max_abs": 2.9669952383848397e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 8,
+            "probability_max_abs": 2.961044309746086e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 9,
+            "probability_max_abs": 2.797698972489826e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 10,
+            "probability_max_abs": 2.811050414663896e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 1,
+            "probability_max_abs": 2.9246520982795232e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 2,
+            "probability_max_abs": 2.757186889912333e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 3,
+            "probability_max_abs": 2.9370880172407965e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 4,
+            "probability_max_abs": 2.904815676885164e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 5,
+            "probability_max_abs": 2.9458618211464227e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 6,
+            "probability_max_abs": 2.8778076144320153e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 7,
+            "probability_max_abs": 2.9735565232336114e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 8,
+            "probability_max_abs": 2.9176330573754683e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 9,
+            "probability_max_abs": 2.928237918808918e-08,
+            "prediction_match": true
+          },
+          {
+            "model": "DReSP",
+            "fold": 10,
+            "probability_max_abs": 2.9431915238298245e-08,
+            "prediction_match": true
+          }
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_extraction_manifest",
+      "status": "PASS",
+      "detail": {
+        "model": "SPromptGL",
+        "status": "PASS",
+        "records": [
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold01.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold02.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold03.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold04.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold05.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold06.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold07.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold08.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold09.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold10.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          }
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_extraction_manifest",
+      "status": "PASS",
+      "detail": {
+        "model": "DReSP",
+        "status": "PASS",
+        "records": [
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold01.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold02.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold03.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold04.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold05.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold06.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold07.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold08.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold09.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          },
+          {
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold10.npz",
+            "status": "REUSED_VERIFIED_FEATURE"
+          }
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_01_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold01.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_02_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold02.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_03_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold03.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_04_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold04.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_05_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold05.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_06_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold06.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_07_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold07.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_08_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold08.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_09_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold09.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "SPromptGL_fold_10_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/SPromptGL_fold10.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_01_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold01.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_02_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold02.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_03_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold03.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_04_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold04.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_05_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold05.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_06_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold06.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_07_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold07.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_08_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold08.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_09_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold09.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "DReSP_fold_10_preprocessing_cache",
+      "status": "PASS",
+      "detail": {
+        "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/preprocessed/DReSP_fold10.npz",
+        "shape": [
+          598,
+          50
+        ]
+      }
+    },
+    {
+      "category": "FEATURE_EXTRACTION",
+      "name": "20_feature_sets_and_preprocessing",
+      "status": "PASS",
+      "detail": {
+        "feature_sets": 20,
+        "required": 20
+      }
+    },
+    {
+      "category": "DPSL_FEATURE_AUDIT",
+      "name": "enhanced_native_residual_identity",
+      "status": "PASS",
+      "detail": {
+        "feature_records": [
+          {
+            "model": "SPromptGL",
+            "fold": 1,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold01.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 2,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold02.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 3,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold03.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 4,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold04.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 5,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold05.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 6,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold06.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 7,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold07.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 8,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold08.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 9,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold09.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 10,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/SPromptGL_fold10.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 1,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold01.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 2,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold02.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 3,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold03.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 4,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold04.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 5,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold05.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 6,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold06.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 7,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold07.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 8,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold08.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 9,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold09.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          },
+          {
+            "model": "DReSP",
+            "fold": 10,
+            "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/inputs/features/DReSP_fold10.npz",
+            "shape": [
+              598,
+              240
+            ],
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "category": "DPSL_FEATURE_AUDIT",
+      "name": "historical_residual_off_replay",
+      "status": "PASS",
+      "detail": {
+        "source": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/audits/checkpoint_replay.json",
+        "source_sha256": "3bc1db5305b9649ccc4bac091418b0aed75b64dded8d5fab753962f1ccd6d2e3"
+      }
+    },
+    {
+      "category": "LABEL_INDEPENDENCE",
+      "name": "fresh_checkpoint_replay_and_test_label_permutation",
+      "status": "PASS",
+      "detail": {
+        "records": [
+          {
+            "model": "SPromptGL",
+            "fold": 1,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 2,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 3,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 4,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 5,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 6,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 7,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 8,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 9,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "SPromptGL",
+            "fold": 10,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 1,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 2,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 3,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 4,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 5,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 6,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 7,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 8,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 9,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          },
+          {
+            "model": "DReSP",
+            "fold": 10,
+            "eval_mode": true,
+            "native_cam_max_abs": 0.0,
+            "enhanced_cam_max_abs": 0.0,
+            "residual_max_abs": 0.0,
+            "logits_max_abs": 0.0,
+            "probability_max_abs": 0.0,
+            "prediction_match": true,
+            "test_label_permutation_max_abs": 0.0,
+            "residual_off_max_abs": 0.0,
+            "enhanced_classifier_logit_max_abs": 0.0
+          }
+        ],
+        "purpose": "Inference-only audit. It writes no extracted features and applies no label-based route to test patients."
+      }
+    },
+    {
+      "category": "LABEL_INDEPENDENCE",
+      "name": "C5_rows_label_free",
+      "status": "PASS",
+      "detail": {
+        "rows": 20,
+        "labels_used": [
+          "none"
+        ]
+      }
+    },
+    {
+      "category": "NEGATIVE_CONTROL_AUDIT",
+      "name": "fixed_patient_level_permutation",
+      "status": "PASS",
+      "detail": {
+        "seed": 2027,
+        "rows": 598,
+        "class_counts": [
+          209,
+          315,
+          74
+        ]
+      }
+    },
+    {
+      "category": "METHOD_A_AUDIT",
+      "name": "formula_and_P0_identity",
+      "status": "PASS",
+      "detail": {
+        "max_formula_abs_error": 0.0,
+        "P0_max_abs_error": 0.0
+      }
+    },
+    {
+      "category": "METHOD_B_AUDIT",
+      "name": "distance_matrix_reconstruction",
+      "status": "PASS",
+      "detail": {
+        "rows": 320,
+        "distance_matrices": 20
+      }
+    },
+    {
+      "category": "METRIC_RECOMPUTATION",
+      "name": "all_460_formal_metric_rows",
+      "status": "PASS",
+      "detail": {
+        "rows": 460,
+        "cache_entries": 440,
+        "errors": []
+      }
+    },
+    {
+      "category": "METRIC_RECOMPUTATION",
+      "name": "ten_fold_mean_population_sd",
+      "status": "PASS",
+      "detail": {
+        "summary_rows": 46,
+        "errors": []
+      }
+    },
+    {
+      "category": "METRIC_RECOMPUTATION",
+      "name": "tSNE_kl_metadata_and_method_a_NA",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "category": "RESULT_GRID_AUDIT",
+      "name": "formal_460_exact_configuration_grid",
+      "status": "PASS",
+      "detail": {
+        "rows": 460,
+        "per_model_fold": {
+          "('DReSP', 1)": 23,
+          "('DReSP', 2)": 23,
+          "('DReSP', 3)": 23,
+          "('DReSP', 4)": 23,
+          "('DReSP', 5)": 23,
+          "('DReSP', 6)": 23,
+          "('DReSP', 7)": 23,
+          "('DReSP', 8)": 23,
+          "('DReSP', 9)": 23,
+          "('DReSP', 10)": 23,
+          "('SPromptGL', 1)": 23,
+          "('SPromptGL', 2)": 23,
+          "('SPromptGL', 3)": 23,
+          "('SPromptGL', 4)": 23,
+          "('SPromptGL', 5)": 23,
+          "('SPromptGL', 6)": 23,
+          "('SPromptGL', 7)": 23,
+          "('SPromptGL', 8)": 23,
+          "('SPromptGL', 9)": 23,
+          "('SPromptGL', 10)": 23
+        },
+        "group_counts": {
+          "('A', 'N1')": 20,
+          "('A', 'P0')": 20,
+          "('A', 'P1')": 20,
+          "('A', 'P2')": 20,
+          "('A', 'P3')": 20,
+          "('A', 'P4')": 20,
+          "('A', 'P5')": 20,
+          "('A', 'P6')": 20,
+          "('A', 'P7')": 20,
+          "('A', 'P8')": 20,
+          "('A', 'P9')": 20,
+          "('B', 'N2')": 20,
+          "('B', 'S0')": 20,
+          "('B', 'S1')": 20,
+          "('B', 'S2')": 20,
+          "('B', 'S3')": 20,
+          "('B', 'S4')": 20,
+          "('B', 'S5')": 20,
+          "('B', 'S6')": 20,
+          "('B', 'S7')": 20,
+          "('B', 'S8')": 20,
+          "('B', 'S9')": 20,
+          "('C5', 'C5')": 20
+        }
+      }
+    },
+    {
+      "category": "RESULT_GRID_AUDIT",
+      "name": "scan_200_fold_7_8_grid",
+      "status": "PASS",
+      "detail": {
+        "rows": 200,
+        "per_model_fold": {
+          "('DReSP', 7)": 50,
+          "('DReSP', 8)": 50,
+          "('SPromptGL', 7)": 50,
+          "('SPromptGL', 8)": 50
+        },
+        "method_counts": {
+          "A": 100,
+          "B": 100
+        }
+      }
+    },
+    {
+      "category": "FIGURE_AUDIT",
+      "name": "550_png_dimensions_titles_and_counts",
+      "status": "PASS",
+      "detail": {
+        "folders": {
+          "formal": {
+            "count": 230,
+            "expected": 230,
+            "dpi": 600,
+            "size": [
+              7200,
+              3300
+            ],
+            "bad": []
+          },
+          "paired": {
+            "count": 220,
+            "expected": 220,
+            "dpi": 600,
+            "size": [
+              6000,
+              5400
+            ],
+            "bad": []
+          },
+          "scan": {
+            "count": 100,
+            "expected": 100,
+            "dpi": 300,
+            "size": [
+              3600,
+              1650
+            ],
+            "bad": []
+          }
+        },
+        "title_checks": {
+          "formal_P0_no_labels": true,
+          "formal_N1_control": true,
+          "formal_N2_control": true,
+          "paired_N2_control": true,
+          "scan_identity": true
+        },
+        "representative_visual_checks": [
+          "formal/A_P0_fold01.png",
+          "paired/B_N2_fold01.png",
+          "scan/B_scan_s0.75_g0.50_fold07.png"
+        ]
+      }
+    },
+    {
+      "category": "OVERLAP_DISCLOSURE",
+      "name": "17_historical_training_test_overlaps",
+      "status": "PASS",
+      "detail": {
+        "count": 17,
+        "label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+        "patients": [
+          {
+            "fold": 2,
+            "csv_row_1based": 340,
+            "zero_based_index": 339,
+            "RID": "4419.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 2,
+            "csv_row_1based": 457,
+            "zero_based_index": 456,
+            "RID": "4197.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 2,
+            "csv_row_1based": 510,
+            "zero_based_index": 509,
+            "RID": "4417.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 4,
+            "csv_row_1based": 270,
+            "zero_based_index": 269,
+            "RID": "2373.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 4,
+            "csv_row_1based": 324,
+            "zero_based_index": 323,
+            "RID": "4356.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 4,
+            "csv_row_1based": 357,
+            "zero_based_index": 356,
+            "RID": "4515.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 4,
+            "csv_row_1based": 558,
+            "zero_based_index": 557,
+            "RID": "4949.0",
+            "true_label": 2,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 7,
+            "csv_row_1based": 255,
+            "zero_based_index": 254,
+            "RID": "2225.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 7,
+            "csv_row_1based": 342,
+            "zero_based_index": 341,
+            "RID": "4431.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 7,
+            "csv_row_1based": 445,
+            "zero_based_index": 444,
+            "RID": "4976.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 7,
+            "csv_row_1based": 449,
+            "zero_based_index": 448,
+            "RID": "4281.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 7,
+            "csv_row_1based": 542,
+            "zero_based_index": 541,
+            "RID": "4676.0",
+            "true_label": 2,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 7,
+            "csv_row_1based": 543,
+            "zero_based_index": 542,
+            "RID": "4686.0",
+            "true_label": 2,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 10,
+            "csv_row_1based": 310,
+            "zero_based_index": 309,
+            "RID": "4251.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 10,
+            "csv_row_1based": 366,
+            "zero_based_index": 365,
+            "RID": "4556.0",
+            "true_label": 1,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 10,
+            "csv_row_1based": 559,
+            "zero_based_index": 558,
+            "RID": "4959.0",
+            "true_label": 2,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          },
+          {
+            "fold": 10,
+            "csv_row_1based": 574,
+            "zero_based_index": 573,
+            "RID": "5054.0",
+            "true_label": 2,
+            "in_original_test": true,
+            "in_extended_train": true,
+            "in_dpsl_legal": true
+          }
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "feature_sets": 20,
+    "formal_records": 460,
+    "scan_records": 200,
+    "formal_png": 230,
+    "paired_png": 220,
+    "scan_png": 100
+  },
+  "replay_details": [
+    {
+      "model": "SPromptGL",
+      "fold": 1,
+      "probability_max_abs": 2.9285430858116968e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 2,
+      "probability_max_abs": 2.8496551562895434e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 3,
+      "probability_max_abs": 2.8942871099779666e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 4,
+      "probability_max_abs": 2.8874969526526684e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 5,
+      "probability_max_abs": 2.881317140435158e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 6,
+      "probability_max_abs": 2.8762054404829485e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 7,
+      "probability_max_abs": 2.9669952383848397e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 8,
+      "probability_max_abs": 2.961044309746086e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 9,
+      "probability_max_abs": 2.797698972489826e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 10,
+      "probability_max_abs": 2.811050414663896e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 1,
+      "probability_max_abs": 2.9246520982795232e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 2,
+      "probability_max_abs": 2.757186889912333e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 3,
+      "probability_max_abs": 2.9370880172407965e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 4,
+      "probability_max_abs": 2.904815676885164e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 5,
+      "probability_max_abs": 2.9458618211464227e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 6,
+      "probability_max_abs": 2.8778076144320153e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 7,
+      "probability_max_abs": 2.9735565232336114e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 8,
+      "probability_max_abs": 2.9176330573754683e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 9,
+      "probability_max_abs": 2.928237918808918e-08,
+      "prediction_match": true
+    },
+    {
+      "model": "DReSP",
+      "fold": 10,
+      "probability_max_abs": 2.9431915238298245e-08,
+      "prediction_match": true
+    }
+  ]
+}

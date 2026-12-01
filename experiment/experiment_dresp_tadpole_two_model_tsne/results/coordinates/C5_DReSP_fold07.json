@@ -1,0 +1,17 @@
+{
+  "model": "DReSP",
+  "fold": 7,
+  "pca_sha256": "c0a0417964370e7d534f6b6f0f0c0f2bf2dda4d896c47caca7516415f112b459",
+  "coordinate_sha256": "c7b7578dc63c0c4d4fba281ae18aca8604e5f26701c9a9958e2336a54b49577f",
+  "kl_divergence": 0.5671035647392273,
+  "runtime_sec": 4.710282538086176,
+  "params": {
+    "perplexity": 100,
+    "early_exaggeration": 48,
+    "learning_rate": 200,
+    "metric": "euclidean",
+    "init": "pca",
+    "random_state": 0,
+    "n_iter": 3000
+  }
+}

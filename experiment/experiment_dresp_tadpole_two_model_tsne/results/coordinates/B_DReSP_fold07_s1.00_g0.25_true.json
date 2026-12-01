@@ -1,0 +1,23 @@
+{
+  "model": "DReSP",
+  "fold": 7,
+  "s": 1.0,
+  "gamma": 0.25,
+  "label_set": "true",
+  "pca_sha256": "c0a0417964370e7d534f6b6f0f0c0f2bf2dda4d896c47caca7516415f112b459",
+  "labels_sha256": "3b99f4f56c8f36ac193cf0ae7c17b8b3a0b83ef7133af69f09ac41f9b327232c",
+  "coordinate_sha256": "3ffb7846aedf63d64ad01023e6b1a10720bc697c1ce0725d70494b5c58b02609",
+  "distance_sha256": "bda291c84bae9ab4bfedd82e8d36395c10f8fb0f36b47316de786969cda16f19",
+  "d_scale": 19.326188726531303,
+  "kl_divergence": 0.3925749659538269,
+  "runtime_sec": 9.184158984571695,
+  "params": {
+    "perplexity": 100,
+    "early_exaggeration": 48,
+    "learning_rate": 200,
+    "metric": "precomputed",
+    "init": "random",
+    "random_state": 0,
+    "n_iter": 3000
+  }
+}

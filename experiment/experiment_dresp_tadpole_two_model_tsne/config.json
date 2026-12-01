@@ -1,0 +1,289 @@
+{
+  "experiment_name": "DReSP TADPOLE Two-Model t-SNE Visualization",
+  "status": "COMPLETE_AUDITED",
+  "authoritative_root": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne",
+  "data_roots": [
+    "/data/adodas/SPromptGL-main/experiment",
+    "/model/spromptgl/experiment"
+  ],
+  "seed": 0,
+  "data": {
+    "n_patients": 598,
+    "n_features": 365,
+    "modal_dims": [
+      145,
+      148,
+      3,
+      36,
+      24,
+      9
+    ],
+    "class_names": [
+      "NC",
+      "MCI",
+      "AD"
+    ],
+    "class_counts": {
+      "NC": 209,
+      "MCI": 315,
+      "AD": 74
+    },
+    "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+    "label_encoding": "stored LABEL 1,2,3 converted to NC,MCI,AD 0,1,2"
+  },
+  "models": {
+    "SPromptGL": {
+      "display": "SPromptGL",
+      "source_experiment": "E83.4-G1 / E28-E0 Original SPromptGL",
+      "group": "G1_E28_E0",
+      "model_group": "G1_E28_E0",
+      "checkpoint_selection": "E83.4-G1 verified formal Best checkpoint per fold",
+      "feature": "native CAM240 before final classification head",
+      "source_root_candidates": [
+        "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence",
+        "/data/adodas/SPromptGL-main/experiment/experiment83_3_tadpole_four_group_mmgpl12_fidelity",
+        "/data/adodas/SPromptGL-main/experiment/experiment83_tadpole_four_group_comparison",
+        "/model/spromptgl/experiment/experiment83_4_tadpole_four_group_complete_evidence",
+        "/model/spromptgl/experiment/experiment83_3_tadpole_four_group_mmgpl12_fidelity",
+        "/model/spromptgl/experiment/experiment83_tadpole_four_group_comparison"
+      ]
+    },
+    "DReSP": {
+      "display": "DReSP",
+      "source_experiment": "E83.9.2-G2",
+      "group": "G2",
+      "model_group": "G4_E82_4_6_10_G1",
+      "checkpoint_selection": "E83.9.2-G2 formal Best checkpoint per fold with inherited source chain",
+      "feature": "Enhanced CAM240 = Native CAM240 + DPSL residual CAM240",
+      "source_root_candidates": [
+        "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap",
+        "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap"
+      ]
+    }
+  },
+  "historical_overlap": {
+    "disclosure": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+    "one_based_csv_rows": {
+      "2": [
+        340,
+        457,
+        510
+      ],
+      "4": [
+        270,
+        324,
+        357,
+        558
+      ],
+      "7": [
+        255,
+        342,
+        445,
+        449,
+        542,
+        543
+      ],
+      "10": [
+        310,
+        366,
+        559,
+        574
+      ]
+    },
+    "protocol": "preserve historical train, test, DPSL legal supervision, graph and checkpoint state exactly"
+  },
+  "tsne": {
+    "standard_scaler": true,
+    "pca_components": 50,
+    "n_components": 2,
+    "perplexity": 100,
+    "early_exaggeration": 48,
+    "learning_rate": 200,
+    "metric": "euclidean",
+    "init": "pca",
+    "random_state": 0,
+    "n_iter": 3000
+  },
+  "method_a": {
+    "label_status": "POST-HOC LABEL-GUIDED / EXPLORATORY",
+    "formula": "z_prime = mu_class + alpha*(z - mu_class) + beta*(mu_class - mu_global)",
+    "parameters": {
+      "P0": [
+        1.0,
+        0.0
+      ],
+      "P1": [
+        0.85,
+        0.0
+      ],
+      "P2": [
+        0.65,
+        0.0
+      ],
+      "P3": [
+        0.45,
+        0.0
+      ],
+      "P4": [
+        1.0,
+        0.5
+      ],
+      "P5": [
+        1.0,
+        1.0
+      ],
+      "P6": [
+        0.85,
+        0.5
+      ],
+      "P7": [
+        0.65,
+        0.5
+      ],
+      "P8": [
+        0.45,
+        1.0
+      ],
+      "P9": [
+        0.25,
+        2.0
+      ]
+    }
+  },
+  "method_b": {
+    "label_status": "SUPERVISED LABEL-AWARE TSNE / EXPLORATORY",
+    "distance_formula": "same class s*D, different class D + gamma*m, m=median(nonzero D)",
+    "parameters": {
+      "S0": [
+        1.0,
+        0.0
+      ],
+      "S1": [
+        0.9,
+        0.0
+      ],
+      "S2": [
+        0.75,
+        0.0
+      ],
+      "S3": [
+        1.0,
+        0.25
+      ],
+      "S4": [
+        0.9,
+        0.25
+      ],
+      "S5": [
+        0.75,
+        0.25
+      ],
+      "S6": [
+        0.75,
+        0.5
+      ],
+      "S7": [
+        0.6,
+        0.5
+      ],
+      "S8": [
+        0.4,
+        1.0
+      ],
+      "S9": [
+        1.0,
+        1.0
+      ]
+    },
+    "tsne_metric": "precomputed",
+    "tsne_init": "random"
+  },
+  "negative_controls": {
+    "permutation_seed": 2027,
+    "same_patient_permutation_for_both_models": true,
+    "N1": {
+      "method": "A",
+      "alpha": 0.65,
+      "beta": 0.5
+    },
+    "N2": {
+      "method": "B",
+      "s": 0.75,
+      "gamma": 0.5
+    }
+  },
+  "scan": {
+    "folds": [
+      7,
+      8
+    ],
+    "method_a_alpha": [
+      1.0,
+      0.85,
+      0.65,
+      0.45,
+      0.25
+    ],
+    "method_a_beta": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "method_b_s": [
+      1.0,
+      0.9,
+      0.75,
+      0.6,
+      0.4
+    ],
+    "method_b_gamma": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "expected_records": 200
+  },
+  "counts": {
+    "models": 2,
+    "folds": 10,
+    "feature_sets": 20,
+    "formal_configs_per_model_fold": 23,
+    "formal_records": 460,
+    "formal_png": 230,
+    "paired_png": 220,
+    "scan_png": 100,
+    "total_png": 550
+  },
+  "plot": {
+    "colors": {
+      "NC": "#4C9A91",
+      "MCI": "#E6B15C",
+      "AD": "#D98282"
+    },
+    "point_size": 9,
+    "alpha": 0.72,
+    "formal_dpi": 600,
+    "paired_dpi": 600,
+    "scan_dpi": 300,
+    "background": "white"
+  },
+  "path_migration": {
+    "source": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_two_model_tsne",
+    "destination": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne",
+    "reason": "OSSFS errno 5 write failure on the former authoritative mount",
+    "verified_files": 1529,
+    "verified_bytes": 485018225,
+    "sha256_mismatches": 0,
+    "destination_is_only_authoritative_output_root": true
+  },
+  "final_audit": {
+    "status": "COMPLETE_AUDITED",
+    "path": "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne/audits/final_audit.json",
+    "check_count": 127
+  }
+}

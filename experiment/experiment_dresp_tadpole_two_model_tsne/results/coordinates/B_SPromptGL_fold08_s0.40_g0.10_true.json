@@ -1,0 +1,23 @@
+{
+  "model": "SPromptGL",
+  "fold": 8,
+  "s": 0.4,
+  "gamma": 0.1,
+  "label_set": "true",
+  "pca_sha256": "b13c8aa07b130a6c65048a64a4c3a520de37f1875e837e816e1a56afca0ee271",
+  "labels_sha256": "3b99f4f56c8f36ac193cf0ae7c17b8b3a0b83ef7133af69f09ac41f9b327232c",
+  "coordinate_sha256": "ae17ed09197ab613083d806f6a83abe4dd891dfcea1b4eb4e1e1ecf88ced6eb3",
+  "distance_sha256": "902a3e5df234ee78d15b0cb52994ad9f11ec0f9339ed0f83c292119d819ee740",
+  "d_scale": 20.757977419458793,
+  "kl_divergence": 0.12147673219442368,
+  "runtime_sec": 10.721723884344101,
+  "params": {
+    "perplexity": 100,
+    "early_exaggeration": 48,
+    "learning_rate": 200,
+    "metric": "precomputed",
+    "init": "random",
+    "random_state": 0,
+    "n_iter": 3000
+  }
+}
