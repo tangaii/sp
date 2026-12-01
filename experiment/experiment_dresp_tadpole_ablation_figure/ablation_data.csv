@@ -1,0 +1,5 @@
+group,model_name,experiment_identity,provenance,acc_mean_pct,acc_sd_pct,auc_original_mean_pct,auc_original_sd_pct,source
+(a),Baseline (CAM-only),MICCAI 2025 paper,Paper reference,89.1200,,90.8400,,SPromptGL MICCAI 2025 paper TADPOLE CAM-only reference as recorded in /model/spromptgl/experiment/handoff.md
+(b),Baseline + DARG,E83.9.5-G1,TRAIN_TEST_OVERLAP_CONTAMINATED,94.3220,1.5103,95.6839,2.0018,/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/results/group_summary.csv
+(c),Baseline + DARG + JSL,E83.9.5-G6,TRAIN_TEST_OVERLAP_CONTAMINATED,94.8192,1.3762,96.1496,1.7106,/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/results/group_summary.csv
+(d),Baseline + DARG + DPSL (DSE + JSL),E83.9.2-G2,TRAIN_TEST_OVERLAP_CONTAMINATED,95.3107,1.9673,96.3511,1.9301,/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/results/group_summary.csv

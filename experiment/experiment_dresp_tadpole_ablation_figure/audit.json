@@ -1,0 +1,342 @@
+{
+  "status": "PASS",
+  "experiment": "DReSP TADPOLE Ablation Figure",
+  "generated_utc": "2026-11-30T18:09:16.070440+00:00",
+  "inputs": {
+    "csv": {
+      "file": "ablation_data.csv",
+      "sha256": "40d084befe99e6553bfc69692b8414ba8b13d321bceed699d71032d0c9596a3d"
+    },
+    "script": {
+      "file": "plot_ablation.py",
+      "sha256": "39914d020e8d60fda2fbfa278e8dc3f87de3e3229606b47afde3f61273a0ca5a"
+    },
+    "historical_source_summaries": {
+      "E83.9.5-G1": {
+        "file": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/results/group_summary.csv",
+        "sha256": "e68c7e92c34bed72555803233fb867741480fb436f8311c0e543e5e20751a9a4"
+      },
+      "E83.9.5-G6": {
+        "file": "/model/spromptgl/experiment/experiment83_9_5_tadpole_six_group_cumulative_overlap/results/group_summary.csv",
+        "sha256": "e68c7e92c34bed72555803233fb867741480fb436f8311c0e543e5e20751a9a4"
+      },
+      "E83.9.2-G2": {
+        "file": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/results/group_summary.csv",
+        "sha256": "df67258d2c46a38b3c3ef00631e50279e159b97abd8c31582c5a8c7181449f8d"
+      }
+    },
+    "groups": [
+      {
+        "group": "(a)",
+        "model_name": "Baseline (CAM-only)",
+        "identity": "MICCAI 2025 paper",
+        "provenance": "Paper reference",
+        "acc_mean_pct": 89.12,
+        "acc_sd_pct": null,
+        "auc_original_mean_pct": 90.84,
+        "auc_original_sd_pct": null,
+        "errorbars_drawn": false
+      },
+      {
+        "group": "(b)",
+        "model_name": "Baseline + DARG",
+        "identity": "E83.9.5-G1",
+        "provenance": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+        "acc_mean_pct": 94.322,
+        "acc_sd_pct": 1.5103,
+        "auc_original_mean_pct": 95.6839,
+        "auc_original_sd_pct": 2.0018,
+        "errorbars_drawn": true
+      },
+      {
+        "group": "(c)",
+        "model_name": "Baseline + DARG + JSL",
+        "identity": "E83.9.5-G6",
+        "provenance": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+        "acc_mean_pct": 94.8192,
+        "acc_sd_pct": 1.3762,
+        "auc_original_mean_pct": 96.1496,
+        "auc_original_sd_pct": 1.7106,
+        "errorbars_drawn": true
+      },
+      {
+        "group": "(d)",
+        "model_name": "Baseline + DARG + DPSL (DSE + JSL)",
+        "identity": "E83.9.2-G2",
+        "provenance": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+        "acc_mean_pct": 95.3107,
+        "acc_sd_pct": 1.9673,
+        "auc_original_mean_pct": 96.3511,
+        "auc_original_sd_pct": 1.9301,
+        "errorbars_drawn": true
+      }
+    ]
+  },
+  "figure": {
+    "title": "TADPOLE",
+    "x_axis_groups": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "colors": {
+      "ACC": "#91BEF5",
+      "AUC_original": "#F4A7D2"
+    },
+    "y_axes_pct": {
+      "ACC_left": [
+        86.0,
+        100.0
+      ],
+      "AUC_original_right": [
+        86.0,
+        100.0
+      ]
+    },
+    "tick_values_pct": [
+      86.0,
+      88.0,
+      90.0,
+      92.0,
+      94.0,
+      96.0,
+      98.0,
+      100.0
+    ],
+    "bar_count": 8,
+    "errorbar_count": 6,
+    "errorbar_endpoints_pct": {
+      "(a)": {
+        "ACC": null,
+        "AUC_original": null
+      },
+      "(b)": {
+        "ACC": [
+          92.8117,
+          95.8323
+        ],
+        "AUC_original": [
+          93.68209999999999,
+          97.6857
+        ]
+      },
+      "(c)": {
+        "ACC": [
+          93.443,
+          96.19539999999999
+        ],
+        "AUC_original": [
+          94.43900000000001,
+          97.8602
+        ]
+      },
+      "(d)": {
+        "ACC": [
+          93.3434,
+          97.27799999999999
+        ],
+        "AUC_original": [
+          94.421,
+          98.2812
+        ]
+      }
+    },
+    "annotation_text": [
+      "89.12",
+      "94.32",
+      "94.82",
+      "95.31",
+      "90.84",
+      "95.68",
+      "96.15",
+      "96.35"
+    ],
+    "font_family": "DejaVu Sans",
+    "font_sizes_pt": {
+      "mean_labels": 5.7,
+      "axes": 7.2,
+      "title": 9.5,
+      "legend": 7.0
+    },
+    "disclosure": [
+      "(a) Paper reference. (b)–(d) Historical results with train–test overlap.",
+      "Not a strict same-protocol ablation or uncontaminated generalization evidence."
+    ]
+  },
+  "artifacts": {
+    "png": {
+      "file": "tadpole_ablation.png",
+      "sha256": "9e1fbfcbad488076b20e8def8648ec8d645079c894541d0c9cc6c4b1bb506a63",
+      "width_px": 2100,
+      "height_px": 1500,
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGBA",
+      "corner_pixels_rgb": [
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "interior_color_samples_rgb": [
+        {
+          "group": "(a)",
+          "metric": "ACC",
+          "rgb": [
+            145,
+            190,
+            245
+          ]
+        },
+        {
+          "group": "(b)",
+          "metric": "ACC",
+          "rgb": [
+            145,
+            190,
+            245
+          ]
+        },
+        {
+          "group": "(c)",
+          "metric": "ACC",
+          "rgb": [
+            145,
+            190,
+            245
+          ]
+        },
+        {
+          "group": "(d)",
+          "metric": "ACC",
+          "rgb": [
+            145,
+            190,
+            245
+          ]
+        },
+        {
+          "group": "(a)",
+          "metric": "AUC_original",
+          "rgb": [
+            244,
+            167,
+            210
+          ]
+        },
+        {
+          "group": "(b)",
+          "metric": "AUC_original",
+          "rgb": [
+            244,
+            167,
+            210
+          ]
+        },
+        {
+          "group": "(c)",
+          "metric": "AUC_original",
+          "rgb": [
+            244,
+            167,
+            210
+          ]
+        },
+        {
+          "group": "(d)",
+          "metric": "AUC_original",
+          "rgb": [
+            244,
+            167,
+            210
+          ]
+        }
+      ]
+    },
+    "readme": {
+      "file": "README.md",
+      "sha256": "842596a0e298e2e12107e2bf27492be93d5a4d7138d770fddb5f56dcc03864e7"
+    },
+    "pdf": {
+      "file": "tadpole_ablation.pdf",
+      "sha256": "d24eb3f3c7c83d87807d7dd173634ce6bbfd2991b24d406e90261a12bb1bcd9c",
+      "signature": "%PDF-1.4",
+      "page_size_points": [
+        252.0,
+        180.0
+      ],
+      "contains_raster_image_xobject": false,
+      "embedded_truetype_font": true,
+      "font_subtype_type0": true,
+      "font_base_names": [
+        "BMQQDV+DejaVuSans",
+        "BMQQDV+DejaVuSans"
+      ],
+      "font_type_rcparam": 42,
+      "independently_inspected": true,
+      "embedded_font_internal_names": [
+        "Book",
+        "DejaVu Sans",
+        "DejaVuSans"
+      ],
+      "page_count": 1,
+      "vector_content_operators": {
+        "rectangle": 14,
+        "move_to": 55,
+        "line_to": 85,
+        "fill": 3,
+        "text_blocks": 35,
+        "text_show": 35
+      }
+    }
+  },
+  "checks": {
+    "four_group_order_and_identity": "PASS",
+    "all_means_and_known_sds_match_requested_values": "PASS",
+    "historical_source_summary_files_hashed": "PASS",
+    "panel_a_sd_missing_and_errorbars_omitted": "PASS",
+    "eight_two_decimal_labels_match_means": "PASS",
+    "six_errorbars_match_known_sd_values": "PASS",
+    "eight_mean_labels_rounded_to_two_decimals": "PASS",
+    "acc_blue_and_auc_original_pink_hex": "PASS",
+    "rendered_bar_pixels_match_exact_hex_colors": "PASS",
+    "dual_y_axes_both_86_to_100_percent": "PASS",
+    "strict_provenance_disclosure_present": "PASS",
+    "png_2100x1500_600dpi_white_background": "PASS",
+    "pdf_vector_without_raster_image_and_with_embedded_truetype": "PASS",
+    "pdf_embedded_font_extracted_as_dejavu_sans": "PASS",
+    "pdf_contains_vector_drawing_operators_and_no_image_xobject": "PASS"
+  },
+  "visual_review": {
+    "status": "PASS_MANUAL_OPEN",
+    "method": "Opened the generated PNG with the local image viewer after final rendering.",
+    "file": "tadpole_ablation.png",
+    "observations": [
+      "White background is uniform and the TADPOLE title is centered above the chart.",
+      "Four paired groups are ordered (a)–(d), with blue ACC and pink AUC_original bars clearly separated by group.",
+      "All eight two-decimal labels are readable and match the requested means.",
+      "Panel (a) has no error bars. Panels (b)–(d) show visible capped error bars for the supplied SDs.",
+      "Left and right y-axis ticks align over the shared 86–100% range. No title, legend, axis label, annotation, or disclosure is clipped or overlapped.",
+      "The two disclosure lines beneath the axes visibly state the paper-reference and train–test-overlap provenance and the limits on interpretation."
+    ]
+  }
+}
