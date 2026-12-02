@@ -1,0 +1,342 @@
+{
+  "status": "PASS",
+  "experiment": "DReSP-TADPOLE-P1",
+  "data_identity": {
+    "patients": 598,
+    "class_counts": [
+      209,
+      315,
+      74
+    ],
+    "input_dim": 365,
+    "modal_dims": [
+      145,
+      148,
+      3,
+      36,
+      24,
+      9
+    ],
+    "data_sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+    "split_sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5"
+  },
+  "source_roots_checked": [
+    "/data/adodas/SPromptGL-main/experiment",
+    "/model/spromptgl/experiment"
+  ],
+  "selected_roots": {
+    "SPromptGL": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence",
+    "DReSP": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap"
+  },
+  "selected_files": {
+    "data": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/inputs/processed_standard_data.csv",
+      "role": "locked data",
+      "exists": true,
+      "sha256": "0b8a14a9c066752c2d937c93d43c2824c41beaaa7d0a451b083db8dcba07c5bc",
+      "size": 4294435
+    },
+    "split": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/inputs/split_indices.json",
+      "role": "locked split",
+      "exists": true,
+      "sha256": "7c5a4dc9bd8ee7ffc6e5aff8bf841513f26a5ff6cf1b6c110a8153aa6a106ec5",
+      "size": 79946
+    },
+    "ids": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/inputs/sample_ids.csv",
+      "role": "RID order",
+      "exists": true,
+      "sha256": "3c354e2623128209544b23d84fbac0e436f55b4c898c74af83d2e99e7f61d8e0",
+      "size": 5385
+    },
+    "sp_model": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/common/fidelity_model.py",
+      "role": "SPromptGL fidelity_model",
+      "exists": true,
+      "sha256": "64f22c5aa21539b18beedf774fd3053bdf7ec1d35b1c507dce933876224b1979",
+      "size": 33078
+    },
+    "sp_runner": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/common/run_e831.py",
+      "role": "SPromptGL runner",
+      "exists": true,
+      "sha256": "b93def6f55b7bf280e6587985552a892eba57dd14f0183c07cd9bc7be4ebf74b",
+      "size": 26536
+    },
+    "sp_config": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/config.json",
+      "role": "SPromptGL config",
+      "exists": true,
+      "sha256": "6af206b71220370a32550ba1418daf564efb8266c21b431bf27031a01f66b816",
+      "size": 946
+    },
+    "sp_metrics": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/fold_metrics.csv",
+      "role": "SPromptGL metrics",
+      "exists": true,
+      "sha256": "7de297cf072a50c733ba25090e905503b12bf894147d2cd7af01c08eb842ace8",
+      "size": 3880
+    },
+    "d_model": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/code/common/fidelity_model.py",
+      "role": "DReSP fidelity_model",
+      "exists": true,
+      "sha256": "9fc2cd6740867e5b4aec402c38b5c9f5e9cf64ef7cd8c61c65e71e2438d45319",
+      "size": 40776
+    },
+    "d_runner": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/code/run_e8385.py",
+      "role": "DReSP runner",
+      "exists": true,
+      "sha256": "07b9b45d3453956e855f3170721ad08c464021740147e6f66ec8bfdecb4904c2",
+      "size": 108825
+    },
+    "d_config": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/configs/G2.json",
+      "role": "DReSP config",
+      "exists": true,
+      "sha256": "beef11c3b8f35127c05daafa35293867e76ae57c2f8744341c8f044d459af3ae",
+      "size": 2994
+    },
+    "d_metrics": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/fold_metrics.csv",
+      "role": "DReSP metrics",
+      "exists": true,
+      "sha256": "3220ef6e4b54c3600b354043417efcd80b9daa002c5a2863ee69183731ebaf85",
+      "size": 4614
+    },
+    "d_membership": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/audits/membership_audit.json",
+      "role": "DReSP membership",
+      "exists": true,
+      "sha256": "6aa21e9b859ae40ecf1fd4cbf3e0f1712bf4e322ff601ecd4f5291ff8897d753",
+      "size": 3244
+    },
+    "d_replay": {
+      "path": "/model/spromptgl/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/audits/checkpoint_replay.json",
+      "role": "DReSP replay",
+      "exists": true,
+      "sha256": "3bc1db5305b9649ccc4bac091418b0aed75b64dded8d5fab753962f1ccd6d2e3",
+      "size": 69892
+    },
+    "history_manifest": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_two_model_tsne/source_manifest.json",
+      "role": "historical source manifest",
+      "exists": true,
+      "sha256": "6c9ea2e686a2b0cba2bc341b33946c3f5702e6d1e366898fe1a0bfd584a1220c",
+      "size": 23205
+    },
+    "history_extract": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_two_model_tsne/code/extract_features.py",
+      "role": "historical extraction",
+      "exists": true,
+      "sha256": "407be161b5f34743d9a04a4cdc5b88b0f926042c1b4c5b1526b93e9134f1cd5a",
+      "size": 25673
+    },
+    "history_tsne": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_two_model_tsne/code/run_tsne.py",
+      "role": "historical t-SNE",
+      "exists": true,
+      "sha256": "6e205fbe5e6b703fe4514146a323cc6bbf51e3a5cd9d344041e26c6ae085c00b",
+      "size": 37831
+    },
+    "history_summary": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_two_model_tsne/results/formal_summary.csv",
+      "role": "historical summary",
+      "exists": true,
+      "sha256": "cd67c77d483ae9ed4c5a88b1881311fe3811efec3d131f7aa94ee864680d0a16",
+      "size": 38286
+    },
+    "history_metrics": {
+      "path": "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_two_model_tsne/results/formal_metrics.csv",
+      "role": "historical metrics",
+      "exists": true,
+      "sha256": "ad2c733a361f41904c090368f4d241ca4d7820b016e5ed9c58d93425b9210933",
+      "size": 347018
+    }
+  },
+  "checkpoints": {
+    "SPromptGL": {
+      "1": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold01.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "cd220501f916571a64badeaced4fcce6dab0872a56b05270a16fe1a161abe307",
+        "size": 9056423
+      },
+      "2": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold02.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "bd64c5a76058b5c633fb896fbac65ebe43b5d247fd6c0952160632c4e369b832",
+        "size": 9056423
+      },
+      "3": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold03.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "2878561ad6300a30362c3f4cb1566cb84489e10489ed63c8f26f7c05e929eb57",
+        "size": 9056423
+      },
+      "4": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold04.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "f983e86195479af2773307cc0bb64469cfa7dcdda78c1a9d4ce99287857e16ef",
+        "size": 9056423
+      },
+      "5": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold05.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "d9656cfe512b5c1a2100199fd39ebcca7e3e5032d197267b44d4a746a876a256",
+        "size": 9056423
+      },
+      "6": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold06.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "8fc18e28b537177a3e40f41089d3d542783027eadbc8015aeb29415c917d7777",
+        "size": 9056423
+      },
+      "7": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold07.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "bebdd0548e4b53bf365fb3da8660bbfaad4d75d469b9506536f59c6780049b73",
+        "size": 9056423
+      },
+      "8": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold08.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "79f20b3ad0bca71f9be29a02e06fa04ba28ec675a9038650c3b069d2732328ea",
+        "size": 9056423
+      },
+      "9": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold09.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "ca92a4b41e68b88235cc5aa72640d753916ef9493369fcf777165d8012c7269d",
+        "size": 9056423
+      },
+      "10": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_4_tadpole_four_group_complete_evidence/G1_E28_E0/best_checkpoints/fold10.pt",
+        "role": "SPromptGL formal Best checkpoint",
+        "exists": true,
+        "sha256": "fbc5c0533e381a141900660f6f6d28a8a227523a5616193d34fb7d1861f21e30",
+        "size": 9056423
+      }
+    },
+    "DReSP": {
+      "1": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold01.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "e2e85af1b5eaca15fd042b3fd6c15c83c60c507833b723ad630028a29719160d",
+        "size": 22282283
+      },
+      "2": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold02.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "f9608f6d2ace70e563f9d0f8455516640ef7e330a1f86f97db7b4e2c17c5a90a",
+        "size": 22343723
+      },
+      "3": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold03.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "a3232954dbbac68ec34b919d17d5b1052fd38309a0e519a939a207edaf8a6954",
+        "size": 22584107
+      },
+      "4": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold04.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "cbef60b45f59c36d3e0975d4e2fc34c0bbb49cfaf828585ab14212158c9f138d",
+        "size": 22328811
+      },
+      "5": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold05.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "860483ac09c1d788a52ab25a7aff3c2a94931f4e796bb115967faf5c03acde21",
+        "size": 22484459
+      },
+      "6": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold06.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "4a3e97e03d93b952a777d845b06f0ae8e03fc3bf6661133e152244fc31658f0b",
+        "size": 22688299
+      },
+      "7": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold07.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "318418034b3ceb328a095868a6e5040c2c3dff9accd12513d228d3acd7579dda",
+        "size": 22288555
+      },
+      "8": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold08.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "15416341ec2467818966a9171470e90c67356635746f6a05bbd21147392b7174",
+        "size": 22306411
+      },
+      "9": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold09.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "7ebf433b5b9167e69fac06035836d4a85c36f044f65ccefc828ef3db85ef2b04",
+        "size": 22383531
+      },
+      "10": {
+        "path": "/data/adodas/SPromptGL-main/experiment/experiment83_9_2_tadpole_s02_fold2_cumulative_overlap/groups/G2/best_checkpoints/fold10.pt",
+        "role": "DReSP formal Best checkpoint",
+        "exists": true,
+        "sha256": "a1f6d68e386657cd288fee8bf5a2d4530d9d7d48ed8d36205e9d578533a03a17",
+        "size": 22342507
+      }
+    }
+  },
+  "historical_overlap": {
+    "label": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+    "count": 17,
+    "one_based_rows": {
+      "2": [
+        340,
+        457,
+        510
+      ],
+      "4": [
+        270,
+        324,
+        357,
+        558
+      ],
+      "7": [
+        255,
+        342,
+        445,
+        449,
+        542,
+        543
+      ],
+      "10": [
+        310,
+        366,
+        559,
+        574
+      ]
+    }
+  },
+  "protocol": {
+    "all_patients_each_fold": true,
+    "val_idx_equals_test_idx": true,
+    "labels_for_coordinates": false,
+    "training_run": false
+  }
+}

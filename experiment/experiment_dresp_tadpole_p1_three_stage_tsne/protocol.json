@@ -1,0 +1,15 @@
+{
+  "experiment": "DReSP-TADPOLE-P1",
+  "title": "Three-Stage Discriminative Representation t-SNE Analysis",
+  "models": ["SPromptGL", "DReSP"],
+  "stages": ["CAM240", "Classifier Hidden", "Logits"],
+  "folds": 10,
+  "patients_per_fold": 598,
+  "cam240": {"source": "historical unsupervised C5 coordinates and verified historical CAM cache", "dimension": 240},
+  "hidden": {"source": "real OutputLayer.mlp_head in each checkpoint", "standardize": true, "pca_components": 50},
+  "logits": {"source": "real OutputLayer.classifier raw output", "dimension": 3, "class_order": ["NC", "MCI", "AD"]},
+  "tsne": {"n_components": 2, "perplexity": 100, "early_exaggeration": 48, "learning_rate": 200, "metric": "euclidean", "init": "pca", "random_state": 0, "n_iter": 3000},
+  "labels_in_coordinate_generation": false,
+  "training": false,
+  "overlap_status": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+}

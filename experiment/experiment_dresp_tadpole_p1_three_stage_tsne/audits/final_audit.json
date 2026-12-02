@@ -1,0 +1,486 @@
+{
+  "status": "COMPLETE_AUDITED",
+  "checks": {
+    "DATA_IDENTITY": "PASS",
+    "SPLIT_IDENTITY": "PASS",
+    "PATIENT_ORDER_AUDIT": "PASS",
+    "SOURCE_IDENTITY": "PASS",
+    "CHECKPOINT_IDENTITY": "PASS",
+    "HISTORICAL_PREDICTION_REPLAY": "PASS",
+    "CAM240_REUSE_AUDIT": "PASS",
+    "CLASSIFIER_HIDDEN_HOOK_AUDIT": "PASS",
+    "LOGIT_RECONSTRUCTION_AUDIT": "PASS",
+    "FEATURE_SHAPE_AUDIT": "PASS",
+    "FEATURE_FINITE_AUDIT": "PASS",
+    "LABEL_INDEPENDENCE_AUDIT": "PASS",
+    "TSNE_PARAMETER_AUDIT": "PASS",
+    "METRIC_RECOMPUTATION": "PASS",
+    "TEN_FOLD_COMPLETENESS": "PASS",
+    "FIGURE_AUDIT": "PASS",
+    "NO_TRAINING_AUDIT": "PASS",
+    "FINAL_CONSISTENCY_AUDIT": "PASS",
+    "OVERLAP_DISCLOSURE": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+  },
+  "groups": 60,
+  "historical_cam_groups": 20,
+  "new_tsne_groups": 40,
+  "feature_files": [
+    {
+      "file": "DReSP_fold01.npz",
+      "model": "DReSP",
+      "fold": 1,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold02.npz",
+      "model": "DReSP",
+      "fold": 2,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold03.npz",
+      "model": "DReSP",
+      "fold": 3,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold04.npz",
+      "model": "DReSP",
+      "fold": 4,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold05.npz",
+      "model": "DReSP",
+      "fold": 5,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold06.npz",
+      "model": "DReSP",
+      "fold": 6,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold07.npz",
+      "model": "DReSP",
+      "fold": 7,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold08.npz",
+      "model": "DReSP",
+      "fold": 8,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold09.npz",
+      "model": "DReSP",
+      "fold": 9,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "DReSP_fold10.npz",
+      "model": "DReSP",
+      "fold": 10,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold01.npz",
+      "model": "SPromptGL",
+      "fold": 1,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold02.npz",
+      "model": "SPromptGL",
+      "fold": 2,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold03.npz",
+      "model": "SPromptGL",
+      "fold": 3,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold04.npz",
+      "model": "SPromptGL",
+      "fold": 4,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold05.npz",
+      "model": "SPromptGL",
+      "fold": 5,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold06.npz",
+      "model": "SPromptGL",
+      "fold": 6,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold07.npz",
+      "model": "SPromptGL",
+      "fold": 7,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold08.npz",
+      "model": "SPromptGL",
+      "fold": 8,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold09.npz",
+      "model": "SPromptGL",
+      "fold": 9,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    },
+    {
+      "file": "SPromptGL_fold10.npz",
+      "model": "SPromptGL",
+      "fold": 10,
+      "hidden_shape": [
+        598,
+        40
+      ],
+      "logits_shape": [
+        598,
+        3
+      ],
+      "finite": true
+    }
+  ],
+  "tsne_parameters": {
+    "n_components": 2,
+    "perplexity": 100,
+    "early_exaggeration": 48,
+    "learning_rate": 200,
+    "metric": "euclidean",
+    "init": "pca",
+    "random_state": 0,
+    "n_iter": 3000
+  },
+  "figures": [
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold01.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold02.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold03.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold04.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold05.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold06.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold07.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold08.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold09.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/fold10.png",
+    "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne/results/figures/summary.png"
+  ],
+  "independent_audit_details": {
+    "DReSP_1_cross_sha_equal": true,
+    "DReSP_2_cross_sha_equal": true,
+    "DReSP_3_cross_sha_equal": true,
+    "DReSP_4_cross_sha_equal": true,
+    "DReSP_5_cross_sha_equal": true,
+    "DReSP_6_cross_sha_equal": true,
+    "DReSP_7_cross_sha_equal": true,
+    "DReSP_8_cross_sha_equal": true,
+    "DReSP_9_cross_sha_equal": true,
+    "DReSP_10_cross_sha_equal": true
+  },
+  "hidden_reconstruction": [
+    {
+      "model": "SPromptGL",
+      "fold": 1,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 3.24249267578125e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 2,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.09808349609375e-05,
+      "stored_logit_to_formal_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 3,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.86102294921875e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 4,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.6702880859375e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 5,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 3.337860107421875e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 6,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 3.147125244140625e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 7,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.1457672119140625e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 8,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.002716064453125e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 9,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 4.76837158203125e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "SPromptGL",
+      "fold": 10,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.9087066650390625e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 1,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 1.71661376953125e-05,
+      "stored_logit_to_formal_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 2,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 1.5020370483398438e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 3,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 5.4836273193359375e-06,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 4,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 1.5497207641601562e-05,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 5,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 3.814697265625e-06,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 6,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.86102294921875e-06,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 7,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.2172927856445312e-05,
+      "stored_logit_to_formal_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 8,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 2.002716064453125e-05,
+      "stored_logit_to_formal_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 9,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 9.298324584960938e-06,
+      "stored_logit_to_formal_max_abs": 1.7881393432617188e-07
+    },
+    {
+      "model": "DReSP",
+      "fold": 10,
+      "hidden_dim": 40,
+      "logit_reconstruction_max_abs": 1.4781951904296875e-05,
+      "stored_logit_to_formal_max_abs": 1.1920928955078125e-07
+    }
+  ]
+}
