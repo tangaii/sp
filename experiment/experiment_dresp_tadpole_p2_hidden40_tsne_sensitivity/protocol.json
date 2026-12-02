@@ -1,0 +1,28 @@
+{
+  "experiment": "DReSP-TADPOLE-P2",
+  "status": "COMPLETE_AUDITED",
+  "models": [
+    "SPromptGL",
+    "DReSP"
+  ],
+  "folds": 10,
+  "patients": 598,
+  "features": "verified P1 real Hidden40 cache",
+  "formal_configs": 14,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "training": false,
+  "overlap_status": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+  "primary": "Z03",
+  "historical": "Z06",
+  "sklearn": "1.3.2",
+  "formal_records": 280,
+  "seed_records": 80,
+  "total_records": 360,
+  "history_reused": 20,
+  "new_tsne_fits": 340,
+  "figures": 41
+}

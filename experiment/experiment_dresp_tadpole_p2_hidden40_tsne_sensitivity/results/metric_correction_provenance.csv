@@ -1,0 +1,3 @@
+metric,model,old_value,new_value,reason,impact
+Historical Hidden40 t-SNE KL divergence,SPromptGL,present in P1 metrics,recovered only when coordinate SHA matches,Historical KL retained from P1 fold metrics after coordinate identity match,Descriptive across P1 coordinates; KL is not compared as model superiority metric
+Historical Hidden40 t-SNE KL divergence,DReSP,present in P1 metrics,recovered only when coordinate SHA matches,Historical KL retained from P1 fold metrics after coordinate identity match,Descriptive across P1 coordinates; KL is not compared as model superiority metric

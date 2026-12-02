@@ -1,0 +1,352 @@
+{
+  "status": "COMPLETE_AUDITED",
+  "checks": {
+    "DUAL_PATH_SOURCE_RESOLUTION": {
+      "status": "PASS",
+      "evidence": {
+        "roots": [
+          "/data/adodas/SPromptGL-main/experiment",
+          "/model/spromptgl/experiment"
+        ],
+        "P0": {
+          "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_two_model_tsne": true,
+          "/model/spromptgl/experiment/experiment_dresp_tadpole_two_model_tsne": true
+        },
+        "P1": {
+          "/data/adodas/SPromptGL-main/experiment/experiment_dresp_tadpole_p1_three_stage_tsne": false,
+          "/model/spromptgl/experiment/experiment_dresp_tadpole_p1_three_stage_tsne": true
+        }
+      }
+    },
+    "HIDDEN40_IDENTITY": {
+      "status": "PASS",
+      "evidence": {
+        "verified_rows": 20,
+        "sha256_checked": true
+      }
+    },
+    "PATIENT_ORDER": {
+      "status": "PASS",
+      "evidence": {
+        "all_npz_label_and_RID_order_match_locked_data": true,
+        "patients_per_fold": 598
+      }
+    },
+    "FEATURE_FINITE": {
+      "status": "PASS",
+      "evidence": {
+        "all_20_features_finite": true,
+        "all_source_npz_sha_match_inventory": true,
+        "source_inventory_sha256": "550dd5921c0aeaa4b073a0d49ab4dbd6d2b550c2c3ead79ef01df5b8d32532ff"
+      }
+    },
+    "PCA_FORMULA": {
+      "status": "PASS",
+      "evidence": {
+        "rows": 40,
+        "space_counts": {
+          "Raw": 20,
+          "Standardized": 20
+        },
+        "implementation": "sklearn PCA covariance eigenspectrum explained variance"
+      }
+    },
+    "EFFECTIVE_RANK_FORMULA": {
+      "status": "PASS",
+      "evidence": {
+        "formula": "exp(-sum(p_i log p_i)), p_i covariance eigenvalue normalized",
+        "rows": 40
+      }
+    },
+    "TSNE_PARAMETER_FIDELITY": {
+      "status": "PASS",
+      "evidence": {
+        "records": 360,
+        "unique_tasks": 360,
+        "sklearn": "1.3.2",
+        "parameters_from_locked_configuration": true
+      }
+    },
+    "HISTORICAL_Z06_REUSE": {
+      "status": "PASS",
+      "evidence": {
+        "reuse_count": 20,
+        "coordinate_identity_sha256_verified": true
+      }
+    },
+    "SEED_STABILITY_COMPLETENESS": {
+      "status": "PASS",
+      "evidence": {
+        "additional_seed_records": 80
+      }
+    },
+    "COORDINATE_INTEGRITY": {
+      "status": "PASS",
+      "evidence": {
+        "coordinates_verified": 360,
+        "points_each": 598
+      }
+    },
+    "NEIGHBORHOOD_OVERLAP_CORRECTION": {
+      "status": "PASS",
+      "evidence": {
+        "corrected_method": "15 euclidean neighbors from explicit self query; deterministic index tie break",
+        "audit_recalculated": true
+      }
+    },
+    "STANDARDIZED_METRIC_CORRECTION": {
+      "status": "PASS",
+      "evidence": {
+        "separate_columns": [
+          "silhouette_raw_hidden40",
+          "silhouette_standardized_hidden40",
+          "silhouette_2d"
+        ],
+        "Hidden40 PCA50": "not used"
+      }
+    },
+    "LABEL_INDEPENDENCE": {
+      "status": "PASS",
+      "evidence": {
+        "coordinate_call": "fit_transform(inp)",
+        "evidence": "labels are consumed only after coordinates for metrics and plots"
+      }
+    },
+    "FIGURE_AUDIT": {
+      "status": "PASS",
+      "evidence": {
+        "png_count": 41,
+        "dimensions": {
+          "fold01_L01_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_L02_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_R01_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_R02_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_R03_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_R04_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_R05_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_R06_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_Z01_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_Z02_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold01_Z03_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_Z04_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_Z05_scan.png": [
+            3000,
+            1350
+          ],
+          "fold01_Z06_scan.png": [
+            3000,
+            1350
+          ],
+          "fold02_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold03_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold04_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold05_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold06_L01_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_L02_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_R01_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_R02_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_R03_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_R04_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_R05_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_R06_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_Z01_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_Z02_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold06_Z03_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_Z04_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_Z05_scan.png": [
+            3000,
+            1350
+          ],
+          "fold06_Z06_scan.png": [
+            3000,
+            1350
+          ],
+          "fold07_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold08_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold09_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "fold10_Z03_Z06.png": [
+            6000,
+            4800
+          ],
+          "parameter_sensitivity.png": [
+            4200,
+            1500
+          ],
+          "pca_cumulative.png": [
+            2400,
+            1500
+          ],
+          "seed_stability.png": [
+            3300,
+            1350
+          ]
+        }
+      }
+    },
+    "OVERLAP_DISCLOSURE": {
+      "status": "PASS",
+      "evidence": {
+        "status": "TRAIN_TEST_OVERLAP_CONTAMINATED",
+        "historical_overlap_patients": 17,
+        "analysis_scope": "all cohort representation description"
+      }
+    },
+    "NO_TRAINING": {
+      "status": "PASS",
+      "evidence": {
+        "training_runs": 0,
+        "feature_source": "P1 verified caches"
+      }
+    },
+    "MODEL_IMMUTABILITY": {
+      "status": "PASS",
+      "evidence": {
+        "checkpoints_loaded_or_modified": 0,
+        "P1 inventory checkpoint SHA retained": true
+      }
+    },
+    "FINAL_CONSISTENCY": {
+      "status": "PASS",
+      "evidence": {
+        "formal_seed0": 280,
+        "additional_seeds": 80,
+        "figures": 41
+      }
+    },
+    "SOURCE_IDENTITY": {
+      "status": "PASS",
+      "evidence": {
+        "P2_source_manifest_sha256": "3522af810e191437a6b54a707f2a87e879ce33d82e838631934a7e36afe45ea8",
+        "P1_source_manifest_sha256": "367e2b19efcf2317bfe89b065b59ab6f999fb45606962194cbc028327d2f7df2",
+        "verified_commits": [
+          "6c0770677826cd05440551f13847c522a6d6d519",
+          "c7232112cf3fbb0b482dfbf02fe736d4a0225ff2"
+        ]
+      }
+    },
+    "CHECKPOINT_PROVENANCE": {
+      "status": "PASS",
+      "evidence": {
+        "evidence": "20 cached checkpoint hashes match inventory and P1 source manifest"
+      }
+    },
+    "CLASSIFIER_REPLAY": {
+      "status": "PASS",
+      "evidence": {
+        "inherited P1 replay identity": true,
+        "evidence": "Hidden40 and logits cached from real classifier path"
+      }
+    },
+    "METRIC_RECOMPUTATION": {
+      "status": "PASS",
+      "evidence": {
+        "formal_metrics_rows": 360,
+        "paired_contrast_rows": 252,
+        "P1_recomputed_stage_fold_rows": 60
+      }
+    }
+  },
+  "generated_utc": "2026-12-02",
+  "overlap_status": "TRAIN_TEST_OVERLAP_CONTAMINATED"
+}
